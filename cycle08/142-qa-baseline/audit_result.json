@@ -1,0 +1,14 @@
+{
+  "n": 128,
+  "exact_hits": 107,
+  "f1_mean": 0.9101039661931206,
+  "gold_visible": 128,
+  "visible_errors": 21,
+  "invisible_errors": 0,
+  "partial": 14,
+  "zero_overlap": 7,
+  "status": "passed",
+  "input_sha256": "88c423a8ab6003ea20bb424dc453f1182c7f8ec948e49bbb45a1d8c9bee26a65",
+  "script_sha256": "19c9a826625788c688cf28467b69525a3fb587c54d234c5426981f3b976cc95d",
+  "human_review": false
+}
