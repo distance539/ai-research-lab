@@ -1,0 +1,16 @@
+{
+  "topic": 143,
+  "frozen_input_sha256": "88c423a8ab6003ea20bb424dc453f1182c7f8ec948e49bbb45a1d8c9bee26a65",
+  "new_variable": "scoring only: raw exact, official normalized EM, official token F1",
+  "primary": "paired F1 minus EM in percentage points",
+  "secondary": [
+    "raw exact count",
+    "normalization rescued count",
+    "partial/zero/full overlap counts",
+    "partial precision recall counts"
+  ],
+  "selection": "all frozen 128, no exclusions; examples first partial rows in frozen order",
+  "no_bootstrap": true,
+  "no_semantic_labels": true,
+  "confirmation_access": false
+}

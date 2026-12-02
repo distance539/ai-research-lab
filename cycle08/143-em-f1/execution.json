@@ -1,0 +1,74 @@
+[
+  {
+    "command": [
+      "python",
+      "run.py",
+      "register",
+      "--cache",
+      "WORKSPACE/data/research_cycle8",
+      "--data",
+      "WORKSPACE/data/research_cycle8/dev-v2.0.json"
+    ],
+    "exit_code": 0,
+    "wall_seconds": 0.21752162463963032
+  },
+  {
+    "command": [
+      "python",
+      "run.py",
+      "smoke",
+      "--cache",
+      "WORKSPACE/data/research_cycle8",
+      "--data",
+      "WORKSPACE/data/research_cycle8/dev-v2.0.json"
+    ],
+    "exit_code": 0,
+    "wall_seconds": 3.526293790899217
+  },
+  {
+    "command": [
+      "python",
+      "run.py",
+      "formal",
+      "--cache",
+      "WORKSPACE/data/research_cycle8",
+      "--data",
+      "WORKSPACE/data/research_cycle8/dev-v2.0.json"
+    ],
+    "exit_code": 0,
+    "wall_seconds": 6.638853082433343
+  },
+  {
+    "command": [
+      "python",
+      "official_evaluate.py",
+      "formal_eval_input.json",
+      "formal_predictions.json",
+      "--out-file",
+      "official_results.json"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "python",
+      "audit.py"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "python",
+      "audit_data.py",
+      "WORKSPACE/data/research_cycle8/dev-v2.0.json"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "python",
+      "plot.py"
+    ],
+    "exit_code": 0
+  }
+]

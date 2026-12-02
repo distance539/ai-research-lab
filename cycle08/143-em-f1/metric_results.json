@@ -1,0 +1,60 @@
+{
+  "n": 128,
+  "articles": 21,
+  "raw_exact": 103,
+  "em_hits": 107,
+  "f1_percent": 91.01039661931206,
+  "gap_pp": 7.41664661931206,
+  "normalization_rescued": 4,
+  "partial": 14,
+  "zero": 7,
+  "f1_one_em_zero": 0,
+  "partial_precision_one": 5,
+  "partial_recall_one": 9,
+  "partial_both_below_one": 0,
+  "examples": [
+    {
+      "id": "5729f39a6aef05140015514c",
+      "article_sha256": "ec224fa7e4440e486e59d6fca66baf79a84d0b392dce50e9bc90010f3a5a0501",
+      "prediction": "Killer T cells are a sub-group",
+      "best_f1_reference": "Killer T cells",
+      "raw_exact": 0,
+      "em": 0,
+      "f1": 0.7499999999999999,
+      "precision": 0.6,
+      "recall": 1.0,
+      "pred_tokens": 5,
+      "gold_tokens": 3,
+      "overlap": 3
+    },
+    {
+      "id": "572fbea404bcaa1900d76c5f",
+      "article_sha256": "4debe4b254353e26496b2d369e30810306d8e1744dd19aa5026dc18feb7fa2e7",
+      "prediction": "cannot vote",
+      "best_f1_reference": "vote",
+      "raw_exact": 0,
+      "em": 0,
+      "f1": 0.6666666666666666,
+      "precision": 0.5,
+      "recall": 1.0,
+      "pred_tokens": 2,
+      "gold_tokens": 1,
+      "overlap": 1
+    },
+    {
+      "id": "57274e145951b619008f87e7",
+      "article_sha256": "118e7421e0433a4b50f9b6384926e485ba192dd9078d858797f0af3d8e0c9c32",
+      "prediction": "aided' schools",
+      "best_f1_reference": "aided",
+      "raw_exact": 0,
+      "em": 0,
+      "f1": 0.6666666666666666,
+      "precision": 0.5,
+      "recall": 1.0,
+      "pred_tokens": 2,
+      "gold_tokens": 1,
+      "overlap": 1
+    }
+  ],
+  "input_sha256": "88c423a8ab6003ea20bb424dc453f1182c7f8ec948e49bbb45a1d8c9bee26a65"
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "command": [
+      "python",
+      "analyze.py"
+    ],
+    "exit_code": 0,
+    "seconds": 4.599452083
+  },
+  {
+    "command": [
+      "python",
+      "verify_metrics.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.05964170899999921
+  },
+  {
+    "command": [
+      "python",
+      "official_evaluate.py",
+      "formal_eval_input.json",
+      "formal_predictions.json",
+      "--out-file",
+      "official_results.json"
+    ],
+    "exit_code": 0,
+    "seconds": 0.0926070000000001
+  },
+  {
+    "command": [
+      "python",
+      "audit.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.31890275000000035
+  },
+  {
+    "command": [
+      "python",
+      "audit_data.py",
+      "WORKSPACE/data/research_cycle8/dev-v2.0.json"
+    ],
+    "exit_code": 0,
+    "seconds": 0.07129095799999963
+  },
+  {
+    "command": [
+      "python",
+      "run.py",
+      "smoke",
+      "--cache",
+      "WORKSPACE/data/research_cycle8",
+      "--data",
+      "WORKSPACE/data/research_cycle8/dev-v2.0.json"
+    ],
+    "exit_code": 0,
+    "seconds": 12.724912959000001
+  },
+  {
+    "command": [
+      "python",
+      "plot_metrics.py"
+    ],
+    "exit_code": 0,
+    "seconds": 19.651716999999998
+  }
+]

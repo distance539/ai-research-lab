@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-02",
+  "opened": [
+    "https://aclanthology.org/P18-2124/",
+    "https://rajpurkar.github.io/SQuAD-explorer/",
+    "https://raw.githubusercontent.com/rajpurkar/SQuAD-explorer/eee5fdbf62f8613a7812b03419e6b29617b74fd1/evaluate-v2.0.py",
+    "https://huggingface.co/deepset/minilm-uncased-squad2/resolve/934656cdda79824eabf503ed56e15c01ddbdbe3f/README.md"
+  ],
+  "model_card_sha256": "4be17750ace7cfef930939987619382f61f77252bdb4b57422c369e9d6b589eb",
+  "failure_recovery": "web internal error, curl fixed raw HTTP200"
+}
