@@ -1,0 +1,23 @@
+{
+  "registered_at": "2026-12-03T08:58:00.164633+08:00",
+  "input_sha256": "88c423a8ab6003ea20bb424dc453f1182c7f8ec948e49bbb45a1d8c9bee26a65",
+  "n": 128,
+  "variables": "decoding only",
+  "policies": [
+    "independent_all",
+    "independent_context",
+    "ordered_context",
+    "bounded_context_30"
+  ],
+  "invalid_policy": "empty answer if not a valid context interval; no repair",
+  "primary": [
+    "illegal_count",
+    "changed_span_vs_baseline",
+    "EM",
+    "F1"
+  ],
+  "tie": "earliest start then end",
+  "confirmation": "sealed until171",
+  "max_seconds": 1800,
+  "max_ram_gb": 6
+}

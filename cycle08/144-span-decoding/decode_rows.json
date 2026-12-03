@@ -1,0 +1,7298 @@
+[
+  {
+    "id": "57094a79efce8f15003a7dc6",
+    "policies": {
+      "independent_all": {
+        "span": [
+          91,
+          91
+        ],
+        "score": 11.95184850692749,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Sky",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 540
+      },
+      "independent_context": {
+        "span": [
+          91,
+          91
+        ],
+        "score": 11.95184850692749,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Sky",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 342
+      },
+      "ordered_context": {
+        "span": [
+          91,
+          91
+        ],
+        "score": 11.95184850692749,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Sky",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 14706
+      },
+      "bounded_context_30": {
+        "span": [
+          91,
+          91
+        ],
+        "score": 11.95184850692749,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Sky",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 4695
+      }
+    }
+  },
+  {
+    "id": "5730ab63396df91900096261",
+    "policies": {
+      "independent_all": {
+        "span": [
+          36,
+          40
+        ],
+        "score": 14.151276588439941,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "middle period of classical antiquity",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 540
+      },
+      "independent_context": {
+        "span": [
+          36,
+          40
+        ],
+        "score": 14.151276588439941,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "middle period of classical antiquity",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 344
+      },
+      "ordered_context": {
+        "span": [
+          36,
+          40
+        ],
+        "score": 14.151276588439941,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "middle period of classical antiquity",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 14878
+      },
+      "bounded_context_30": {
+        "span": [
+          36,
+          40
+        ],
+        "score": 14.151276588439941,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "middle period of classical antiquity",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 4725
+      }
+    }
+  },
+  {
+    "id": "5730ac782461fd1900a9cf77",
+    "policies": {
+      "independent_all": {
+        "span": [
+          82,
+          82
+        ],
+        "score": 12.842997550964355,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Napoleon",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 540
+      },
+      "independent_context": {
+        "span": [
+          82,
+          82
+        ],
+        "score": 12.842997550964355,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Napoleon",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 416
+      },
+      "ordered_context": {
+        "span": [
+          82,
+          82
+        ],
+        "score": 12.842997550964355,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Napoleon",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 21736
+      },
+      "bounded_context_30": {
+        "span": [
+          82,
+          82
+        ],
+        "score": 12.842997550964355,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Napoleon",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 5805
+      }
+    }
+  },
+  {
+    "id": "56e202e9e3433e1400423243",
+    "policies": {
+      "independent_all": {
+        "span": [
+          68,
+          71
+        ],
+        "score": 13.843106269836426,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "time and space complexity",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 540
+      },
+      "independent_context": {
+        "span": [
+          68,
+          71
+        ],
+        "score": 13.843106269836426,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "time and space complexity",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 176
+      },
+      "ordered_context": {
+        "span": [
+          68,
+          71
+        ],
+        "score": 13.843106269836426,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "time and space complexity",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 3916
+      },
+      "bounded_context_30": {
+        "span": [
+          68,
+          71
+        ],
+        "score": 13.843106269836426,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "time and space complexity",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 2205
+      }
+    }
+  },
+  {
+    "id": "5727ec062ca10214002d99b6",
+    "policies": {
+      "independent_all": {
+        "span": [
+          0,
+          0
+        ],
+        "score": 11.205245971679688,
+        "valid_context_interval": false,
+        "legal30": false,
+        "prediction": "",
+        "exact": 0,
+        "f1": 0,
+        "candidates_or_positions": 540
+      },
+      "independent_context": {
+        "span": [
+          37,
+          38
+        ],
+        "score": 0.3341972231864929,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "workers wages",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 474
+      },
+      "ordered_context": {
+        "span": [
+          37,
+          38
+        ],
+        "score": 0.3341972231864929,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "workers wages",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 28203
+      },
+      "bounded_context_30": {
+        "span": [
+          37,
+          38
+        ],
+        "score": 0.3341972231864929,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "workers wages",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 6675
+      }
+    }
+  },
+  {
+    "id": "56e20a3ae3433e140042324e",
+    "policies": {
+      "independent_all": {
+        "span": [
+          134,
+          134
+        ],
+        "score": 12.887639045715332,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "21",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 540
+      },
+      "independent_context": {
+        "span": [
+          134,
+          134
+        ],
+        "score": 12.887639045715332,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "21",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 258
+      },
+      "ordered_context": {
+        "span": [
+          134,
+          134
+        ],
+        "score": 12.887639045715332,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "21",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 8385
+      },
+      "bounded_context_30": {
+        "span": [
+          134,
+          134
+        ],
+        "score": 12.887639045715332,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "21",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 3435
+      }
+    }
+  },
+  {
+    "id": "5729f39a6aef05140015514c",
+    "policies": {
+      "independent_all": {
+        "span": [
+          16,
+          23
+        ],
+        "score": 12.013385772705078,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Killer T cells are a sub-group",
+        "exact": 0,
+        "f1": 0.7499999999999999,
+        "candidates_or_positions": 540
+      },
+      "independent_context": {
+        "span": [
+          16,
+          23
+        ],
+        "score": 12.013385772705078,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Killer T cells are a sub-group",
+        "exact": 0,
+        "f1": 0.7499999999999999,
+        "candidates_or_positions": 506
+      },
+      "ordered_context": {
+        "span": [
+          16,
+          23
+        ],
+        "score": 12.013385772705078,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Killer T cells are a sub-group",
+        "exact": 0,
+        "f1": 0.7499999999999999,
+        "candidates_or_positions": 32131
+      },
+      "bounded_context_30": {
+        "span": [
+          16,
+          23
+        ],
+        "score": 12.013385772705078,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Killer T cells are a sub-group",
+        "exact": 0,
+        "f1": 0.7499999999999999,
+        "candidates_or_positions": 7155
+      }
+    }
+  },
+  {
+    "id": "57300761947a6a140053cf9d",
+    "policies": {
+      "independent_all": {
+        "span": [
+          20,
+          22
+        ],
+        "score": 10.738261699676514,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Herodotus",
+        "exact": 0,
+        "f1": 0,
+        "candidates_or_positions": 540
+      },
+      "independent_context": {
+        "span": [
+          20,
+          22
+        ],
+        "score": 10.738261699676514,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Herodotus",
+        "exact": 0,
+        "f1": 0,
+        "candidates_or_positions": 388
+      },
+      "ordered_context": {
+        "span": [
+          20,
+          22
+        ],
+        "score": 10.738261699676514,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Herodotus",
+        "exact": 0,
+        "f1": 0,
+        "candidates_or_positions": 18915
+      },
+      "bounded_context_30": {
+        "span": [
+          20,
+          22
+        ],
+        "score": 10.738261699676514,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Herodotus",
+        "exact": 0,
+        "f1": 0,
+        "candidates_or_positions": 5385
+      }
+    }
+  },
+  {
+    "id": "572fc78d04bcaa1900d76d0b",
+    "policies": {
+      "independent_all": {
+        "span": [
+          74,
+          74
+        ],
+        "score": 10.675176620483398,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "fourth",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 448
+      },
+      "independent_context": {
+        "span": [
+          74,
+          74
+        ],
+        "score": 10.675176620483398,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "fourth",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 206
+      },
+      "ordered_context": {
+        "span": [
+          74,
+          74
+        ],
+        "score": 10.675176620483398,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "fourth",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 5356
+      },
+      "bounded_context_30": {
+        "span": [
+          74,
+          74
+        ],
+        "score": 10.675176620483398,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "fourth",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 2655
+      }
+    }
+  },
+  {
+    "id": "57274eca5951b619008f87ff",
+    "policies": {
+      "independent_all": {
+        "span": [
+          21,
+          21
+        ],
+        "score": 12.327857971191406,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "88",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 448
+      },
+      "independent_context": {
+        "span": [
+          21,
+          21
+        ],
+        "score": 12.327857971191406,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "88",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 416
+      },
+      "ordered_context": {
+        "span": [
+          21,
+          21
+        ],
+        "score": 12.327857971191406,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "88",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 21736
+      },
+      "bounded_context_30": {
+        "span": [
+          21,
+          21
+        ],
+        "score": 12.327857971191406,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "88",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 5805
+      }
+    }
+  },
+  {
+    "id": "573361404776f4190066093d",
+    "policies": {
+      "independent_all": {
+        "span": [
+          43,
+          44
+        ],
+        "score": 14.597191333770752,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "14th century",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 448
+      },
+      "independent_context": {
+        "span": [
+          43,
+          44
+        ],
+        "score": 14.597191333770752,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "14th century",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 422
+      },
+      "ordered_context": {
+        "span": [
+          43,
+          44
+        ],
+        "score": 14.597191333770752,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "14th century",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 22366
+      },
+      "bounded_context_30": {
+        "span": [
+          43,
+          44
+        ],
+        "score": 14.597191333770752,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "14th century",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 5895
+      }
+    }
+  },
+  {
+    "id": "572f65e9b2c2fd14005680cb",
+    "policies": {
+      "independent_all": {
+        "span": [
+          10,
+          11
+        ],
+        "score": 13.45228624343872,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "The Rhine",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 448
+      },
+      "independent_context": {
+        "span": [
+          10,
+          11
+        ],
+        "score": 13.45228624343872,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "The Rhine",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 300
+      },
+      "ordered_context": {
+        "span": [
+          10,
+          11
+        ],
+        "score": 13.45228624343872,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "The Rhine",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 11325
+      },
+      "bounded_context_30": {
+        "span": [
+          10,
+          11
+        ],
+        "score": 13.45228624343872,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "The Rhine",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 4065
+      }
+    }
+  },
+  {
+    "id": "573020f7b2c2fd14005688fa",
+    "policies": {
+      "independent_all": {
+        "span": [
+          70,
+          70
+        ],
+        "score": 12.741909980773926,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "2007",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 448
+      },
+      "independent_context": {
+        "span": [
+          70,
+          70
+        ],
+        "score": 12.741909980773926,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "2007",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 216
+      },
+      "ordered_context": {
+        "span": [
+          70,
+          70
+        ],
+        "score": 12.741909980773926,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "2007",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 5886
+      },
+      "bounded_context_30": {
+        "span": [
+          70,
+          70
+        ],
+        "score": 12.741909980773926,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "2007",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 2805
+      }
+    }
+  },
+  {
+    "id": "57378862c3c5551400e51f21",
+    "policies": {
+      "independent_all": {
+        "span": [
+          19,
+          21
+        ],
+        "score": 14.153718948364258,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "a dimensional constant",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 448
+      },
+      "independent_context": {
+        "span": [
+          19,
+          21
+        ],
+        "score": 14.153718948364258,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "a dimensional constant",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 312
+      },
+      "ordered_context": {
+        "span": [
+          19,
+          21
+        ],
+        "score": 14.153718948364258,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "a dimensional constant",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 12246
+      },
+      "bounded_context_30": {
+        "span": [
+          19,
+          21
+        ],
+        "score": 14.153718948364258,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "a dimensional constant",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 4245
+      }
+    }
+  },
+  {
+    "id": "5705f7c875f01819005e77e0",
+    "policies": {
+      "independent_all": {
+        "span": [
+          147,
+          149
+        ],
+        "score": 12.962481498718262,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "international metropolitan region",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 448
+      },
+      "independent_context": {
+        "span": [
+          147,
+          149
+        ],
+        "score": 12.962481498718262,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "international metropolitan region",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 310
+      },
+      "ordered_context": {
+        "span": [
+          147,
+          149
+        ],
+        "score": 12.962481498718262,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "international metropolitan region",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 12090
+      },
+      "bounded_context_30": {
+        "span": [
+          147,
+          149
+        ],
+        "score": 12.962481498718262,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "international metropolitan region",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 4215
+      }
+    }
+  },
+  {
+    "id": "57060f3e75f01819005e7922",
+    "policies": {
+      "independent_all": {
+        "span": [
+          12,
+          14
+        ],
+        "score": 13.547215461730957,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Downtown San Diego",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 448
+      },
+      "independent_context": {
+        "span": [
+          12,
+          14
+        ],
+        "score": 13.547215461730957,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Downtown San Diego",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 124
+      },
+      "ordered_context": {
+        "span": [
+          12,
+          14
+        ],
+        "score": 13.547215461730957,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Downtown San Diego",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 1953
+      },
+      "bounded_context_30": {
+        "span": [
+          12,
+          14
+        ],
+        "score": 13.547215461730957,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Downtown San Diego",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 1425
+      }
+    }
+  },
+  {
+    "id": "57060f3e75f01819005e7924",
+    "policies": {
+      "independent_all": {
+        "span": [
+          73,
+          74
+        ],
+        "score": 13.57503080368042,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "North County",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 592
+      },
+      "independent_context": {
+        "span": [
+          73,
+          74
+        ],
+        "score": 13.57503080368042,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "North County",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 124
+      },
+      "ordered_context": {
+        "span": [
+          73,
+          74
+        ],
+        "score": 13.57503080368042,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "North County",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 1953
+      },
+      "bounded_context_30": {
+        "span": [
+          73,
+          74
+        ],
+        "score": 13.57503080368042,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "North County",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 1425
+      }
+    }
+  },
+  {
+    "id": "57269aa65951b619008f77ab",
+    "policies": {
+      "independent_all": {
+        "span": [
+          29,
+          30
+        ],
+        "score": 13.744713306427002,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "administrative law",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 592
+      },
+      "independent_context": {
+        "span": [
+          29,
+          30
+        ],
+        "score": 13.744713306427002,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "administrative law",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 556
+      },
+      "ordered_context": {
+        "span": [
+          29,
+          30
+        ],
+        "score": 13.744713306427002,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "administrative law",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 38781
+      },
+      "bounded_context_30": {
+        "span": [
+          29,
+          30
+        ],
+        "score": 13.744713306427002,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "administrative law",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 7905
+      }
+    }
+  },
+  {
+    "id": "5727d6154b864d1900163e34",
+    "policies": {
+      "independent_all": {
+        "span": [
+          23,
+          26
+        ],
+        "score": 14.308791160583496,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "$38,000",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 592
+      },
+      "independent_context": {
+        "span": [
+          23,
+          26
+        ],
+        "score": 14.308791160583496,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "$38,000",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 348
+      },
+      "ordered_context": {
+        "span": [
+          23,
+          26
+        ],
+        "score": 14.308791160583496,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "$38,000",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 15225
+      },
+      "bounded_context_30": {
+        "span": [
+          23,
+          26
+        ],
+        "score": 14.308791160583496,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "$38,000",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 4785
+      }
+    }
+  },
+  {
+    "id": "573314e3d058e614000b56f2",
+    "policies": {
+      "independent_all": {
+        "span": [
+          87,
+          90
+        ],
+        "score": 13.614418029785156,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "UNESCO World Heritage Site",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 592
+      },
+      "independent_context": {
+        "span": [
+          87,
+          90
+        ],
+        "score": 13.614418029785156,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "UNESCO World Heritage Site",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 342
+      },
+      "ordered_context": {
+        "span": [
+          87,
+          90
+        ],
+        "score": 13.614418029785156,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "UNESCO World Heritage Site",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 14706
+      },
+      "bounded_context_30": {
+        "span": [
+          87,
+          90
+        ],
+        "score": 13.614418029785156,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "UNESCO World Heritage Site",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 4695
+      }
+    }
+  },
+  {
+    "id": "572883a33acd2414000dfa7a",
+    "policies": {
+      "independent_all": {
+        "span": [
+          35,
+          40
+        ],
+        "score": 13.920223236083984,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Han Chinese and Khitans",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 592
+      },
+      "independent_context": {
+        "span": [
+          35,
+          40
+        ],
+        "score": 13.920223236083984,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Han Chinese and Khitans",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 538
+      },
+      "ordered_context": {
+        "span": [
+          35,
+          40
+        ],
+        "score": 13.920223236083984,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Han Chinese and Khitans",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 36315
+      },
+      "bounded_context_30": {
+        "span": [
+          35,
+          40
+        ],
+        "score": 13.920223236083984,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Han Chinese and Khitans",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 7635
+      }
+    }
+  },
+  {
+    "id": "5705fc3a52bb89140068976d",
+    "policies": {
+      "independent_all": {
+        "span": [
+          88,
+          89
+        ],
+        "score": 13.06880521774292,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "very rare",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 592
+      },
+      "independent_context": {
+        "span": [
+          88,
+          89
+        ],
+        "score": 13.06880521774292,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "very rare",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 186
+      },
+      "ordered_context": {
+        "span": [
+          88,
+          89
+        ],
+        "score": 13.06880521774292,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "very rare",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 4371
+      },
+      "bounded_context_30": {
+        "span": [
+          88,
+          89
+        ],
+        "score": 13.06880521774292,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "very rare",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 2355
+      }
+    }
+  },
+  {
+    "id": "571cd88ddd7acb1400e4c18f",
+    "policies": {
+      "independent_all": {
+        "span": [
+          136,
+          139
+        ],
+        "score": 11.747920513153076,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "exothermic",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 592
+      },
+      "independent_context": {
+        "span": [
+          136,
+          139
+        ],
+        "score": 11.747920513153076,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "exothermic",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 250
+      },
+      "ordered_context": {
+        "span": [
+          136,
+          139
+        ],
+        "score": 11.747920513153076,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "exothermic",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 7875
+      },
+      "bounded_context_30": {
+        "span": [
+          136,
+          139
+        ],
+        "score": 11.747920513153076,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "exothermic",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 3315
+      }
+    }
+  },
+  {
+    "id": "5726926a5951b619008f770d",
+    "policies": {
+      "independent_all": {
+        "span": [
+          175,
+          175
+        ],
+        "score": 12.592545509338379,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "2012",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 592
+      },
+      "independent_context": {
+        "span": [
+          175,
+          175
+        ],
+        "score": 12.592545509338379,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "2012",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 526
+      },
+      "ordered_context": {
+        "span": [
+          175,
+          175
+        ],
+        "score": 12.592545509338379,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "2012",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 34716
+      },
+      "bounded_context_30": {
+        "span": [
+          175,
+          175
+        ],
+        "score": 12.592545509338379,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "2012",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 7455
+      }
+    }
+  },
+  {
+    "id": "5727dc473acd2414000dee45",
+    "policies": {
+      "independent_all": {
+        "span": [
+          121,
+          121
+        ],
+        "score": 11.577600479125977,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "three",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 768
+      },
+      "independent_context": {
+        "span": [
+          121,
+          121
+        ],
+        "score": 11.577600479125977,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "three",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 320
+      },
+      "ordered_context": {
+        "span": [
+          121,
+          121
+        ],
+        "score": 11.577600479125977,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "three",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 12880
+      },
+      "bounded_context_30": {
+        "span": [
+          121,
+          121
+        ],
+        "score": 11.577600479125977,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "three",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 4365
+      }
+    }
+  },
+  {
+    "id": "57302a3aa23a5019007fced2",
+    "policies": {
+      "independent_all": {
+        "span": [
+          97,
+          98
+        ],
+        "score": 13.130290508270264,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Sharia",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 768
+      },
+      "independent_context": {
+        "span": [
+          97,
+          98
+        ],
+        "score": 13.130290508270264,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Sharia",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 236
+      },
+      "ordered_context": {
+        "span": [
+          97,
+          98
+        ],
+        "score": 13.130290508270264,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Sharia",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 7021
+      },
+      "bounded_context_30": {
+        "span": [
+          97,
+          98
+        ],
+        "score": 13.130290508270264,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Sharia",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 3105
+      }
+    }
+  },
+  {
+    "id": "5728661e2ca10214002da2ec",
+    "policies": {
+      "independent_all": {
+        "span": [
+          0,
+          0
+        ],
+        "score": 10.860621929168701,
+        "valid_context_interval": false,
+        "legal30": false,
+        "prediction": "",
+        "exact": 0,
+        "f1": 0,
+        "candidates_or_positions": 768
+      },
+      "independent_context": {
+        "span": [
+          309,
+          310
+        ],
+        "score": 10.64395809173584,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Song dynasty",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 616
+      },
+      "ordered_context": {
+        "span": [
+          309,
+          310
+        ],
+        "score": 10.64395809173584,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Song dynasty",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 47586
+      },
+      "bounded_context_30": {
+        "span": [
+          309,
+          310
+        ],
+        "score": 10.64395809173584,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Song dynasty",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 8805
+      }
+    }
+  },
+  {
+    "id": "5733dc95d058e614000b644d",
+    "policies": {
+      "independent_all": {
+        "span": [
+          128,
+          130
+        ],
+        "score": 13.178661823272705,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "ignored the warning",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 768
+      },
+      "independent_context": {
+        "span": [
+          128,
+          130
+        ],
+        "score": 13.178661823272705,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "ignored the warning",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 258
+      },
+      "ordered_context": {
+        "span": [
+          128,
+          130
+        ],
+        "score": 13.178661823272705,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "ignored the warning",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 8385
+      },
+      "bounded_context_30": {
+        "span": [
+          128,
+          130
+        ],
+        "score": 13.178661823272705,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "ignored the warning",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 3435
+      }
+    }
+  },
+  {
+    "id": "57269bb8708984140094cb98",
+    "policies": {
+      "independent_all": {
+        "span": [
+          296,
+          297
+        ],
+        "score": 12.982782363891602,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Treaty provisions",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 768
+      },
+      "independent_context": {
+        "span": [
+          296,
+          297
+        ],
+        "score": 12.982782363891602,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Treaty provisions",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 736
+      },
+      "ordered_context": {
+        "span": [
+          296,
+          297
+        ],
+        "score": 12.982782363891602,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Treaty provisions",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 67896
+      },
+      "bounded_context_30": {
+        "span": [
+          296,
+          297
+        ],
+        "score": 12.982782363891602,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Treaty provisions",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 10605
+      }
+    }
+  },
+  {
+    "id": "57376828c3c5551400e51ebc",
+    "policies": {
+      "independent_all": {
+        "span": [
+          136,
+          136
+        ],
+        "score": 12.750704765319824,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "ambiguous",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 768
+      },
+      "independent_context": {
+        "span": [
+          136,
+          136
+        ],
+        "score": 12.750704765319824,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "ambiguous",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 478
+      },
+      "ordered_context": {
+        "span": [
+          136,
+          136
+        ],
+        "score": 12.750704765319824,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "ambiguous",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 28680
+      },
+      "bounded_context_30": {
+        "span": [
+          136,
+          136
+        ],
+        "score": 12.750704765319824,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "ambiguous",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 6735
+      }
+    }
+  },
+  {
+    "id": "572faec7b2c2fd1400568334",
+    "policies": {
+      "independent_all": {
+        "span": [
+          46,
+          49
+        ],
+        "score": 13.519660949707031,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Enric Miralles",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 768
+      },
+      "independent_context": {
+        "span": [
+          46,
+          49
+        ],
+        "score": 13.519660949707031,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Enric Miralles",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 302
+      },
+      "ordered_context": {
+        "span": [
+          46,
+          49
+        ],
+        "score": 13.519660949707031,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Enric Miralles",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 11476
+      },
+      "bounded_context_30": {
+        "span": [
+          46,
+          49
+        ],
+        "score": 13.519660949707031,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Enric Miralles",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 4095
+      }
+    }
+  },
+  {
+    "id": "572f5875947a6a140053c89b",
+    "policies": {
+      "independent_all": {
+        "span": [
+          35,
+          37
+        ],
+        "score": 11.338757038116455,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Fu\u00dfach",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 768
+      },
+      "independent_context": {
+        "span": [
+          35,
+          37
+        ],
+        "score": 11.338757038116455,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Fu\u00dfach",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 258
+      },
+      "ordered_context": {
+        "span": [
+          35,
+          37
+        ],
+        "score": 11.338757038116455,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Fu\u00dfach",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 8385
+      },
+      "bounded_context_30": {
+        "span": [
+          35,
+          37
+        ],
+        "score": 11.338757038116455,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Fu\u00dfach",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 3435
+      }
+    }
+  },
+  {
+    "id": "57287b4a4b864d1900164a2a",
+    "policies": {
+      "independent_all": {
+        "span": [
+          78,
+          81
+        ],
+        "score": 12.33521318435669,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Il milione",
+        "exact": 0,
+        "f1": 0,
+        "candidates_or_positions": 472
+      },
+      "independent_context": {
+        "span": [
+          78,
+          81
+        ],
+        "score": 12.33521318435669,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Il milione",
+        "exact": 0,
+        "f1": 0,
+        "candidates_or_positions": 358
+      },
+      "ordered_context": {
+        "span": [
+          78,
+          81
+        ],
+        "score": 12.33521318435669,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Il milione",
+        "exact": 0,
+        "f1": 0,
+        "candidates_or_positions": 16110
+      },
+      "bounded_context_30": {
+        "span": [
+          78,
+          81
+        ],
+        "score": 12.33521318435669,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Il milione",
+        "exact": 0,
+        "f1": 0,
+        "candidates_or_positions": 4935
+      }
+    }
+  },
+  {
+    "id": "57339ad74776f41900660e89",
+    "policies": {
+      "independent_all": {
+        "span": [
+          65,
+          65
+        ],
+        "score": 11.308971881866455,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Warsaw",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 472
+      },
+      "independent_context": {
+        "span": [
+          65,
+          65
+        ],
+        "score": 11.308971881866455,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Warsaw",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 230
+      },
+      "ordered_context": {
+        "span": [
+          65,
+          65
+        ],
+        "score": 11.308971881866455,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Warsaw",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 6670
+      },
+      "bounded_context_30": {
+        "span": [
+          65,
+          65
+        ],
+        "score": 11.308971881866455,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Warsaw",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 3015
+      }
+    }
+  },
+  {
+    "id": "570961aa200fba1400367f19",
+    "policies": {
+      "independent_all": {
+        "span": [
+          196,
+          199
+        ],
+        "score": 13.52538776397705,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "3.5 million",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 472
+      },
+      "independent_context": {
+        "span": [
+          196,
+          199
+        ],
+        "score": 13.52538776397705,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "3.5 million",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 444
+      },
+      "ordered_context": {
+        "span": [
+          196,
+          199
+        ],
+        "score": 13.52538776397705,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "3.5 million",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 24753
+      },
+      "bounded_context_30": {
+        "span": [
+          196,
+          199
+        ],
+        "score": 13.52538776397705,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "3.5 million",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 6225
+      }
+    }
+  },
+  {
+    "id": "572a13841d0469140077973e",
+    "policies": {
+      "independent_all": {
+        "span": [
+          44,
+          44
+        ],
+        "score": 12.31734848022461,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Economist",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 472
+      },
+      "independent_context": {
+        "span": [
+          44,
+          44
+        ],
+        "score": 12.31734848022461,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Economist",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 210
+      },
+      "ordered_context": {
+        "span": [
+          44,
+          44
+        ],
+        "score": 12.31734848022461,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Economist",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 5565
+      },
+      "bounded_context_30": {
+        "span": [
+          44,
+          44
+        ],
+        "score": 12.31734848022461,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Economist",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 2715
+      }
+    }
+  },
+  {
+    "id": "572fbea404bcaa1900d76c5f",
+    "policies": {
+      "independent_all": {
+        "span": [
+          0,
+          0
+        ],
+        "score": 10.453450679779053,
+        "valid_context_interval": false,
+        "legal30": false,
+        "prediction": "",
+        "exact": 0,
+        "f1": 0,
+        "candidates_or_positions": 472
+      },
+      "independent_context": {
+        "span": [
+          133,
+          134
+        ],
+        "score": 9.359322547912598,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "cannot vote",
+        "exact": 0,
+        "f1": 0.6666666666666666,
+        "candidates_or_positions": 412
+      },
+      "ordered_context": {
+        "span": [
+          133,
+          134
+        ],
+        "score": 9.359322547912598,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "cannot vote",
+        "exact": 0,
+        "f1": 0.6666666666666666,
+        "candidates_or_positions": 21321
+      },
+      "bounded_context_30": {
+        "span": [
+          133,
+          134
+        ],
+        "score": 9.359322547912598,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "cannot vote",
+        "exact": 0,
+        "f1": 0.6666666666666666,
+        "candidates_or_positions": 5745
+      }
+    }
+  },
+  {
+    "id": "572f59b4a23a5019007fc587",
+    "policies": {
+      "independent_all": {
+        "span": [
+          81,
+          85
+        ],
+        "score": 13.81965160369873,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "greater density of cold water",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 472
+      },
+      "independent_context": {
+        "span": [
+          81,
+          85
+        ],
+        "score": 13.81965160369873,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "greater density of cold water",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 364
+      },
+      "ordered_context": {
+        "span": [
+          81,
+          85
+        ],
+        "score": 13.81965160369873,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "greater density of cold water",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 16653
+      },
+      "bounded_context_30": {
+        "span": [
+          81,
+          85
+        ],
+        "score": 13.81965160369873,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "greater density of cold water",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 5025
+      }
+    }
+  },
+  {
+    "id": "56e17644e3433e1400422f41",
+    "policies": {
+      "independent_all": {
+        "span": [
+          49,
+          51
+        ],
+        "score": 12.396756172180176,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "computational complexity theory",
+        "exact": 0,
+        "f1": 0,
+        "candidates_or_positions": 472
+      },
+      "independent_context": {
+        "span": [
+          49,
+          51
+        ],
+        "score": 12.396756172180176,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "computational complexity theory",
+        "exact": 0,
+        "f1": 0,
+        "candidates_or_positions": 258
+      },
+      "ordered_context": {
+        "span": [
+          49,
+          51
+        ],
+        "score": 12.396756172180176,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "computational complexity theory",
+        "exact": 0,
+        "f1": 0,
+        "candidates_or_positions": 8385
+      },
+      "bounded_context_30": {
+        "span": [
+          49,
+          51
+        ],
+        "score": 12.396756172180176,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "computational complexity theory",
+        "exact": 0,
+        "f1": 0,
+        "candidates_or_positions": 3435
+      }
+    }
+  },
+  {
+    "id": "57274e145951b619008f87e7",
+    "policies": {
+      "independent_all": {
+        "span": [
+          45,
+          47
+        ],
+        "score": 13.50817346572876,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "aided' schools",
+        "exact": 0,
+        "f1": 0.6666666666666666,
+        "candidates_or_positions": 472
+      },
+      "independent_context": {
+        "span": [
+          45,
+          47
+        ],
+        "score": 13.50817346572876,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "aided' schools",
+        "exact": 0,
+        "f1": 0.6666666666666666,
+        "candidates_or_positions": 334
+      },
+      "ordered_context": {
+        "span": [
+          45,
+          47
+        ],
+        "score": 13.50817346572876,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "aided' schools",
+        "exact": 0,
+        "f1": 0.6666666666666666,
+        "candidates_or_positions": 14028
+      },
+      "bounded_context_30": {
+        "span": [
+          45,
+          47
+        ],
+        "score": 13.50817346572876,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "aided' schools",
+        "exact": 0,
+        "f1": 0.6666666666666666,
+        "candidates_or_positions": 4575
+      }
+    }
+  },
+  {
+    "id": "5730b7ce069b5314008322c7",
+    "policies": {
+      "independent_all": {
+        "span": [
+          199,
+          200
+        ],
+        "score": 12.876993179321289,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "racket",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 510
+      },
+      "independent_context": {
+        "span": [
+          199,
+          200
+        ],
+        "score": 12.876993179321289,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "racket",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 482
+      },
+      "ordered_context": {
+        "span": [
+          199,
+          200
+        ],
+        "score": 12.876993179321289,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "racket",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 29161
+      },
+      "bounded_context_30": {
+        "span": [
+          199,
+          200
+        ],
+        "score": 12.876993179321289,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "racket",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 6795
+      }
+    }
+  },
+  {
+    "id": "5727e8424b864d1900163fc2",
+    "policies": {
+      "independent_all": {
+        "span": [
+          70,
+          71
+        ],
+        "score": 13.991479396820068,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Inherited wealth",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 510
+      },
+      "independent_context": {
+        "span": [
+          70,
+          71
+        ],
+        "score": 13.991479396820068,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Inherited wealth",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 216
+      },
+      "ordered_context": {
+        "span": [
+          70,
+          71
+        ],
+        "score": 13.991479396820068,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Inherited wealth",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 5886
+      },
+      "bounded_context_30": {
+        "span": [
+          70,
+          71
+        ],
+        "score": 13.991479396820068,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Inherited wealth",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 2805
+      }
+    }
+  },
+  {
+    "id": "57338007d058e614000b5bda",
+    "policies": {
+      "independent_all": {
+        "span": [
+          28,
+          30
+        ],
+        "score": 13.80868911743164,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "multi-cultural",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 510
+      },
+      "independent_context": {
+        "span": [
+          28,
+          30
+        ],
+        "score": 13.80868911743164,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "multi-cultural",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 304
+      },
+      "ordered_context": {
+        "span": [
+          28,
+          30
+        ],
+        "score": 13.80868911743164,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "multi-cultural",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 11628
+      },
+      "bounded_context_30": {
+        "span": [
+          28,
+          30
+        ],
+        "score": 13.80868911743164,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "multi-cultural",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 4125
+      }
+    }
+  },
+  {
+    "id": "571cb27fdd7acb1400e4c136",
+    "policies": {
+      "independent_all": {
+        "span": [
+          105,
+          107
+        ],
+        "score": 11.64496660232544,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "lower global temperatures",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 510
+      },
+      "independent_context": {
+        "span": [
+          105,
+          107
+        ],
+        "score": 11.64496660232544,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "lower global temperatures",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 352
+      },
+      "ordered_context": {
+        "span": [
+          105,
+          107
+        ],
+        "score": 11.64496660232544,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "lower global temperatures",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 15576
+      },
+      "bounded_context_30": {
+        "span": [
+          105,
+          107
+        ],
+        "score": 11.64496660232544,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "lower global temperatures",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 4845
+      }
+    }
+  },
+  {
+    "id": "5730876a396df9190009617c",
+    "policies": {
+      "independent_all": {
+        "span": [
+          121,
+          121
+        ],
+        "score": 12.975637912750244,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "imperialism",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 510
+      },
+      "independent_context": {
+        "span": [
+          121,
+          121
+        ],
+        "score": 12.975637912750244,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "imperialism",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 408
+      },
+      "ordered_context": {
+        "span": [
+          121,
+          121
+        ],
+        "score": 12.975637912750244,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "imperialism",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 20910
+      },
+      "bounded_context_30": {
+        "span": [
+          121,
+          121
+        ],
+        "score": 12.975637912750244,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "imperialism",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 5685
+      }
+    }
+  },
+  {
+    "id": "5705f7c875f01819005e77de",
+    "policies": {
+      "independent_all": {
+        "span": [
+          96,
+          96
+        ],
+        "score": 12.26933479309082,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "suburban",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 510
+      },
+      "independent_context": {
+        "span": [
+          96,
+          96
+        ],
+        "score": 12.26933479309082,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "suburban",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 310
+      },
+      "ordered_context": {
+        "span": [
+          96,
+          96
+        ],
+        "score": 12.26933479309082,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "suburban",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 12090
+      },
+      "bounded_context_30": {
+        "span": [
+          96,
+          96
+        ],
+        "score": 12.26933479309082,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "suburban",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 4215
+      }
+    }
+  },
+  {
+    "id": "5725e748ec44d21400f3d736",
+    "policies": {
+      "independent_all": {
+        "span": [
+          32,
+          32
+        ],
+        "score": 11.609241485595703,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "decades",
+        "exact": 0,
+        "f1": 0.6666666666666666,
+        "candidates_or_positions": 510
+      },
+      "independent_context": {
+        "span": [
+          32,
+          32
+        ],
+        "score": 11.609241485595703,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "decades",
+        "exact": 0,
+        "f1": 0.6666666666666666,
+        "candidates_or_positions": 188
+      },
+      "ordered_context": {
+        "span": [
+          32,
+          32
+        ],
+        "score": 11.609241485595703,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "decades",
+        "exact": 0,
+        "f1": 0.6666666666666666,
+        "candidates_or_positions": 4465
+      },
+      "bounded_context_30": {
+        "span": [
+          32,
+          32
+        ],
+        "score": 11.609241485595703,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "decades",
+        "exact": 0,
+        "f1": 0.6666666666666666,
+        "candidates_or_positions": 2385
+      }
+    }
+  },
+  {
+    "id": "57332f81d058e614000b577a",
+    "policies": {
+      "independent_all": {
+        "span": [
+          138,
+          143
+        ],
+        "score": 13.744745254516602,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "UNESCO's World Heritage list",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 510
+      },
+      "independent_context": {
+        "span": [
+          138,
+          143
+        ],
+        "score": 13.744745254516602,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "UNESCO's World Heritage list",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 260
+      },
+      "ordered_context": {
+        "span": [
+          138,
+          143
+        ],
+        "score": 13.744745254516602,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "UNESCO's World Heritage list",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 8515
+      },
+      "bounded_context_30": {
+        "span": [
+          138,
+          143
+        ],
+        "score": 13.744745254516602,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "UNESCO's World Heritage list",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 3465
+      }
+    }
+  },
+  {
+    "id": "57339902d058e614000b5e74",
+    "policies": {
+      "independent_all": {
+        "span": [
+          99,
+          104
+        ],
+        "score": 12.316574573516846,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "more than 10,000 m2",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 558
+      },
+      "independent_context": {
+        "span": [
+          99,
+          104
+        ],
+        "score": 12.316574573516846,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "more than 10,000 m2",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 270
+      },
+      "ordered_context": {
+        "span": [
+          99,
+          104
+        ],
+        "score": 12.316574573516846,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "more than 10,000 m2",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 9180
+      },
+      "bounded_context_30": {
+        "span": [
+          99,
+          104
+        ],
+        "score": 12.316574573516846,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "more than 10,000 m2",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 3615
+      }
+    }
+  },
+  {
+    "id": "56e1ec83cd28a01900c67c0a",
+    "policies": {
+      "independent_all": {
+        "span": [
+          14,
+          17
+        ],
+        "score": 12.249133110046387,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "integer factorization problem",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 558
+      },
+      "independent_context": {
+        "span": [
+          14,
+          17
+        ],
+        "score": 12.249133110046387,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "integer factorization problem",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 468
+      },
+      "ordered_context": {
+        "span": [
+          14,
+          17
+        ],
+        "score": 12.249133110046387,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "integer factorization problem",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 27495
+      },
+      "bounded_context_30": {
+        "span": [
+          14,
+          17
+        ],
+        "score": 12.249133110046387,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "integer factorization problem",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 6585
+      }
+    }
+  },
+  {
+    "id": "5727478cf1498d1400e8f59d",
+    "policies": {
+      "independent_all": {
+        "span": [
+          98,
+          100
+        ],
+        "score": 14.006250381469727,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "peer tuitions",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 558
+      },
+      "independent_context": {
+        "span": [
+          98,
+          100
+        ],
+        "score": 14.006250381469727,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "peer tuitions",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 306
+      },
+      "ordered_context": {
+        "span": [
+          98,
+          100
+        ],
+        "score": 14.006250381469727,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "peer tuitions",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 11781
+      },
+      "bounded_context_30": {
+        "span": [
+          98,
+          100
+        ],
+        "score": 14.006250381469727,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "peer tuitions",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 4155
+      }
+    }
+  },
+  {
+    "id": "5725c28a271a42140099d14e",
+    "policies": {
+      "independent_all": {
+        "span": [
+          35,
+          39
+        ],
+        "score": 12.594903945922852,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "direct effect or indirect effect",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 558
+      },
+      "independent_context": {
+        "span": [
+          35,
+          39
+        ],
+        "score": 12.594903945922852,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "direct effect or indirect effect",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 236
+      },
+      "ordered_context": {
+        "span": [
+          35,
+          39
+        ],
+        "score": 12.594903945922852,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "direct effect or indirect effect",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 7021
+      },
+      "bounded_context_30": {
+        "span": [
+          35,
+          39
+        ],
+        "score": 12.594903945922852,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "direct effect or indirect effect",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 3105
+      }
+    }
+  },
+  {
+    "id": "57268c01dd62a815002e8915",
+    "policies": {
+      "independent_all": {
+        "span": [
+          212,
+          232
+        ],
+        "score": 13.412583827972412,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "accidental introduction of the Mnemiopsis-eating North American ctenophore Beroe ovata",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 558
+      },
+      "independent_context": {
+        "span": [
+          212,
+          232
+        ],
+        "score": 13.412583827972412,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "accidental introduction of the Mnemiopsis-eating North American ctenophore Beroe ovata",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 508
+      },
+      "ordered_context": {
+        "span": [
+          212,
+          232
+        ],
+        "score": 13.412583827972412,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "accidental introduction of the Mnemiopsis-eating North American ctenophore Beroe ovata",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 32385
+      },
+      "bounded_context_30": {
+        "span": [
+          212,
+          232
+        ],
+        "score": 13.412583827972412,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "accidental introduction of the Mnemiopsis-eating North American ctenophore Beroe ovata",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 7185
+      }
+    }
+  },
+  {
+    "id": "57337ddc4776f41900660bbe",
+    "policies": {
+      "independent_all": {
+        "span": [
+          148,
+          154
+        ],
+        "score": 14.067681312561035,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "to clean them of plants and sediments",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 558
+      },
+      "independent_context": {
+        "span": [
+          148,
+          154
+        ],
+        "score": 14.067681312561035,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "to clean them of plants and sediments",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 284
+      },
+      "ordered_context": {
+        "span": [
+          148,
+          154
+        ],
+        "score": 14.067681312561035,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "to clean them of plants and sediments",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 10153
+      },
+      "bounded_context_30": {
+        "span": [
+          148,
+          154
+        ],
+        "score": 14.067681312561035,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "to clean them of plants and sediments",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 3825
+      }
+    }
+  },
+  {
+    "id": "57060cc352bb891400689811",
+    "policies": {
+      "independent_all": {
+        "span": [
+          43,
+          44
+        ],
+        "score": 11.394824028015137,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Los Angeles",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 558
+      },
+      "independent_context": {
+        "span": [
+          43,
+          44
+        ],
+        "score": 11.394824028015137,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Los Angeles",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 134
+      },
+      "ordered_context": {
+        "span": [
+          43,
+          44
+        ],
+        "score": 11.394824028015137,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Los Angeles",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 2278
+      },
+      "bounded_context_30": {
+        "span": [
+          43,
+          44
+        ],
+        "score": 11.394824028015137,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Los Angeles",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 1575
+      }
+    }
+  },
+  {
+    "id": "5728855d3acd2414000dfa8f",
+    "policies": {
+      "independent_all": {
+        "span": [
+          87,
+          89
+        ],
+        "score": 10.451255798339844,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "the Korean King",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 558
+      },
+      "independent_context": {
+        "span": [
+          87,
+          89
+        ],
+        "score": 10.451255798339844,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "the Korean King",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 242
+      },
+      "ordered_context": {
+        "span": [
+          87,
+          89
+        ],
+        "score": 10.451255798339844,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "the Korean King",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 7381
+      },
+      "bounded_context_30": {
+        "span": [
+          87,
+          89
+        ],
+        "score": 10.451255798339844,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "the Korean King",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 3195
+      }
+    }
+  },
+  {
+    "id": "5733a560d058e614000b5f77",
+    "policies": {
+      "independent_all": {
+        "span": [
+          0,
+          0
+        ],
+        "score": 10.562924861907959,
+        "valid_context_interval": false,
+        "legal30": false,
+        "prediction": "",
+        "exact": 0,
+        "f1": 0,
+        "candidates_or_positions": 622
+      },
+      "independent_context": {
+        "span": [
+          29,
+          29
+        ],
+        "score": 2.3900221288204193,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "legend",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 276
+      },
+      "ordered_context": {
+        "span": [
+          29,
+          29
+        ],
+        "score": 2.3900221288204193,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "legend",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 9591
+      },
+      "bounded_context_30": {
+        "span": [
+          29,
+          29
+        ],
+        "score": 2.3900221288204193,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "legend",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 3705
+      }
+    }
+  },
+  {
+    "id": "57332b66d058e614000b5759",
+    "policies": {
+      "independent_all": {
+        "span": [
+          42,
+          45
+        ],
+        "score": 13.410550594329834,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "areas controlled by Russia",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 622
+      },
+      "independent_context": {
+        "span": [
+          42,
+          45
+        ],
+        "score": 13.410550594329834,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "areas controlled by Russia",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 266
+      },
+      "ordered_context": {
+        "span": [
+          42,
+          45
+        ],
+        "score": 13.410550594329834,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "areas controlled by Russia",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 8911
+      },
+      "bounded_context_30": {
+        "span": [
+          42,
+          45
+        ],
+        "score": 13.410550594329834,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "areas controlled by Russia",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 3555
+      }
+    }
+  },
+  {
+    "id": "5725ec8289a1e219009ac0b0",
+    "policies": {
+      "independent_all": {
+        "span": [
+          230,
+          230
+        ],
+        "score": 12.68767499923706,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "1914",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 622
+      },
+      "independent_context": {
+        "span": [
+          230,
+          230
+        ],
+        "score": 12.68767499923706,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "1914",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 586
+      },
+      "ordered_context": {
+        "span": [
+          230,
+          230
+        ],
+        "score": 12.68767499923706,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "1914",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 43071
+      },
+      "bounded_context_30": {
+        "span": [
+          230,
+          230
+        ],
+        "score": 12.68767499923706,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "1914",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 8355
+      }
+    }
+  },
+  {
+    "id": "573382d24776f41900660c3b",
+    "policies": {
+      "independent_all": {
+        "span": [
+          203,
+          209
+        ],
+        "score": 13.928568363189697,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "191.766 billion PLN",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 622
+      },
+      "independent_context": {
+        "span": [
+          203,
+          209
+        ],
+        "score": 13.928568363189697,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "191.766 billion PLN",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 556
+      },
+      "ordered_context": {
+        "span": [
+          203,
+          209
+        ],
+        "score": 13.928568363189697,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "191.766 billion PLN",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 38781
+      },
+      "bounded_context_30": {
+        "span": [
+          203,
+          209
+        ],
+        "score": 13.928568363189697,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "191.766 billion PLN",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 7905
+      }
+    }
+  },
+  {
+    "id": "57286c8cff5b5019007da21b",
+    "policies": {
+      "independent_all": {
+        "span": [
+          76,
+          79
+        ],
+        "score": 12.686766147613525,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Kong Duancao",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 622
+      },
+      "independent_context": {
+        "span": [
+          76,
+          79
+        ],
+        "score": 12.686766147613525,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Kong Duancao",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 450
+      },
+      "ordered_context": {
+        "span": [
+          76,
+          79
+        ],
+        "score": 12.686766147613525,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Kong Duancao",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 25425
+      },
+      "bounded_context_30": {
+        "span": [
+          76,
+          79
+        ],
+        "score": 12.686766147613525,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Kong Duancao",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 6315
+      }
+    }
+  },
+  {
+    "id": "57309564069b5314008321a5",
+    "policies": {
+      "independent_all": {
+        "span": [
+          17,
+          17
+        ],
+        "score": 12.664621829986572,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "1919",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 622
+      },
+      "independent_context": {
+        "span": [
+          17,
+          17
+        ],
+        "score": 12.664621829986572,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "1919",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 334
+      },
+      "ordered_context": {
+        "span": [
+          17,
+          17
+        ],
+        "score": 12.664621829986572,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "1919",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 14028
+      },
+      "bounded_context_30": {
+        "span": [
+          17,
+          17
+        ],
+        "score": 12.664621829986572,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "1919",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 4575
+      }
+    }
+  },
+  {
+    "id": "57097c8fed30961900e841f2",
+    "policies": {
+      "independent_all": {
+        "span": [
+          135,
+          137
+        ],
+        "score": 13.116390705108643,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Welfare Cash Card",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 622
+      },
+      "independent_context": {
+        "span": [
+          135,
+          137
+        ],
+        "score": 13.116390705108643,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Welfare Cash Card",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 288
+      },
+      "ordered_context": {
+        "span": [
+          135,
+          137
+        ],
+        "score": 13.116390705108643,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Welfare Cash Card",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 10440
+      },
+      "bounded_context_30": {
+        "span": [
+          135,
+          137
+        ],
+        "score": 13.116390705108643,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Welfare Cash Card",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 3885
+      }
+    }
+  },
+  {
+    "id": "572ff56304bcaa1900d76f31",
+    "policies": {
+      "independent_all": {
+        "span": [
+          104,
+          110
+        ],
+        "score": 14.403900623321533,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Wijk bij Duurstede",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 622
+      },
+      "independent_context": {
+        "span": [
+          104,
+          110
+        ],
+        "score": 14.403900623321533,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Wijk bij Duurstede",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 270
+      },
+      "ordered_context": {
+        "span": [
+          104,
+          110
+        ],
+        "score": 14.403900623321533,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Wijk bij Duurstede",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 9180
+      },
+      "bounded_context_30": {
+        "span": [
+          104,
+          110
+        ],
+        "score": 14.403900623321533,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Wijk bij Duurstede",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 3615
+      }
+    }
+  },
+  {
+    "id": "572fe393947a6a140053cdbd",
+    "policies": {
+      "independent_all": {
+        "span": [
+          7,
+          0
+        ],
+        "score": 9.69831132888794,
+        "valid_context_interval": false,
+        "legal30": false,
+        "prediction": "",
+        "exact": 0,
+        "f1": 0,
+        "candidates_or_positions": 768
+      },
+      "independent_context": {
+        "span": [
+          50,
+          53
+        ],
+        "score": 8.5904860496521,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Hoek van Holland",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 284
+      },
+      "ordered_context": {
+        "span": [
+          50,
+          53
+        ],
+        "score": 8.5904860496521,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Hoek van Holland",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 10153
+      },
+      "bounded_context_30": {
+        "span": [
+          50,
+          53
+        ],
+        "score": 8.5904860496521,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Hoek van Holland",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 3825
+      }
+    }
+  },
+  {
+    "id": "5727e6cbff5b5019007d97f0",
+    "policies": {
+      "independent_all": {
+        "span": [
+          317,
+          321
+        ],
+        "score": 13.185106754302979,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "$759,900",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 768
+      },
+      "independent_context": {
+        "span": [
+          317,
+          321
+        ],
+        "score": 13.185106754302979,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "$759,900",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 714
+      },
+      "ordered_context": {
+        "span": [
+          317,
+          321
+        ],
+        "score": 13.185106754302979,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "$759,900",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 63903
+      },
+      "bounded_context_30": {
+        "span": [
+          317,
+          321
+        ],
+        "score": 13.185106754302979,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "$759,900",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 10275
+      }
+    }
+  },
+  {
+    "id": "57302a3aa23a5019007fcecf",
+    "policies": {
+      "independent_all": {
+        "span": [
+          11,
+          12
+        ],
+        "score": 12.303764820098877,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "The Taliban",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 768
+      },
+      "independent_context": {
+        "span": [
+          11,
+          12
+        ],
+        "score": 12.303764820098877,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "The Taliban",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 236
+      },
+      "ordered_context": {
+        "span": [
+          11,
+          12
+        ],
+        "score": 12.303764820098877,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "The Taliban",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 7021
+      },
+      "bounded_context_30": {
+        "span": [
+          11,
+          12
+        ],
+        "score": 12.303764820098877,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "The Taliban",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 3105
+      }
+    }
+  },
+  {
+    "id": "57265c10f1498d1400e8dd38",
+    "policies": {
+      "independent_all": {
+        "span": [
+          172,
+          172
+        ],
+        "score": 11.880770206451416,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "nerves",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 768
+      },
+      "independent_context": {
+        "span": [
+          172,
+          172
+        ],
+        "score": 11.880770206451416,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "nerves",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 446
+      },
+      "ordered_context": {
+        "span": [
+          172,
+          172
+        ],
+        "score": 11.880770206451416,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "nerves",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 24976
+      },
+      "bounded_context_30": {
+        "span": [
+          172,
+          172
+        ],
+        "score": 11.880770206451416,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "nerves",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 6255
+      }
+    }
+  },
+  {
+    "id": "571a484210f8ca1400304fc1",
+    "policies": {
+      "independent_all": {
+        "span": [
+          185,
+          185
+        ],
+        "score": 12.852839469909668,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "half",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 768
+      },
+      "independent_context": {
+        "span": [
+          185,
+          185
+        ],
+        "score": 12.852839469909668,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "half",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 360
+      },
+      "ordered_context": {
+        "span": [
+          185,
+          185
+        ],
+        "score": 12.852839469909668,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "half",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 16290
+      },
+      "bounded_context_30": {
+        "span": [
+          185,
+          185
+        ],
+        "score": 12.852839469909668,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "half",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 4965
+      }
+    }
+  },
+  {
+    "id": "573009a004bcaa1900d77051",
+    "policies": {
+      "independent_all": {
+        "span": [
+          75,
+          76
+        ],
+        "score": 14.791953563690186,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Lower Lorraine",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 768
+      },
+      "independent_context": {
+        "span": [
+          75,
+          76
+        ],
+        "score": 14.791953563690186,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Lower Lorraine",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 350
+      },
+      "ordered_context": {
+        "span": [
+          75,
+          76
+        ],
+        "score": 14.791953563690186,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Lower Lorraine",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 15400
+      },
+      "bounded_context_30": {
+        "span": [
+          75,
+          76
+        ],
+        "score": 14.791953563690186,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Lower Lorraine",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 4815
+      }
+    }
+  },
+  {
+    "id": "572f57c704bcaa1900d7686e",
+    "policies": {
+      "independent_all": {
+        "span": [
+          41,
+          43
+        ],
+        "score": 13.065101623535156,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Alter Rhein",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 768
+      },
+      "independent_context": {
+        "span": [
+          41,
+          43
+        ],
+        "score": 13.065101623535156,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Alter Rhein",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 278
+      },
+      "ordered_context": {
+        "span": [
+          41,
+          43
+        ],
+        "score": 13.065101623535156,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Alter Rhein",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 9730
+      },
+      "bounded_context_30": {
+        "span": [
+          41,
+          43
+        ],
+        "score": 13.065101623535156,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Alter Rhein",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 3735
+      }
+    }
+  },
+  {
+    "id": "570960cf200fba1400367f03",
+    "policies": {
+      "independent_all": {
+        "span": [
+          136,
+          137
+        ],
+        "score": 12.538156986236572,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "OneDrive",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 768
+      },
+      "independent_context": {
+        "span": [
+          136,
+          137
+        ],
+        "score": 12.538156986236572,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "OneDrive",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 276
+      },
+      "ordered_context": {
+        "span": [
+          136,
+          137
+        ],
+        "score": 12.538156986236572,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "OneDrive",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 9591
+      },
+      "bounded_context_30": {
+        "span": [
+          136,
+          137
+        ],
+        "score": 12.538156986236572,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "OneDrive",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 3705
+      }
+    }
+  },
+  {
+    "id": "572a05eb3f37b31900478657",
+    "policies": {
+      "independent_all": {
+        "span": [
+          148,
+          148
+        ],
+        "score": 11.254785060882568,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "economic",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 572
+      },
+      "independent_context": {
+        "span": [
+          148,
+          148
+        ],
+        "score": 11.254785060882568,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "economic",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 268
+      },
+      "ordered_context": {
+        "span": [
+          148,
+          148
+        ],
+        "score": 11.254785060882568,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "economic",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 9045
+      },
+      "bounded_context_30": {
+        "span": [
+          148,
+          148
+        ],
+        "score": 11.254785060882568,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "economic",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 3585
+      }
+    }
+  },
+  {
+    "id": "5705edcd52bb8914006896cd",
+    "policies": {
+      "independent_all": {
+        "span": [
+          169,
+          173
+        ],
+        "score": 14.207327365875244,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Tehachapi Mountains",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 572
+      },
+      "independent_context": {
+        "span": [
+          169,
+          173
+        ],
+        "score": 14.207327365875244,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Tehachapi Mountains",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 320
+      },
+      "ordered_context": {
+        "span": [
+          169,
+          173
+        ],
+        "score": 14.207327365875244,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Tehachapi Mountains",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 12880
+      },
+      "bounded_context_30": {
+        "span": [
+          169,
+          173
+        ],
+        "score": 14.207327365875244,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Tehachapi Mountains",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 4365
+      }
+    }
+  },
+  {
+    "id": "5727d0f73acd2414000ded15",
+    "policies": {
+      "independent_all": {
+        "span": [
+          116,
+          118
+        ],
+        "score": 13.76915168762207,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "$230 million",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 572
+      },
+      "independent_context": {
+        "span": [
+          116,
+          118
+        ],
+        "score": 13.76915168762207,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "$230 million",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 228
+      },
+      "ordered_context": {
+        "span": [
+          116,
+          118
+        ],
+        "score": 13.76915168762207,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "$230 million",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 6555
+      },
+      "bounded_context_30": {
+        "span": [
+          116,
+          118
+        ],
+        "score": 13.76915168762207,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "$230 million",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 2985
+      }
+    }
+  },
+  {
+    "id": "5725f00938643c19005aced7",
+    "policies": {
+      "independent_all": {
+        "span": [
+          25,
+          29
+        ],
+        "score": 13.789305686950684,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "M. Theo Kearney",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 572
+      },
+      "independent_context": {
+        "span": [
+          25,
+          29
+        ],
+        "score": 13.789305686950684,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "M. Theo Kearney",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 356
+      },
+      "ordered_context": {
+        "span": [
+          25,
+          29
+        ],
+        "score": 13.789305686950684,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "M. Theo Kearney",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 15931
+      },
+      "bounded_context_30": {
+        "span": [
+          25,
+          29
+        ],
+        "score": 13.789305686950684,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "M. Theo Kearney",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 4905
+      }
+    }
+  },
+  {
+    "id": "5729fb003f37b3190047862a",
+    "policies": {
+      "independent_all": {
+        "span": [
+          116,
+          121
+        ],
+        "score": 14.00752305984497,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "cholecalciferol",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 572
+      },
+      "independent_context": {
+        "span": [
+          116,
+          121
+        ],
+        "score": 14.00752305984497,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "cholecalciferol",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 250
+      },
+      "ordered_context": {
+        "span": [
+          116,
+          121
+        ],
+        "score": 14.00752305984497,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "cholecalciferol",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 7875
+      },
+      "bounded_context_30": {
+        "span": [
+          116,
+          121
+        ],
+        "score": 14.00752305984497,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "cholecalciferol",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 3315
+      }
+    }
+  },
+  {
+    "id": "572fce13a23a5019007fca13",
+    "policies": {
+      "independent_all": {
+        "span": [
+          0,
+          0
+        ],
+        "score": 11.22728157043457,
+        "valid_context_interval": false,
+        "legal30": false,
+        "prediction": "",
+        "exact": 0,
+        "f1": 0,
+        "candidates_or_positions": 572
+      },
+      "independent_context": {
+        "span": [
+          101,
+          111
+        ],
+        "score": 9.246608257293701,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "whether the bill is within the legislative competence of the Parliament",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 310
+      },
+      "ordered_context": {
+        "span": [
+          101,
+          111
+        ],
+        "score": 9.246608257293701,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "whether the bill is within the legislative competence of the Parliament",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 12090
+      },
+      "bounded_context_30": {
+        "span": [
+          101,
+          111
+        ],
+        "score": 9.246608257293701,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "whether the bill is within the legislative competence of the Parliament",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 4215
+      }
+    }
+  },
+  {
+    "id": "57264e455951b619008f6f65",
+    "policies": {
+      "independent_all": {
+        "span": [
+          66,
+          68
+        ],
+        "score": 13.943072319030762,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Santer Commission",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 572
+      },
+      "independent_context": {
+        "span": [
+          66,
+          68
+        ],
+        "score": 13.943072319030762,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Santer Commission",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 526
+      },
+      "ordered_context": {
+        "span": [
+          66,
+          68
+        ],
+        "score": 13.943072319030762,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Santer Commission",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 34716
+      },
+      "bounded_context_30": {
+        "span": [
+          66,
+          68
+        ],
+        "score": 13.943072319030762,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Santer Commission",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 7455
+      }
+    }
+  },
+  {
+    "id": "5727ea45ff5b5019007d986f",
+    "policies": {
+      "independent_all": {
+        "span": [
+          119,
+          122
+        ],
+        "score": 11.755715370178223,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "stagnant wages",
+        "exact": 0,
+        "f1": 0,
+        "candidates_or_positions": 572
+      },
+      "independent_context": {
+        "span": [
+          119,
+          122
+        ],
+        "score": 11.755715370178223,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "stagnant wages",
+        "exact": 0,
+        "f1": 0,
+        "candidates_or_positions": 246
+      },
+      "ordered_context": {
+        "span": [
+          119,
+          122
+        ],
+        "score": 11.755715370178223,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "stagnant wages",
+        "exact": 0,
+        "f1": 0,
+        "candidates_or_positions": 7626
+      },
+      "bounded_context_30": {
+        "span": [
+          119,
+          122
+        ],
+        "score": 11.755715370178223,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "stagnant wages",
+        "exact": 0,
+        "f1": 0,
+        "candidates_or_positions": 3255
+      }
+    }
+  },
+  {
+    "id": "5728f3724b864d1900165119",
+    "policies": {
+      "independent_all": {
+        "span": [
+          57,
+          58
+        ],
+        "score": 14.042885303497314,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "430 BC",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 650
+      },
+      "independent_context": {
+        "span": [
+          57,
+          58
+        ],
+        "score": 14.042885303497314,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "430 BC",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 442
+      },
+      "ordered_context": {
+        "span": [
+          57,
+          58
+        ],
+        "score": 14.042885303497314,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "430 BC",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 24531
+      },
+      "bounded_context_30": {
+        "span": [
+          57,
+          58
+        ],
+        "score": 14.042885303497314,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "430 BC",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 6195
+      }
+    }
+  },
+  {
+    "id": "572a12386aef051400155236",
+    "policies": {
+      "independent_all": {
+        "span": [
+          264,
+          268
+        ],
+        "score": 14.296426773071289,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Th1/Th2",
+        "exact": 0,
+        "f1": 0,
+        "candidates_or_positions": 650
+      },
+      "independent_context": {
+        "span": [
+          264,
+          268
+        ],
+        "score": 14.296426773071289,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Th1/Th2",
+        "exact": 0,
+        "f1": 0,
+        "candidates_or_positions": 616
+      },
+      "ordered_context": {
+        "span": [
+          264,
+          268
+        ],
+        "score": 14.296426773071289,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Th1/Th2",
+        "exact": 0,
+        "f1": 0,
+        "candidates_or_positions": 47586
+      },
+      "bounded_context_30": {
+        "span": [
+          264,
+          268
+        ],
+        "score": 14.296426773071289,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Th1/Th2",
+        "exact": 0,
+        "f1": 0,
+        "candidates_or_positions": 8805
+      }
+    }
+  },
+  {
+    "id": "5726bcde708984140094cfc1",
+    "policies": {
+      "independent_all": {
+        "span": [
+          93,
+          95
+        ],
+        "score": 14.431731700897217,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Commission v Austria",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 650
+      },
+      "independent_context": {
+        "span": [
+          93,
+          95
+        ],
+        "score": 14.431731700897217,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Commission v Austria",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 238
+      },
+      "ordered_context": {
+        "span": [
+          93,
+          95
+        ],
+        "score": 14.431731700897217,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Commission v Austria",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 7140
+      },
+      "bounded_context_30": {
+        "span": [
+          93,
+          95
+        ],
+        "score": 14.431731700897217,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Commission v Austria",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 3135
+      }
+    }
+  },
+  {
+    "id": "57300200b2c2fd140056872b",
+    "policies": {
+      "independent_all": {
+        "span": [
+          58,
+          60
+        ],
+        "score": 15.04892349243164,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "unity of God",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 650
+      },
+      "independent_context": {
+        "span": [
+          58,
+          60
+        ],
+        "score": 15.04892349243164,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "unity of God",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 236
+      },
+      "ordered_context": {
+        "span": [
+          58,
+          60
+        ],
+        "score": 15.04892349243164,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "unity of God",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 7021
+      },
+      "bounded_context_30": {
+        "span": [
+          58,
+          60
+        ],
+        "score": 15.04892349243164,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "unity of God",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 3105
+      }
+    }
+  },
+  {
+    "id": "571a4ead10f8ca1400304fdf",
+    "policies": {
+      "independent_all": {
+        "span": [
+          33,
+          35
+        ],
+        "score": 13.715587139129639,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "2nd century BCE",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 650
+      },
+      "independent_context": {
+        "span": [
+          33,
+          35
+        ],
+        "score": 13.715587139129639,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "2nd century BCE",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 266
+      },
+      "ordered_context": {
+        "span": [
+          33,
+          35
+        ],
+        "score": 13.715587139129639,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "2nd century BCE",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 8911
+      },
+      "bounded_context_30": {
+        "span": [
+          33,
+          35
+        ],
+        "score": 13.715587139129639,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "2nd century BCE",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 3555
+      }
+    }
+  },
+  {
+    "id": "5730035e04bcaa1900d77001",
+    "policies": {
+      "independent_all": {
+        "span": [
+          31,
+          31
+        ],
+        "score": 12.660662174224854,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "1928",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 650
+      },
+      "independent_context": {
+        "span": [
+          31,
+          31
+        ],
+        "score": 12.660662174224854,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "1928",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 236
+      },
+      "ordered_context": {
+        "span": [
+          31,
+          31
+        ],
+        "score": 12.660662174224854,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "1928",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 7021
+      },
+      "bounded_context_30": {
+        "span": [
+          31,
+          31
+        ],
+        "score": 12.660662174224854,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "1928",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 3105
+      }
+    }
+  },
+  {
+    "id": "57109275b654c5140001f9a0",
+    "policies": {
+      "independent_all": {
+        "span": [
+          65,
+          66
+        ],
+        "score": 10.917763710021973,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "New France",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 650
+      },
+      "independent_context": {
+        "span": [
+          65,
+          66
+        ],
+        "score": 10.917763710021973,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "New France",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 264
+      },
+      "ordered_context": {
+        "span": [
+          65,
+          66
+        ],
+        "score": 10.917763710021973,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "New France",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 8778
+      },
+      "bounded_context_30": {
+        "span": [
+          65,
+          66
+        ],
+        "score": 10.917763710021973,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "New France",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 3525
+      }
+    }
+  },
+  {
+    "id": "57107e6ca58dae1900cd69f5",
+    "policies": {
+      "independent_all": {
+        "span": [
+          113,
+          120
+        ],
+        "score": 13.384011268615723,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "the Huguenots had their own militia",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 650
+      },
+      "independent_context": {
+        "span": [
+          113,
+          120
+        ],
+        "score": 13.384011268615723,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "the Huguenots had their own militia",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 222
+      },
+      "ordered_context": {
+        "span": [
+          113,
+          120
+        ],
+        "score": 13.384011268615723,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "the Huguenots had their own militia",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 6216
+      },
+      "bounded_context_30": {
+        "span": [
+          113,
+          120
+        ],
+        "score": 13.384011268615723,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "the Huguenots had their own militia",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 2895
+      }
+    }
+  },
+  {
+    "id": "571c8eb9dd7acb1400e4c0f8",
+    "policies": {
+      "independent_all": {
+        "span": [
+          0,
+          19
+        ],
+        "score": 11.66096830368042,
+        "valid_context_interval": false,
+        "legal30": false,
+        "prediction": "",
+        "exact": 0,
+        "f1": 0,
+        "candidates_or_positions": 564
+      },
+      "independent_context": {
+        "span": [
+          32,
+          36
+        ],
+        "score": 1.208766609430313,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "no overall increase in weight",
+        "exact": 0,
+        "f1": 0.33333333333333337,
+        "candidates_or_positions": 354
+      },
+      "ordered_context": {
+        "span": [
+          32,
+          36
+        ],
+        "score": 1.208766609430313,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "no overall increase in weight",
+        "exact": 0,
+        "f1": 0.33333333333333337,
+        "candidates_or_positions": 15753
+      },
+      "bounded_context_30": {
+        "span": [
+          32,
+          36
+        ],
+        "score": 1.208766609430313,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "no overall increase in weight",
+        "exact": 0,
+        "f1": 0.33333333333333337,
+        "candidates_or_positions": 4875
+      }
+    }
+  },
+  {
+    "id": "57288428ff5b5019007da292",
+    "policies": {
+      "independent_all": {
+        "span": [
+          192,
+          197
+        ],
+        "score": 12.298076152801514,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Muslims in the semu class",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 564
+      },
+      "independent_context": {
+        "span": [
+          192,
+          197
+        ],
+        "score": 12.298076152801514,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Muslims in the semu class",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 438
+      },
+      "ordered_context": {
+        "span": [
+          192,
+          197
+        ],
+        "score": 12.298076152801514,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Muslims in the semu class",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 24090
+      },
+      "bounded_context_30": {
+        "span": [
+          192,
+          197
+        ],
+        "score": 12.298076152801514,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Muslims in the semu class",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 6135
+      }
+    }
+  },
+  {
+    "id": "5733f5264776f419006615a5",
+    "policies": {
+      "independent_all": {
+        "span": [
+          86,
+          97
+        ],
+        "score": 10.896388053894043,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "never ratified by the colonial legislatures nor approved of by the crown",
+        "exact": 0,
+        "f1": 0.7692307692307693,
+        "candidates_or_positions": 564
+      },
+      "independent_context": {
+        "span": [
+          86,
+          97
+        ],
+        "score": 10.896388053894043,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "never ratified by the colonial legislatures nor approved of by the crown",
+        "exact": 0,
+        "f1": 0.7692307692307693,
+        "candidates_or_positions": 232
+      },
+      "ordered_context": {
+        "span": [
+          86,
+          97
+        ],
+        "score": 10.896388053894043,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "never ratified by the colonial legislatures nor approved of by the crown",
+        "exact": 0,
+        "f1": 0.7692307692307693,
+        "candidates_or_positions": 6786
+      },
+      "bounded_context_30": {
+        "span": [
+          86,
+          97
+        ],
+        "score": 10.896388053894043,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "never ratified by the colonial legislatures nor approved of by the crown",
+        "exact": 0,
+        "f1": 0.7692307692307693,
+        "candidates_or_positions": 3045
+      }
+    }
+  },
+  {
+    "id": "572883a33acd2414000dfa7d",
+    "policies": {
+      "independent_all": {
+        "span": [
+          254,
+          259
+        ],
+        "score": 12.639698505401611,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Qara-Khitay",
+        "exact": 0,
+        "f1": 0.6666666666666666,
+        "candidates_or_positions": 564
+      },
+      "independent_context": {
+        "span": [
+          254,
+          259
+        ],
+        "score": 12.639698505401611,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Qara-Khitay",
+        "exact": 0,
+        "f1": 0.6666666666666666,
+        "candidates_or_positions": 538
+      },
+      "ordered_context": {
+        "span": [
+          254,
+          259
+        ],
+        "score": 12.639698505401611,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Qara-Khitay",
+        "exact": 0,
+        "f1": 0.6666666666666666,
+        "candidates_or_positions": 36315
+      },
+      "bounded_context_30": {
+        "span": [
+          254,
+          259
+        ],
+        "score": 12.639698505401611,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Qara-Khitay",
+        "exact": 0,
+        "f1": 0.6666666666666666,
+        "candidates_or_positions": 7635
+      }
+    }
+  },
+  {
+    "id": "573786b51c4567190057448f",
+    "policies": {
+      "independent_all": {
+        "span": [
+          77,
+          82
+        ],
+        "score": 13.893370628356934,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "the mass of the attracting body",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 564
+      },
+      "independent_context": {
+        "span": [
+          77,
+          82
+        ],
+        "score": 13.893370628356934,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "the mass of the attracting body",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 200
+      },
+      "ordered_context": {
+        "span": [
+          77,
+          82
+        ],
+        "score": 13.893370628356934,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "the mass of the attracting body",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 5050
+      },
+      "bounded_context_30": {
+        "span": [
+          77,
+          82
+        ],
+        "score": 13.893370628356934,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "the mass of the attracting body",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 2565
+      }
+    }
+  },
+  {
+    "id": "5727d88b4b864d1900163e5f",
+    "policies": {
+      "independent_all": {
+        "span": [
+          80,
+          88
+        ],
+        "score": 14.036299228668213,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Western art from the Middle Ages to the present",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 564
+      },
+      "independent_context": {
+        "span": [
+          80,
+          88
+        ],
+        "score": 14.036299228668213,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Western art from the Middle Ages to the present",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 376
+      },
+      "ordered_context": {
+        "span": [
+          80,
+          88
+        ],
+        "score": 14.036299228668213,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Western art from the Middle Ages to the present",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 17766
+      },
+      "bounded_context_30": {
+        "span": [
+          80,
+          88
+        ],
+        "score": 14.036299228668213,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Western art from the Middle Ages to the present",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 5205
+      }
+    }
+  },
+  {
+    "id": "5705e33f52bb89140068964c",
+    "policies": {
+      "independent_all": {
+        "span": [
+          34,
+          38
+        ],
+        "score": 13.930911540985107,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "greater Southern California Megaregion",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 564
+      },
+      "independent_context": {
+        "span": [
+          34,
+          38
+        ],
+        "score": 13.930911540985107,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "greater Southern California Megaregion",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 120
+      },
+      "ordered_context": {
+        "span": [
+          34,
+          38
+        ],
+        "score": 13.930911540985107,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "greater Southern California Megaregion",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 1830
+      },
+      "bounded_context_30": {
+        "span": [
+          34,
+          38
+        ],
+        "score": 13.930911540985107,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "greater Southern California Megaregion",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 1365
+      }
+    }
+  },
+  {
+    "id": "572757bef1498d1400e8f690",
+    "policies": {
+      "independent_all": {
+        "span": [
+          32,
+          40
+        ],
+        "score": 14.338600158691406,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Brown v. Board of Education of Topeka",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 564
+      },
+      "independent_context": {
+        "span": [
+          32,
+          40
+        ],
+        "score": 14.338600158691406,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Brown v. Board of Education of Topeka",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 264
+      },
+      "ordered_context": {
+        "span": [
+          32,
+          40
+        ],
+        "score": 14.338600158691406,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Brown v. Board of Education of Topeka",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 8778
+      },
+      "bounded_context_30": {
+        "span": [
+          32,
+          40
+        ],
+        "score": 14.338600158691406,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Brown v. Board of Education of Topeka",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 3525
+      }
+    }
+  },
+  {
+    "id": "57263677ec44d21400f3dc4a",
+    "policies": {
+      "independent_all": {
+        "span": [
+          83,
+          99
+        ],
+        "score": 11.641421794891357,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "described a general architecture for a large-scale, distributed, survivable communications network",
+        "exact": 0,
+        "f1": 0.9411764705882353,
+        "candidates_or_positions": 532
+      },
+      "independent_context": {
+        "span": [
+          83,
+          99
+        ],
+        "score": 11.641421794891357,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "described a general architecture for a large-scale, distributed, survivable communications network",
+        "exact": 0,
+        "f1": 0.9411764705882353,
+        "candidates_or_positions": 274
+      },
+      "ordered_context": {
+        "span": [
+          83,
+          99
+        ],
+        "score": 11.641421794891357,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "described a general architecture for a large-scale, distributed, survivable communications network",
+        "exact": 0,
+        "f1": 0.9411764705882353,
+        "candidates_or_positions": 9453
+      },
+      "bounded_context_30": {
+        "span": [
+          83,
+          99
+        ],
+        "score": 11.641421794891357,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "described a general architecture for a large-scale, distributed, survivable communications network",
+        "exact": 0,
+        "f1": 0.9411764705882353,
+        "candidates_or_positions": 3675
+      }
+    }
+  },
+  {
+    "id": "572648d1708984140094c15d",
+    "policies": {
+      "independent_all": {
+        "span": [
+          10,
+          16
+        ],
+        "score": 13.573964595794678,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Very high-speed Backbone Network Service",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 532
+      },
+      "independent_context": {
+        "span": [
+          10,
+          16
+        ],
+        "score": 13.573964595794678,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Very high-speed Backbone Network Service",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 416
+      },
+      "ordered_context": {
+        "span": [
+          10,
+          16
+        ],
+        "score": 13.573964595794678,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Very high-speed Backbone Network Service",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 21736
+      },
+      "bounded_context_30": {
+        "span": [
+          10,
+          16
+        ],
+        "score": 13.573964595794678,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Very high-speed Backbone Network Service",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 5805
+      }
+    }
+  },
+  {
+    "id": "5705e3f252bb89140068966e",
+    "policies": {
+      "independent_all": {
+        "span": [
+          203,
+          207
+        ],
+        "score": 11.908708572387695,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "over 17.5 million",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 532
+      },
+      "independent_context": {
+        "span": [
+          203,
+          207
+        ],
+        "score": 11.908708572387695,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "over 17.5 million",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 430
+      },
+      "ordered_context": {
+        "span": [
+          203,
+          207
+        ],
+        "score": 11.908708572387695,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "over 17.5 million",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 23220
+      },
+      "bounded_context_30": {
+        "span": [
+          203,
+          207
+        ],
+        "score": 11.908708572387695,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "over 17.5 million",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 6015
+      }
+    }
+  },
+  {
+    "id": "57268e2bf1498d1400e8e3b0",
+    "policies": {
+      "independent_all": {
+        "span": [
+          26,
+          36
+        ],
+        "score": 12.453514575958252,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "common rules for coal and steel, and then atomic energy",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 532
+      },
+      "independent_context": {
+        "span": [
+          26,
+          36
+        ],
+        "score": 12.453514575958252,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "common rules for coal and steel, and then atomic energy",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 498
+      },
+      "ordered_context": {
+        "span": [
+          26,
+          36
+        ],
+        "score": 12.453514575958252,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "common rules for coal and steel, and then atomic energy",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 31125
+      },
+      "bounded_context_30": {
+        "span": [
+          26,
+          36
+        ],
+        "score": 12.453514575958252,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "common rules for coal and steel, and then atomic energy",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 7035
+      }
+    }
+  },
+  {
+    "id": "573766251c45671900574471",
+    "policies": {
+      "independent_all": {
+        "span": [
+          26,
+          27
+        ],
+        "score": 13.62988805770874,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "intuitive understanding",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 532
+      },
+      "independent_context": {
+        "span": [
+          26,
+          27
+        ],
+        "score": 13.62988805770874,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "intuitive understanding",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 170
+      },
+      "ordered_context": {
+        "span": [
+          26,
+          27
+        ],
+        "score": 13.62988805770874,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "intuitive understanding",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 3655
+      },
+      "bounded_context_30": {
+        "span": [
+          26,
+          27
+        ],
+        "score": 13.62988805770874,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "intuitive understanding",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 2115
+      }
+    }
+  },
+  {
+    "id": "5730035e04bcaa1900d77004",
+    "policies": {
+      "independent_all": {
+        "span": [
+          65,
+          68
+        ],
+        "score": 13.764379978179932,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "the Qur'an",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 532
+      },
+      "independent_context": {
+        "span": [
+          65,
+          68
+        ],
+        "score": 13.764379978179932,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "the Qur'an",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 236
+      },
+      "ordered_context": {
+        "span": [
+          65,
+          68
+        ],
+        "score": 13.764379978179932,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "the Qur'an",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 7021
+      },
+      "bounded_context_30": {
+        "span": [
+          65,
+          68
+        ],
+        "score": 13.764379978179932,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "the Qur'an",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 3105
+      }
+    }
+  },
+  {
+    "id": "56e1a564cd28a01900c67a4b",
+    "policies": {
+      "independent_all": {
+        "span": [
+          0,
+          0
+        ],
+        "score": 10.52109146118164,
+        "valid_context_interval": false,
+        "legal30": false,
+        "prediction": "",
+        "exact": 0,
+        "f1": 0,
+        "candidates_or_positions": 532
+      },
+      "independent_context": {
+        "span": [
+          62,
+          71
+        ],
+        "score": 6.1325578689575195,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "the maximum time taken over all inputs of size n",
+        "exact": 0,
+        "f1": 0,
+        "candidates_or_positions": 216
+      },
+      "ordered_context": {
+        "span": [
+          62,
+          71
+        ],
+        "score": 6.1325578689575195,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "the maximum time taken over all inputs of size n",
+        "exact": 0,
+        "f1": 0,
+        "candidates_or_positions": 5886
+      },
+      "bounded_context_30": {
+        "span": [
+          62,
+          71
+        ],
+        "score": 6.1325578689575195,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "the maximum time taken over all inputs of size n",
+        "exact": 0,
+        "f1": 0,
+        "candidates_or_positions": 2805
+      }
+    }
+  },
+  {
+    "id": "5726449f1125e71900ae1928",
+    "policies": {
+      "independent_all": {
+        "span": [
+          66,
+          70
+        ],
+        "score": 13.017735004425049,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "515 million years ago",
+        "exact": 0,
+        "f1": 0.8571428571428571,
+        "candidates_or_positions": 532
+      },
+      "independent_context": {
+        "span": [
+          66,
+          70
+        ],
+        "score": 13.017735004425049,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "515 million years ago",
+        "exact": 0,
+        "f1": 0.8571428571428571,
+        "candidates_or_positions": 446
+      },
+      "ordered_context": {
+        "span": [
+          66,
+          70
+        ],
+        "score": 13.017735004425049,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "515 million years ago",
+        "exact": 0,
+        "f1": 0.8571428571428571,
+        "candidates_or_positions": 24976
+      },
+      "bounded_context_30": {
+        "span": [
+          66,
+          70
+        ],
+        "score": 13.017735004425049,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "515 million years ago",
+        "exact": 0,
+        "f1": 0.8571428571428571,
+        "candidates_or_positions": 6255
+      }
+    }
+  },
+  {
+    "id": "56e1aff7cd28a01900c67a6c",
+    "policies": {
+      "independent_all": {
+        "span": [
+          86,
+          88
+        ],
+        "score": 14.591233730316162,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "randomized algorithms",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 474
+      },
+      "independent_context": {
+        "span": [
+          86,
+          88
+        ],
+        "score": 14.591233730316162,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "randomized algorithms",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 416
+      },
+      "ordered_context": {
+        "span": [
+          86,
+          88
+        ],
+        "score": 14.591233730316162,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "randomized algorithms",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 21736
+      },
+      "bounded_context_30": {
+        "span": [
+          86,
+          88
+        ],
+        "score": 14.591233730316162,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "randomized algorithms",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 5805
+      }
+    }
+  },
+  {
+    "id": "571c7d55dd7acb1400e4c0c4",
+    "policies": {
+      "independent_all": {
+        "span": [
+          29,
+          31
+        ],
+        "score": 12.189022064208984,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "monatomic",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 474
+      },
+      "independent_context": {
+        "span": [
+          29,
+          31
+        ],
+        "score": 12.189022064208984,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "monatomic",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 290
+      },
+      "ordered_context": {
+        "span": [
+          29,
+          31
+        ],
+        "score": 12.189022064208984,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "monatomic",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 10585
+      },
+      "bounded_context_30": {
+        "span": [
+          29,
+          31
+        ],
+        "score": 12.189022064208984,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "monatomic",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 3915
+      }
+    }
+  },
+  {
+    "id": "57332c1e4776f4190066073c",
+    "policies": {
+      "independent_all": {
+        "span": [
+          76,
+          77
+        ],
+        "score": 13.695251941680908,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "30%",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 474
+      },
+      "independent_context": {
+        "span": [
+          76,
+          77
+        ],
+        "score": 13.695251941680908,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "30%",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 334
+      },
+      "ordered_context": {
+        "span": [
+          76,
+          77
+        ],
+        "score": 13.695251941680908,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "30%",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 14028
+      },
+      "bounded_context_30": {
+        "span": [
+          76,
+          77
+        ],
+        "score": 13.695251941680908,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "30%",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 4575
+      }
+    }
+  },
+  {
+    "id": "56e1e9dfe3433e14004231fe",
+    "policies": {
+      "independent_all": {
+        "span": [
+          0,
+          16
+        ],
+        "score": 11.982847690582275,
+        "valid_context_interval": false,
+        "legal30": false,
+        "prediction": "",
+        "exact": 0,
+        "f1": 0,
+        "candidates_or_positions": 474
+      },
+      "independent_context": {
+        "span": [
+          96,
+          98
+        ],
+        "score": 1.1293358206748962,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "polynomial time hierarchy",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 310
+      },
+      "ordered_context": {
+        "span": [
+          96,
+          98
+        ],
+        "score": 1.1293358206748962,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "polynomial time hierarchy",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 12090
+      },
+      "bounded_context_30": {
+        "span": [
+          96,
+          98
+        ],
+        "score": 1.1293358206748962,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "polynomial time hierarchy",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 4215
+      }
+    }
+  },
+  {
+    "id": "5729de24af94a219006aa689",
+    "policies": {
+      "independent_all": {
+        "span": [
+          16,
+          18
+        ],
+        "score": 14.705300331115723,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "higher economic inequality",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 474
+      },
+      "independent_context": {
+        "span": [
+          16,
+          18
+        ],
+        "score": 14.705300331115723,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "higher economic inequality",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 284
+      },
+      "ordered_context": {
+        "span": [
+          16,
+          18
+        ],
+        "score": 14.705300331115723,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "higher economic inequality",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 10153
+      },
+      "bounded_context_30": {
+        "span": [
+          16,
+          18
+        ],
+        "score": 14.705300331115723,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "higher economic inequality",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 3825
+      }
+    }
+  },
+  {
+    "id": "572a0e4b6aef051400155214",
+    "policies": {
+      "independent_all": {
+        "span": [
+          81,
+          83
+        ],
+        "score": 13.902551651000977,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "antigenic variation",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 474
+      },
+      "independent_context": {
+        "span": [
+          81,
+          83
+        ],
+        "score": 13.902551651000977,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "antigenic variation",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 416
+      },
+      "ordered_context": {
+        "span": [
+          81,
+          83
+        ],
+        "score": 13.902551651000977,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "antigenic variation",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 21736
+      },
+      "bounded_context_30": {
+        "span": [
+          81,
+          83
+        ],
+        "score": 13.902551651000977,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "antigenic variation",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 5805
+      }
+    }
+  },
+  {
+    "id": "5725db98ec44d21400f3d6c5",
+    "policies": {
+      "independent_all": {
+        "span": [
+          23,
+          25
+        ],
+        "score": 10.875909328460693,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "far southeast side",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 474
+      },
+      "independent_context": {
+        "span": [
+          23,
+          25
+        ],
+        "score": 10.875909328460693,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "far southeast side",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 214
+      },
+      "ordered_context": {
+        "span": [
+          23,
+          25
+        ],
+        "score": 10.875909328460693,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "far southeast side",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 5778
+      },
+      "bounded_context_30": {
+        "span": [
+          23,
+          25
+        ],
+        "score": 10.875909328460693,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "far southeast side",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 2775
+      }
+    }
+  },
+  {
+    "id": "5730126ba23a5019007fcd09",
+    "policies": {
+      "independent_all": {
+        "span": [
+          23,
+          26
+        ],
+        "score": 13.845951080322266,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Egyptian Islamic Jihad organization",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 474
+      },
+      "independent_context": {
+        "span": [
+          23,
+          26
+        ],
+        "score": 13.845951080322266,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Egyptian Islamic Jihad organization",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 206
+      },
+      "ordered_context": {
+        "span": [
+          23,
+          26
+        ],
+        "score": 13.845951080322266,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Egyptian Islamic Jihad organization",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 5356
+      },
+      "bounded_context_30": {
+        "span": [
+          23,
+          26
+        ],
+        "score": 13.845951080322266,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Egyptian Islamic Jihad organization",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 2655
+      }
+    }
+  },
+  {
+    "id": "57107e6ca58dae1900cd69f2",
+    "policies": {
+      "independent_all": {
+        "span": [
+          11,
+          15
+        ],
+        "score": 13.683663368225098,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "The Catholic Church in France",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 350
+      },
+      "independent_context": {
+        "span": [
+          11,
+          15
+        ],
+        "score": 13.683663368225098,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "The Catholic Church in France",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 222
+      },
+      "ordered_context": {
+        "span": [
+          11,
+          15
+        ],
+        "score": 13.683663368225098,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "The Catholic Church in France",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 6216
+      },
+      "bounded_context_30": {
+        "span": [
+          11,
+          15
+        ],
+        "score": 13.683663368225098,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "The Catholic Church in France",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 2895
+      }
+    }
+  },
+  {
+    "id": "572ffbaa947a6a140053cee7",
+    "policies": {
+      "independent_all": {
+        "span": [
+          49,
+          50
+        ],
+        "score": 14.811453342437744,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "dangerous enemies",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 350
+      },
+      "independent_context": {
+        "span": [
+          49,
+          50
+        ],
+        "score": 14.811453342437744,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "dangerous enemies",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 246
+      },
+      "ordered_context": {
+        "span": [
+          49,
+          50
+        ],
+        "score": 14.811453342437744,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "dangerous enemies",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 7626
+      },
+      "bounded_context_30": {
+        "span": [
+          49,
+          50
+        ],
+        "score": 14.811453342437744,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "dangerous enemies",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 3255
+      }
+    }
+  },
+  {
+    "id": "57274712708984140094dbb0",
+    "policies": {
+      "independent_all": {
+        "span": [
+          0,
+          0
+        ],
+        "score": 10.745236873626709,
+        "valid_context_interval": false,
+        "legal30": false,
+        "prediction": "",
+        "exact": 0,
+        "f1": 0,
+        "candidates_or_positions": 350
+      },
+      "independent_context": {
+        "span": [
+          61,
+          62
+        ],
+        "score": 8.43211054801941,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "North America",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 198
+      },
+      "ordered_context": {
+        "span": [
+          61,
+          62
+        ],
+        "score": 8.43211054801941,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "North America",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 4950
+      },
+      "bounded_context_30": {
+        "span": [
+          61,
+          62
+        ],
+        "score": 8.43211054801941,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "North America",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 2535
+      }
+    }
+  },
+  {
+    "id": "573786b51c45671900574490",
+    "policies": {
+      "independent_all": {
+        "span": [
+          114,
+          114
+        ],
+        "score": 11.906811237335205,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "radius",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 350
+      },
+      "independent_context": {
+        "span": [
+          114,
+          114
+        ],
+        "score": 11.906811237335205,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "radius",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 200
+      },
+      "ordered_context": {
+        "span": [
+          114,
+          114
+        ],
+        "score": 11.906811237335205,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "radius",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 5050
+      },
+      "bounded_context_30": {
+        "span": [
+          114,
+          114
+        ],
+        "score": 11.906811237335205,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "radius",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 2565
+      }
+    }
+  },
+  {
+    "id": "5729f4273f37b319004785fb",
+    "policies": {
+      "independent_all": {
+        "span": [
+          33,
+          42
+        ],
+        "score": 13.862701892852783,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "in the possession of already-wealthy individuals or entities",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 350
+      },
+      "independent_context": {
+        "span": [
+          33,
+          42
+        ],
+        "score": 13.862701892852783,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "in the possession of already-wealthy individuals or entities",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 330
+      },
+      "ordered_context": {
+        "span": [
+          33,
+          42
+        ],
+        "score": 13.862701892852783,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "in the possession of already-wealthy individuals or entities",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 13695
+      },
+      "bounded_context_30": {
+        "span": [
+          33,
+          42
+        ],
+        "score": 13.862701892852783,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "in the possession of already-wealthy individuals or entities",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 4515
+      }
+    }
+  },
+  {
+    "id": "572f7b33947a6a140053c9a4",
+    "policies": {
+      "independent_all": {
+        "span": [
+          123,
+          124
+        ],
+        "score": 13.855915546417236,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Lek",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 350
+      },
+      "independent_context": {
+        "span": [
+          123,
+          124
+        ],
+        "score": 13.855915546417236,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Lek",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 270
+      },
+      "ordered_context": {
+        "span": [
+          123,
+          124
+        ],
+        "score": 13.855915546417236,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Lek",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 9180
+      },
+      "bounded_context_30": {
+        "span": [
+          123,
+          124
+        ],
+        "score": 13.855915546417236,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Lek",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 3615
+      }
+    }
+  },
+  {
+    "id": "572754dd708984140094dc3f",
+    "policies": {
+      "independent_all": {
+        "span": [
+          54,
+          58
+        ],
+        "score": 12.72873830795288,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "innovative school voucher model",
+        "exact": 0,
+        "f1": 0.4,
+        "candidates_or_positions": 350
+      },
+      "independent_context": {
+        "span": [
+          54,
+          58
+        ],
+        "score": 12.72873830795288,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "innovative school voucher model",
+        "exact": 0,
+        "f1": 0.4,
+        "candidates_or_positions": 230
+      },
+      "ordered_context": {
+        "span": [
+          54,
+          58
+        ],
+        "score": 12.72873830795288,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "innovative school voucher model",
+        "exact": 0,
+        "f1": 0.4,
+        "candidates_or_positions": 6670
+      },
+      "bounded_context_30": {
+        "span": [
+          54,
+          58
+        ],
+        "score": 12.72873830795288,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "innovative school voucher model",
+        "exact": 0,
+        "f1": 0.4,
+        "candidates_or_positions": 3015
+      }
+    }
+  },
+  {
+    "id": "572879574b864d1900164a16",
+    "policies": {
+      "independent_all": {
+        "span": [
+          75,
+          76
+        ],
+        "score": 12.822910785675049,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Taoism",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 350
+      },
+      "independent_context": {
+        "span": [
+          75,
+          76
+        ],
+        "score": 12.822910785675049,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Taoism",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 288
+      },
+      "ordered_context": {
+        "span": [
+          75,
+          76
+        ],
+        "score": 12.822910785675049,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Taoism",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 10440
+      },
+      "bounded_context_30": {
+        "span": [
+          75,
+          76
+        ],
+        "score": 12.822910785675049,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Taoism",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 3885
+      }
+    }
+  },
+  {
+    "id": "57300580b2c2fd140056874d",
+    "policies": {
+      "independent_all": {
+        "span": [
+          149,
+          150
+        ],
+        "score": 13.0410475730896,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Roman times",
+        "exact": 0,
+        "f1": 0,
+        "candidates_or_positions": 644
+      },
+      "independent_context": {
+        "span": [
+          149,
+          150
+        ],
+        "score": 13.0410475730896,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Roman times",
+        "exact": 0,
+        "f1": 0,
+        "candidates_or_positions": 424
+      },
+      "ordered_context": {
+        "span": [
+          149,
+          150
+        ],
+        "score": 13.0410475730896,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Roman times",
+        "exact": 0,
+        "f1": 0,
+        "candidates_or_positions": 22578
+      },
+      "bounded_context_30": {
+        "span": [
+          149,
+          150
+        ],
+        "score": 13.0410475730896,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "Roman times",
+        "exact": 0,
+        "f1": 0,
+        "candidates_or_positions": 5925
+      }
+    }
+  },
+  {
+    "id": "57268da7f1498d1400e8e39e",
+    "policies": {
+      "independent_all": {
+        "span": [
+          128,
+          131
+        ],
+        "score": 13.842006206512451,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "mid-Cambrian period",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 644
+      },
+      "independent_context": {
+        "span": [
+          128,
+          131
+        ],
+        "score": 13.842006206512451,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "mid-Cambrian period",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 502
+      },
+      "ordered_context": {
+        "span": [
+          128,
+          131
+        ],
+        "score": 13.842006206512451,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "mid-Cambrian period",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 31626
+      },
+      "bounded_context_30": {
+        "span": [
+          128,
+          131
+        ],
+        "score": 13.842006206512451,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "mid-Cambrian period",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 7095
+      }
+    }
+  },
+  {
+    "id": "5710e8c8a58dae1900cd6b27",
+    "policies": {
+      "independent_all": {
+        "span": [
+          99,
+          102
+        ],
+        "score": 13.091552734375,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "C\u00e9vennes region",
+        "exact": 0,
+        "f1": 0.6666666666666666,
+        "candidates_or_positions": 644
+      },
+      "independent_context": {
+        "span": [
+          99,
+          102
+        ],
+        "score": 13.091552734375,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "C\u00e9vennes region",
+        "exact": 0,
+        "f1": 0.6666666666666666,
+        "candidates_or_positions": 300
+      },
+      "ordered_context": {
+        "span": [
+          99,
+          102
+        ],
+        "score": 13.091552734375,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "C\u00e9vennes region",
+        "exact": 0,
+        "f1": 0.6666666666666666,
+        "candidates_or_positions": 11325
+      },
+      "bounded_context_30": {
+        "span": [
+          99,
+          102
+        ],
+        "score": 13.091552734375,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "C\u00e9vennes region",
+        "exact": 0,
+        "f1": 0.6666666666666666,
+        "candidates_or_positions": 4065
+      }
+    }
+  },
+  {
+    "id": "573088da069b53140083216e",
+    "policies": {
+      "independent_all": {
+        "span": [
+          86,
+          92
+        ],
+        "score": 10.759614944458008,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "necessary for a state\u2019s survival",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 644
+      },
+      "independent_context": {
+        "span": [
+          86,
+          92
+        ],
+        "score": 10.759614944458008,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "necessary for a state\u2019s survival",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 200
+      },
+      "ordered_context": {
+        "span": [
+          86,
+          92
+        ],
+        "score": 10.759614944458008,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "necessary for a state\u2019s survival",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 5050
+      },
+      "bounded_context_30": {
+        "span": [
+          86,
+          92
+        ],
+        "score": 10.759614944458008,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "necessary for a state\u2019s survival",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 2565
+      }
+    }
+  },
+  {
+    "id": "5726545f708984140094c2a7",
+    "policies": {
+      "independent_all": {
+        "span": [
+          212,
+          217
+        ],
+        "score": 14.236724376678467,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "inversely to member state size",
+        "exact": 0,
+        "f1": 0.9090909090909091,
+        "candidates_or_positions": 644
+      },
+      "independent_context": {
+        "span": [
+          212,
+          217
+        ],
+        "score": 14.236724376678467,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "inversely to member state size",
+        "exact": 0,
+        "f1": 0.9090909090909091,
+        "candidates_or_positions": 602
+      },
+      "ordered_context": {
+        "span": [
+          212,
+          217
+        ],
+        "score": 14.236724376678467,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "inversely to member state size",
+        "exact": 0,
+        "f1": 0.9090909090909091,
+        "candidates_or_positions": 45451
+      },
+      "bounded_context_30": {
+        "span": [
+          212,
+          217
+        ],
+        "score": 14.236724376678467,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "inversely to member state size",
+        "exact": 0,
+        "f1": 0.9090909090909091,
+        "candidates_or_positions": 8595
+      }
+    }
+  },
+  {
+    "id": "5726385e271a42140099d798",
+    "policies": {
+      "independent_all": {
+        "span": [
+          18,
+          22
+        ],
+        "score": 13.116999626159668,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "The packets are routed individually",
+        "exact": 0,
+        "f1": 0.4,
+        "candidates_or_positions": 644
+      },
+      "independent_context": {
+        "span": [
+          18,
+          22
+        ],
+        "score": 13.116999626159668,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "The packets are routed individually",
+        "exact": 0,
+        "f1": 0.4,
+        "candidates_or_positions": 464
+      },
+      "ordered_context": {
+        "span": [
+          18,
+          22
+        ],
+        "score": 13.116999626159668,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "The packets are routed individually",
+        "exact": 0,
+        "f1": 0.4,
+        "candidates_or_positions": 27028
+      },
+      "bounded_context_30": {
+        "span": [
+          18,
+          22
+        ],
+        "score": 13.116999626159668,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "The packets are routed individually",
+        "exact": 0,
+        "f1": 0.4,
+        "candidates_or_positions": 6525
+      }
+    }
+  },
+  {
+    "id": "57274d1cdd62a815002e9ab2",
+    "policies": {
+      "independent_all": {
+        "span": [
+          171,
+          176
+        ],
+        "score": 12.592175960540771,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "\u20ac25,000 per year",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 644
+      },
+      "independent_context": {
+        "span": [
+          171,
+          176
+        ],
+        "score": 12.592175960540771,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "\u20ac25,000 per year",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 386
+      },
+      "ordered_context": {
+        "span": [
+          171,
+          176
+        ],
+        "score": 12.592175960540771,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "\u20ac25,000 per year",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 18721
+      },
+      "bounded_context_30": {
+        "span": [
+          171,
+          176
+        ],
+        "score": 12.592175960540771,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "\u20ac25,000 per year",
+        "exact": 1,
+        "f1": 1.0,
+        "candidates_or_positions": 5355
+      }
+    }
+  },
+  {
+    "id": "57060cc352bb89140068980e",
+    "policies": {
+      "independent_all": {
+        "span": [
+          23,
+          24
+        ],
+        "score": 10.999289512634277,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "business districts",
+        "exact": 0,
+        "f1": 0.8,
+        "candidates_or_positions": 644
+      },
+      "independent_context": {
+        "span": [
+          23,
+          24
+        ],
+        "score": 10.999289512634277,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "business districts",
+        "exact": 0,
+        "f1": 0.8,
+        "candidates_or_positions": 134
+      },
+      "ordered_context": {
+        "span": [
+          23,
+          24
+        ],
+        "score": 10.999289512634277,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "business districts",
+        "exact": 0,
+        "f1": 0.8,
+        "candidates_or_positions": 2278
+      },
+      "bounded_context_30": {
+        "span": [
+          23,
+          24
+        ],
+        "score": 10.999289512634277,
+        "valid_context_interval": true,
+        "legal30": true,
+        "prediction": "business districts",
+        "exact": 0,
+        "f1": 0.8,
+        "candidates_or_positions": 1575
+      }
+    }
+  }
+]

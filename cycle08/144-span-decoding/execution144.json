@@ -1,0 +1,50 @@
+[
+  {
+    "command": [
+      "python",
+      "decode.py",
+      "--data",
+      "WORKSPACE/data/research_cycle8/dev-v2.0.json"
+    ],
+    "exit_code": 0,
+    "seconds": 0.65894275
+  },
+  {
+    "command": [
+      "python",
+      "verify_decode.py"
+    ],
+    "exit_code": 0,
+    "seconds": 3.18549675
+  },
+  {
+    "command": [
+      "python",
+      "audit_data.py",
+      "WORKSPACE/data/research_cycle8/dev-v2.0.json"
+    ],
+    "exit_code": 0,
+    "seconds": 0.06991262499999973
+  },
+  {
+    "command": [
+      "python",
+      "run.py",
+      "smoke",
+      "--cache",
+      "WORKSPACE/data/research_cycle8",
+      "--data",
+      "WORKSPACE/data/research_cycle8/dev-v2.0.json"
+    ],
+    "exit_code": 0,
+    "seconds": 3.3342576250000002
+  },
+  {
+    "command": [
+      "python",
+      "plot_decode.py"
+    ],
+    "exit_code": 0,
+    "seconds": 17.148571709
+  }
+]
