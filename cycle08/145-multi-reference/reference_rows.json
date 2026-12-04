@@ -1,0 +1,5568 @@
+[
+  {
+    "id": "57094a79efce8f15003a7dc6",
+    "prediction": "Sky",
+    "references": [
+      "Sky",
+      "Sky",
+      "Sky"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "5730ab63396df91900096261",
+    "prediction": "middle period of classical antiquity",
+    "references": [
+      "middle period of classical antiquity",
+      "the middle period of classical antiquity",
+      "the middle period of classical antiquity",
+      "the middle period of classical antiquity",
+      "middle period of classical antiquity"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "5730ac782461fd1900a9cf77",
+    "prediction": "Napoleon",
+    "references": [
+      "Napoleon",
+      "Napoleon",
+      "the defeat of Napoleon",
+      "Napoleon",
+      "defeat of Napoleon"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        0,
+        0.5
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        0,
+        0.5
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        0.6,
+        0.8
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.5,
+        0.75
+      ]
+    }
+  },
+  {
+    "id": "56e202e9e3433e1400423243",
+    "prediction": "time and space complexity",
+    "references": [
+      "time and space",
+      "definitions of time and space complexity",
+      "time and space complexity"
+    ],
+    "scores": [
+      [
+        0,
+        0.8571428571428571
+      ],
+      [
+        0,
+        0.8
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 3,
+    "policies": {
+      "first": [
+        0,
+        0.8571428571428571
+      ],
+      "mean": [
+        0.3333333333333333,
+        0.8857142857142857
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.3333333333333333,
+        0.8857142857142857
+      ]
+    }
+  },
+  {
+    "id": "5727ec062ca10214002d99b6",
+    "prediction": "workers wages",
+    "references": [
+      "workers wages",
+      "workers wages",
+      "wages"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        0,
+        0.6666666666666666
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        0.6666666666666666,
+        0.8888888888888888
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.5,
+        0.8333333333333333
+      ]
+    }
+  },
+  {
+    "id": "56e20a3ae3433e140042324e",
+    "prediction": "21",
+    "references": [
+      "21",
+      "21",
+      "21"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "5729f39a6aef05140015514c",
+    "prediction": "Killer T cells are a sub-group",
+    "references": [
+      "Killer T cells",
+      "Killer T",
+      "Killer T cells"
+    ],
+    "scores": [
+      [
+        0,
+        0.7499999999999999
+      ],
+      [
+        0,
+        0.5714285714285715
+      ],
+      [
+        0,
+        0.7499999999999999
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        0,
+        0.7499999999999999
+      ],
+      "mean": [
+        0.0,
+        0.6904761904761904
+      ],
+      "max": [
+        0,
+        0.7499999999999999
+      ],
+      "normalized_unique_mean": [
+        0.0,
+        0.6607142857142857
+      ]
+    }
+  },
+  {
+    "id": "57300761947a6a140053cf9d",
+    "prediction": "Herodotus",
+    "references": [
+      "Maurus Servius Honoratus",
+      "Maurus Servius Honoratus"
+    ],
+    "scores": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        0,
+        0
+      ],
+      "mean": [
+        0.0,
+        0.0
+      ],
+      "max": [
+        0,
+        0
+      ],
+      "normalized_unique_mean": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "id": "572fc78d04bcaa1900d76d0b",
+    "prediction": "fourth",
+    "references": [
+      "fourth",
+      "fourth",
+      "the fourth Session"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        0,
+        0.6666666666666666
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        0.6666666666666666,
+        0.8888888888888888
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.5,
+        0.8333333333333333
+      ]
+    }
+  },
+  {
+    "id": "57274eca5951b619008f87ff",
+    "prediction": "88",
+    "references": [
+      "88",
+      "88",
+      "88"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "573361404776f4190066093d",
+    "prediction": "14th century",
+    "references": [
+      "14th century",
+      "14th century",
+      "14th century"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "572f65e9b2c2fd14005680cb",
+    "prediction": "The Rhine",
+    "references": [
+      "Rhine",
+      "Rhine",
+      "The Rhine"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "573020f7b2c2fd14005688fa",
+    "prediction": "2007",
+    "references": [
+      "2007",
+      "2007",
+      "2007"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "57378862c3c5551400e51f21",
+    "prediction": "a dimensional constant",
+    "references": [
+      "Newton's Universal Gravitation Constant,",
+      "dimensional constant",
+      "a dimensional constant",
+      "a dimensional constant"
+    ],
+    "scores": [
+      [
+        0,
+        0.3333333333333333
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        0,
+        0.3333333333333333
+      ],
+      "mean": [
+        0.75,
+        0.8333333333333334
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.5,
+        0.6666666666666666
+      ]
+    }
+  },
+  {
+    "id": "5705f7c875f01819005e77e0",
+    "prediction": "international metropolitan region",
+    "references": [
+      "international metropolitan",
+      "an international metropolitan region",
+      "international metropolitan"
+    ],
+    "scores": [
+      [
+        0,
+        0.8
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        0,
+        0.8
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        0,
+        0.8
+      ],
+      "mean": [
+        0.3333333333333333,
+        0.8666666666666667
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.5,
+        0.9
+      ]
+    }
+  },
+  {
+    "id": "57060f3e75f01819005e7922",
+    "prediction": "Downtown San Diego",
+    "references": [
+      "Downtown San Diego",
+      "Downtown San Diego",
+      "Downtown"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        0,
+        0.5
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        0.6666666666666666,
+        0.8333333333333334
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.5,
+        0.75
+      ]
+    }
+  },
+  {
+    "id": "57060f3e75f01819005e7924",
+    "prediction": "North County",
+    "references": [
+      "North County",
+      "North County",
+      "North County regions"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        0,
+        0.8
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        0.6666666666666666,
+        0.9333333333333332
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.5,
+        0.9
+      ]
+    }
+  },
+  {
+    "id": "57269aa65951b619008f77ab",
+    "prediction": "administrative law",
+    "references": [
+      "administrative law",
+      "administrative law",
+      "administrative law"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "5727d6154b864d1900163e34",
+    "prediction": "$38,000",
+    "references": [
+      "$38,000",
+      "$38,000",
+      "$38,000"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "573314e3d058e614000b56f2",
+    "prediction": "UNESCO World Heritage Site",
+    "references": [
+      "a UNESCO World Heritage Site",
+      "UNESCO World Heritage Site",
+      "UNESCO World Heritage Site"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "572883a33acd2414000dfa7a",
+    "prediction": "Han Chinese and Khitans",
+    "references": [
+      "Han Chinese and Khitans",
+      "Han Chinese and Khitans",
+      "Han Chinese and Khitans"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "5705fc3a52bb89140068976d",
+    "prediction": "very rare",
+    "references": [
+      "very rare",
+      "very rare",
+      "very rare"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "571cd88ddd7acb1400e4c18f",
+    "prediction": "exothermic",
+    "references": [
+      "exothermic",
+      "exothermic",
+      "exothermic",
+      "exothermic",
+      "exothermic reaction"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        0,
+        0.6666666666666666
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        0.8,
+        0.9333333333333333
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.5,
+        0.8333333333333333
+      ]
+    }
+  },
+  {
+    "id": "5726926a5951b619008f770d",
+    "prediction": "2012",
+    "references": [
+      "2012",
+      "2012",
+      "2012",
+      "2012"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "5727dc473acd2414000dee45",
+    "prediction": "three",
+    "references": [
+      "three weight rooms",
+      "three",
+      "three"
+    ],
+    "scores": [
+      [
+        0,
+        0.5
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        0,
+        0.5
+      ],
+      "mean": [
+        0.6666666666666666,
+        0.8333333333333334
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.5,
+        0.75
+      ]
+    }
+  },
+  {
+    "id": "57302a3aa23a5019007fced2",
+    "prediction": "Sharia",
+    "references": [
+      "Sharia",
+      "an idealized and systematized version of conservative tribal village customs",
+      "Sharia"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        0.6666666666666666,
+        0.6666666666666666
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  {
+    "id": "5728661e2ca10214002da2ec",
+    "prediction": "Song dynasty",
+    "references": [
+      "Song dynasty",
+      "Song dynasty",
+      "the Song dynasty"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "5733dc95d058e614000b644d",
+    "prediction": "ignored the warning",
+    "references": [
+      "ignored the warning.",
+      "ignored the warning",
+      "ignored the warning",
+      "ignored the warning",
+      "\"Old Briton\" ignored the warning"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        0,
+        0.6666666666666666
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        0.8,
+        0.9333333333333333
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.5,
+        0.8333333333333333
+      ]
+    }
+  },
+  {
+    "id": "57269bb8708984140094cb98",
+    "prediction": "Treaty provisions",
+    "references": [
+      "Treaty provisions",
+      "EU Regulations are the same as Treaty provisions in this sense, because as TFEU article 288 states, they are ‘directly applicable in all Member States’",
+      "they are ‘directly applicable in all Member States’"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        0,
+        0.15384615384615385
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "unique_count": 3,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        0.3333333333333333,
+        0.3846153846153846
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.3333333333333333,
+        0.3846153846153846
+      ]
+    }
+  },
+  {
+    "id": "57376828c3c5551400e51ebc",
+    "prediction": "ambiguous",
+    "references": [
+      "ambiguous",
+      "ambiguous",
+      "ambiguous",
+      "ambiguous",
+      "ambiguous"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "572faec7b2c2fd1400568334",
+    "prediction": "Enric Miralles",
+    "references": [
+      "Enric Miralles",
+      "Enric Miralles",
+      "Enric Miralles"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "572f5875947a6a140053c89b",
+    "prediction": "Fußach",
+    "references": [
+      "Fußach",
+      "Fußach",
+      "Fußach",
+      "Fußach"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "57287b4a4b864d1900164a2a",
+    "prediction": "Il milione",
+    "references": [
+      "Travels of Marco Polo",
+      "Travels of Marco Polo",
+      "the Travels of Marco Polo"
+    ],
+    "scores": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        0,
+        0
+      ],
+      "mean": [
+        0.0,
+        0.0
+      ],
+      "max": [
+        0,
+        0
+      ],
+      "normalized_unique_mean": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "id": "57339ad74776f41900660e89",
+    "prediction": "Warsaw",
+    "references": [
+      "Warsaw",
+      "Warsaw",
+      "Warsaw"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "570961aa200fba1400367f19",
+    "prediction": "3.5 million",
+    "references": [
+      "3.5 million",
+      "3.5 million",
+      "3.5 million"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "572a13841d0469140077973e",
+    "prediction": "Economist",
+    "references": [
+      "Economist",
+      "Economist",
+      "Economist"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "572fbea404bcaa1900d76c5f",
+    "prediction": "cannot vote",
+    "references": [
+      "vote",
+      "vote",
+      "vote"
+    ],
+    "scores": [
+      [
+        0,
+        0.6666666666666666
+      ],
+      [
+        0,
+        0.6666666666666666
+      ],
+      [
+        0,
+        0.6666666666666666
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        0,
+        0.6666666666666666
+      ],
+      "mean": [
+        0.0,
+        0.6666666666666666
+      ],
+      "max": [
+        0,
+        0.6666666666666666
+      ],
+      "normalized_unique_mean": [
+        0.0,
+        0.6666666666666666
+      ]
+    }
+  },
+  {
+    "id": "572f59b4a23a5019007fc587",
+    "prediction": "greater density of cold water",
+    "references": [
+      "greater density of cold water",
+      "greater density of cold water",
+      "because of the greater density of cold water"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        0,
+        0.8333333333333333
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        0.6666666666666666,
+        0.9444444444444443
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.5,
+        0.9166666666666666
+      ]
+    }
+  },
+  {
+    "id": "56e17644e3433e1400422f41",
+    "prediction": "computational complexity theory",
+    "references": [
+      "analysis of algorithms",
+      "analysis of algorithms",
+      "analysis of algorithms"
+    ],
+    "scores": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        0,
+        0
+      ],
+      "mean": [
+        0.0,
+        0.0
+      ],
+      "max": [
+        0,
+        0
+      ],
+      "normalized_unique_mean": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "id": "57274e145951b619008f87e7",
+    "prediction": "aided' schools",
+    "references": [
+      "aided",
+      "aided",
+      "aided"
+    ],
+    "scores": [
+      [
+        0,
+        0.6666666666666666
+      ],
+      [
+        0,
+        0.6666666666666666
+      ],
+      [
+        0,
+        0.6666666666666666
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        0,
+        0.6666666666666666
+      ],
+      "mean": [
+        0.0,
+        0.6666666666666666
+      ],
+      "max": [
+        0,
+        0.6666666666666666
+      ],
+      "normalized_unique_mean": [
+        0.0,
+        0.6666666666666666
+      ]
+    }
+  },
+  {
+    "id": "5730b7ce069b5314008322c7",
+    "prediction": "racket",
+    "references": [
+      "a \"racket\"",
+      "racket",
+      "racket",
+      "a \"racket\"",
+      "racket"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "5727e8424b864d1900163fc2",
+    "prediction": "Inherited wealth",
+    "references": [
+      "Inherited wealth",
+      "Inherited wealth",
+      "Inherited wealth"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "57338007d058e614000b5bda",
+    "prediction": "multi-cultural",
+    "references": [
+      "multi-cultural",
+      "multi-cultural city",
+      "multi-cultural"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        0,
+        0.6666666666666666
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        0.6666666666666666,
+        0.8888888888888888
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.5,
+        0.8333333333333333
+      ]
+    }
+  },
+  {
+    "id": "571cb27fdd7acb1400e4c136",
+    "prediction": "lower global temperatures",
+    "references": [
+      "lower global temperatures",
+      "periods of lower global temperatures",
+      "lower temperatures",
+      "periods of lower global temperatures",
+      "lower global temperatures"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        0,
+        0.7499999999999999
+      ],
+      [
+        0,
+        0.8
+      ],
+      [
+        0,
+        0.7499999999999999
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 3,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        0.4,
+        0.86
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.3333333333333333,
+        0.85
+      ]
+    }
+  },
+  {
+    "id": "5730876a396df9190009617c",
+    "prediction": "imperialism",
+    "references": [
+      "imperialism",
+      "imperialism",
+      "imperialism",
+      "imperialism",
+      "imperialism"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "5705f7c875f01819005e77de",
+    "prediction": "suburban",
+    "references": [
+      "suburban",
+      "suburban",
+      "suburban communities and use of automobiles and highways"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        0,
+        0.2222222222222222
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        0.6666666666666666,
+        0.7407407407407408
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.5,
+        0.6111111111111112
+      ]
+    }
+  },
+  {
+    "id": "5725e748ec44d21400f3d736",
+    "prediction": "decades",
+    "references": [
+      "in recent decades",
+      "recent decades",
+      "recent decades"
+    ],
+    "scores": [
+      [
+        0,
+        0.5
+      ],
+      [
+        0,
+        0.6666666666666666
+      ],
+      [
+        0,
+        0.6666666666666666
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        0,
+        0.5
+      ],
+      "mean": [
+        0.0,
+        0.611111111111111
+      ],
+      "max": [
+        0,
+        0.6666666666666666
+      ],
+      "normalized_unique_mean": [
+        0.0,
+        0.5833333333333333
+      ]
+    }
+  },
+  {
+    "id": "57332f81d058e614000b577a",
+    "prediction": "UNESCO's World Heritage list",
+    "references": [
+      "UNESCO's World Heritage list",
+      "UNESCO's World Heritage",
+      "UNESCO's World Heritage"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        0,
+        0.8571428571428571
+      ],
+      [
+        0,
+        0.8571428571428571
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        0.3333333333333333,
+        0.9047619047619048
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.5,
+        0.9285714285714286
+      ]
+    }
+  },
+  {
+    "id": "57339902d058e614000b5e74",
+    "prediction": "more than 10,000 m2",
+    "references": [
+      "10,000 m2",
+      "more than 10,000 m2",
+      "10,000 m2"
+    ],
+    "scores": [
+      [
+        0,
+        0.6666666666666666
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        0,
+        0.6666666666666666
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        0,
+        0.6666666666666666
+      ],
+      "mean": [
+        0.3333333333333333,
+        0.7777777777777777
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.5,
+        0.8333333333333333
+      ]
+    }
+  },
+  {
+    "id": "56e1ec83cd28a01900c67c0a",
+    "prediction": "integer factorization problem",
+    "references": [
+      "The integer factorization problem",
+      "integer factorization",
+      "integer factorization problem"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        0,
+        0.8
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        0.6666666666666666,
+        0.9333333333333332
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.5,
+        0.9
+      ]
+    }
+  },
+  {
+    "id": "5727478cf1498d1400e8f59d",
+    "prediction": "peer tuitions",
+    "references": [
+      "peer tuitions",
+      "peer tuitions",
+      "peer tuitions and the school's financial endowment"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        0,
+        0.5
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        0.6666666666666666,
+        0.8333333333333334
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.5,
+        0.75
+      ]
+    }
+  },
+  {
+    "id": "5725c28a271a42140099d14e",
+    "prediction": "direct effect or indirect effect",
+    "references": [
+      "direct effect or indirect effect",
+      "direct effect or indirect effect on the laws of European Union member states",
+      "direct effect or indirect effect",
+      "direct effect or indirect effect"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        0,
+        0.5882352941176471
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        0.75,
+        0.8970588235294118
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.5,
+        0.7941176470588236
+      ]
+    }
+  },
+  {
+    "id": "57268c01dd62a815002e8915",
+    "prediction": "accidental introduction of the Mnemiopsis-eating North American ctenophore Beroe ovata",
+    "references": [
+      "by the accidental introduction of the Mnemiopsis-eating North American ctenophore Beroe ovata,",
+      "the accidental introduction of the Mnemiopsis-eating North American ctenophore Beroe ovata",
+      "the accidental introduction of the Mnemiopsis-eating North American ctenophore Beroe ovata, and by a cooling of the local climate from 1991 to 1993"
+    ],
+    "scores": [
+      [
+        0,
+        0.9473684210526316
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        0,
+        0.6428571428571429
+      ]
+    ],
+    "unique_count": 3,
+    "policies": {
+      "first": [
+        0,
+        0.9473684210526316
+      ],
+      "mean": [
+        0.3333333333333333,
+        0.8634085213032582
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.3333333333333333,
+        0.8634085213032582
+      ]
+    }
+  },
+  {
+    "id": "57337ddc4776f41900660bbe",
+    "prediction": "to clean them of plants and sediments",
+    "references": [
+      "to clean them",
+      "clean them",
+      "to clean them of plants and sediments"
+    ],
+    "scores": [
+      [
+        0,
+        0.6
+      ],
+      [
+        0,
+        0.4444444444444445
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 3,
+    "policies": {
+      "first": [
+        0,
+        0.6
+      ],
+      "mean": [
+        0.3333333333333333,
+        0.6814814814814815
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.3333333333333333,
+        0.6814814814814815
+      ]
+    }
+  },
+  {
+    "id": "57060cc352bb891400689811",
+    "prediction": "Los Angeles",
+    "references": [
+      "Los Angeles",
+      "Los Angeles",
+      "Los Angeles"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "5728855d3acd2414000dfa8f",
+    "prediction": "the Korean King",
+    "references": [
+      "the Korean King",
+      "Korean King",
+      "the Korean King"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "5733a560d058e614000b5f77",
+    "prediction": "legend",
+    "references": [
+      "legend",
+      "The best-known legend",
+      "legend"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        0,
+        0.6666666666666666
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        0.6666666666666666,
+        0.8888888888888888
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.5,
+        0.8333333333333333
+      ]
+    }
+  },
+  {
+    "id": "57332b66d058e614000b5759",
+    "prediction": "areas controlled by Russia",
+    "references": [
+      "areas controlled by Russia in 1914",
+      "areas controlled by Russia in 1914",
+      "areas controlled by Russia"
+    ],
+    "scores": [
+      [
+        0,
+        0.8
+      ],
+      [
+        0,
+        0.8
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        0,
+        0.8
+      ],
+      "mean": [
+        0.3333333333333333,
+        0.8666666666666667
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.5,
+        0.9
+      ]
+    }
+  },
+  {
+    "id": "5725ec8289a1e219009ac0b0",
+    "prediction": "1914",
+    "references": [
+      "1914",
+      "1914",
+      "1914"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "573382d24776f41900660c3b",
+    "prediction": "191.766 billion PLN",
+    "references": [
+      "191.766 billion PLN",
+      "191.766 billion PLN",
+      "191.766 billion PLN"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "57286c8cff5b5019007da21b",
+    "prediction": "Kong Duancao",
+    "references": [
+      "Kong Duancao",
+      "Kong Duancao",
+      "Kong Duancao"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "57309564069b5314008321a5",
+    "prediction": "1919",
+    "references": [
+      "1919",
+      "1919",
+      "1919",
+      "1919",
+      "1919"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "57097c8fed30961900e841f2",
+    "prediction": "Welfare Cash Card",
+    "references": [
+      "Welfare Cash Card",
+      "Welfare Cash Card",
+      "Welfare Cash Card"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "572ff56304bcaa1900d76f31",
+    "prediction": "Wijk bij Duurstede",
+    "references": [
+      "Wijk bij Duurstede",
+      "at Wijk bij Duurstede",
+      "Wijk bij Duurstede"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        0,
+        0.8571428571428571
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        0.6666666666666666,
+        0.9523809523809524
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.5,
+        0.9285714285714286
+      ]
+    }
+  },
+  {
+    "id": "572fe393947a6a140053cdbd",
+    "prediction": "Hoek van Holland",
+    "references": [
+      "Hoek van Holland",
+      "Hoek van Holland",
+      "Hoek van Holland",
+      "Hoek van Holland",
+      "Hoek van Holland"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "5727e6cbff5b5019007d97f0",
+    "prediction": "$759,900",
+    "references": [
+      "$759,900",
+      "$759,900",
+      "$759,900"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "57302a3aa23a5019007fcecf",
+    "prediction": "The Taliban",
+    "references": [
+      "The Taliban",
+      "The Taliban",
+      "Taliban"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "57265c10f1498d1400e8dd38",
+    "prediction": "nerves",
+    "references": [
+      "nerves",
+      "nerves rather than by water disturbances created by the cilia",
+      "nerves"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        0,
+        0.19999999999999998
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        0.6666666666666666,
+        0.7333333333333334
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.5,
+        0.6
+      ]
+    }
+  },
+  {
+    "id": "571a484210f8ca1400304fc1",
+    "prediction": "half",
+    "references": [
+      "almost half",
+      "almost half",
+      "half",
+      "almost half",
+      "half"
+    ],
+    "scores": [
+      [
+        0,
+        0.6666666666666666
+      ],
+      [
+        0,
+        0.6666666666666666
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        0,
+        0.6666666666666666
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        0,
+        0.6666666666666666
+      ],
+      "mean": [
+        0.4,
+        0.8
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.5,
+        0.8333333333333333
+      ]
+    }
+  },
+  {
+    "id": "573009a004bcaa1900d77051",
+    "prediction": "Lower Lorraine",
+    "references": [
+      "Lower Lorraine",
+      "Lower Lorraine",
+      "Lower Lorraine"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "572f57c704bcaa1900d7686e",
+    "prediction": "Alter Rhein",
+    "references": [
+      "Alter Rhein",
+      "Alter Rhein",
+      "the Alter Rhein",
+      "Alter Rhein"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "570960cf200fba1400367f03",
+    "prediction": "OneDrive",
+    "references": [
+      "OneDrive",
+      "OneDrive",
+      "OneDrive"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "572a05eb3f37b31900478657",
+    "prediction": "economic",
+    "references": [
+      "economic",
+      "economic",
+      "economic"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "5705edcd52bb8914006896cd",
+    "prediction": "Tehachapi Mountains",
+    "references": [
+      "Tehachapi Mountains",
+      "Tehachapi Mountains"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "5727d0f73acd2414000ded15",
+    "prediction": "$230 million",
+    "references": [
+      "$230 million",
+      "$230 million",
+      "$230 million"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "5725f00938643c19005aced7",
+    "prediction": "M. Theo Kearney",
+    "references": [
+      "M. Theo Kearney",
+      "M. Theo Kearney",
+      "M. Theo Kearney"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "5729fb003f37b3190047862a",
+    "prediction": "cholecalciferol",
+    "references": [
+      "cholecalciferol",
+      "cholecalciferol",
+      "cholecalciferol"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "572fce13a23a5019007fca13",
+    "prediction": "whether the bill is within the legislative competence of the Parliament",
+    "references": [
+      "whether the bill is within the legislative competence of the Parliament",
+      "whether the bill is within the legislative competence of the Parliament",
+      "whether the bill is within the legislative competence of the Parliament"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "57264e455951b619008f6f65",
+    "prediction": "Santer Commission",
+    "references": [
+      "the Santer Commission",
+      "the Santer Commission",
+      "the Santer Commission",
+      "the Santer Commission"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "5727ea45ff5b5019007d986f",
+    "prediction": "stagnant wages",
+    "references": [
+      "less workers are required",
+      "raises the productivity of each worker,"
+    ],
+    "scores": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        0,
+        0
+      ],
+      "mean": [
+        0.0,
+        0.0
+      ],
+      "max": [
+        0,
+        0
+      ],
+      "normalized_unique_mean": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "id": "5728f3724b864d1900165119",
+    "prediction": "430 BC",
+    "references": [
+      "Athens in 430 BC",
+      "430 BC",
+      "430 BC."
+    ],
+    "scores": [
+      [
+        0,
+        0.6666666666666666
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        0,
+        0.6666666666666666
+      ],
+      "mean": [
+        0.6666666666666666,
+        0.8888888888888888
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.5,
+        0.8333333333333333
+      ]
+    }
+  },
+  {
+    "id": "572a12386aef051400155236",
+    "prediction": "Th1/Th2",
+    "references": [
+      "Th1",
+      "one that supports Th1"
+    ],
+    "scores": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        0,
+        0
+      ],
+      "mean": [
+        0.0,
+        0.0
+      ],
+      "max": [
+        0,
+        0
+      ],
+      "normalized_unique_mean": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "id": "5726bcde708984140094cfc1",
+    "prediction": "Commission v Austria",
+    "references": [
+      "Commission v Austria",
+      "Commission v Austria the Court",
+      "Commission v Austria"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        0,
+        0.8571428571428571
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        0.6666666666666666,
+        0.9523809523809524
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.5,
+        0.9285714285714286
+      ]
+    }
+  },
+  {
+    "id": "57300200b2c2fd140056872b",
+    "prediction": "unity of God",
+    "references": [
+      "unity of God",
+      "unity of God",
+      "unity of God"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "571a4ead10f8ca1400304fdf",
+    "prediction": "2nd century BCE",
+    "references": [
+      "2nd century BCE",
+      "2nd century BCE",
+      "2nd century BCE",
+      "2nd century BCE",
+      "2nd century BCE"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "5730035e04bcaa1900d77001",
+    "prediction": "1928",
+    "references": [
+      "1928",
+      "1928",
+      "1928"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "57109275b654c5140001f9a0",
+    "prediction": "New France",
+    "references": [
+      "New France",
+      "New France",
+      "New France"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "57107e6ca58dae1900cd69f5",
+    "prediction": "the Huguenots had their own militia",
+    "references": [
+      "their own militia",
+      "the Huguenots had their own militia"
+    ],
+    "scores": [
+      [
+        0,
+        0.7499999999999999
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        0,
+        0.7499999999999999
+      ],
+      "mean": [
+        0.5,
+        0.875
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.5,
+        0.875
+      ]
+    }
+  },
+  {
+    "id": "571c8eb9dd7acb1400e4c0f8",
+    "prediction": "no overall increase in weight",
+    "references": [
+      "weight",
+      "weight",
+      "weight",
+      "weight",
+      "weight"
+    ],
+    "scores": [
+      [
+        0,
+        0.33333333333333337
+      ],
+      [
+        0,
+        0.33333333333333337
+      ],
+      [
+        0,
+        0.33333333333333337
+      ],
+      [
+        0,
+        0.33333333333333337
+      ],
+      [
+        0,
+        0.33333333333333337
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        0,
+        0.33333333333333337
+      ],
+      "mean": [
+        0.0,
+        0.33333333333333337
+      ],
+      "max": [
+        0,
+        0.33333333333333337
+      ],
+      "normalized_unique_mean": [
+        0.0,
+        0.33333333333333337
+      ]
+    }
+  },
+  {
+    "id": "57288428ff5b5019007da292",
+    "prediction": "Muslims in the semu class",
+    "references": [
+      "Muslims in the semu class",
+      "Muslims in the semu class",
+      "Muslims in the semu class"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "5733f5264776f419006615a5",
+    "prediction": "never ratified by the colonial legislatures nor approved of by the crown",
+    "references": [
+      "The plan that the delegates agreed to was never ratified by the colonial legislatures nor approved of by the crown",
+      "was never ratified",
+      "never ratified",
+      "never ratified",
+      "The plan that the delegates agreed to was never ratified"
+    ],
+    "scores": [
+      [
+        0,
+        0.7692307692307693
+      ],
+      [
+        0,
+        0.30769230769230765
+      ],
+      [
+        0,
+        0.33333333333333337
+      ],
+      [
+        0,
+        0.33333333333333337
+      ],
+      [
+        0,
+        0.22222222222222224
+      ]
+    ],
+    "unique_count": 4,
+    "policies": {
+      "first": [
+        0,
+        0.7692307692307693
+      ],
+      "mean": [
+        0.0,
+        0.3931623931623932
+      ],
+      "max": [
+        0,
+        0.7692307692307693
+      ],
+      "normalized_unique_mean": [
+        0.0,
+        0.4081196581196581
+      ]
+    }
+  },
+  {
+    "id": "572883a33acd2414000dfa7d",
+    "prediction": "Qara-Khitay",
+    "references": [
+      "a Qara-Khitay (Khitan",
+      "Ahai",
+      "Ahai"
+    ],
+    "scores": [
+      [
+        0,
+        0.6666666666666666
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        0,
+        0.6666666666666666
+      ],
+      "mean": [
+        0.0,
+        0.2222222222222222
+      ],
+      "max": [
+        0,
+        0.6666666666666666
+      ],
+      "normalized_unique_mean": [
+        0.0,
+        0.3333333333333333
+      ]
+    }
+  },
+  {
+    "id": "573786b51c4567190057448f",
+    "prediction": "the mass of the attracting body",
+    "references": [
+      "mass",
+      "the mass of the attracting body",
+      "the mass of the attracting body",
+      "the mass of the attracting body"
+    ],
+    "scores": [
+      [
+        0,
+        0.4
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        0,
+        0.4
+      ],
+      "mean": [
+        0.75,
+        0.85
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.5,
+        0.7
+      ]
+    }
+  },
+  {
+    "id": "5727d88b4b864d1900163e5f",
+    "prediction": "Western art from the Middle Ages to the present",
+    "references": [
+      "Western art from the Middle Ages to the present",
+      "Western art from the Middle Ages to the present",
+      "Western art from the Middle Ages to the present"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "5705e33f52bb89140068964c",
+    "prediction": "greater Southern California Megaregion",
+    "references": [
+      "Southern California Megaregion",
+      "the greater Southern California Megaregion",
+      "Southern California Megaregion"
+    ],
+    "scores": [
+      [
+        0,
+        0.8571428571428571
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        0,
+        0.8571428571428571
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        0,
+        0.8571428571428571
+      ],
+      "mean": [
+        0.3333333333333333,
+        0.9047619047619048
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.5,
+        0.9285714285714286
+      ]
+    }
+  },
+  {
+    "id": "572757bef1498d1400e8f690",
+    "prediction": "Brown v. Board of Education of Topeka",
+    "references": [
+      "Brown v. Board of Education of Topeka",
+      "Brown v. Board of Education of Topeka",
+      "Brown v. Board of Education of Topeka"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "57263677ec44d21400f3dc4a",
+    "prediction": "described a general architecture for a large-scale, distributed, survivable communications network",
+    "references": [
+      "a general architecture for a large-scale, distributed, survivable communications network",
+      "a general architecture for a large-scale, distributed, survivable communications network",
+      "briefing B-265"
+    ],
+    "scores": [
+      [
+        0,
+        0.9411764705882353
+      ],
+      [
+        0,
+        0.9411764705882353
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        0,
+        0.9411764705882353
+      ],
+      "mean": [
+        0.0,
+        0.6274509803921569
+      ],
+      "max": [
+        0,
+        0.9411764705882353
+      ],
+      "normalized_unique_mean": [
+        0.0,
+        0.47058823529411764
+      ]
+    }
+  },
+  {
+    "id": "572648d1708984140094c15d",
+    "prediction": "Very high-speed Backbone Network Service",
+    "references": [
+      "The Very high-speed Backbone Network Service",
+      "Very high-speed Backbone Network Service",
+      "Very high-speed Backbone Network Service"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "5705e3f252bb89140068966e",
+    "prediction": "over 17.5 million",
+    "references": [
+      "17.5 million",
+      "over 17.5 million",
+      "17.5 million"
+    ],
+    "scores": [
+      [
+        0,
+        0.8
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        0,
+        0.8
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        0,
+        0.8
+      ],
+      "mean": [
+        0.3333333333333333,
+        0.8666666666666667
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.5,
+        0.9
+      ]
+    }
+  },
+  {
+    "id": "57268e2bf1498d1400e8e3b0",
+    "prediction": "common rules for coal and steel, and then atomic energy",
+    "references": [
+      "common rules for coal and steel, and then atomic energy",
+      "common rules for coal and steel, and then atomic energy",
+      "with common rules for coal and steel",
+      "with common rules for coal and steel"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        0,
+        0.7058823529411764
+      ],
+      [
+        0,
+        0.7058823529411764
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        0.5,
+        0.8529411764705882
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.5,
+        0.8529411764705882
+      ]
+    }
+  },
+  {
+    "id": "573766251c45671900574471",
+    "prediction": "intuitive understanding",
+    "references": [
+      "intuitive understanding",
+      "an intuitive understanding",
+      "an intuitive understanding",
+      "intuitive understanding",
+      "an intuitive understanding"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "5730035e04bcaa1900d77004",
+    "prediction": "the Qur'an",
+    "references": [
+      "the Qur'an",
+      "the Qur'an",
+      "Qur'an"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "56e1a564cd28a01900c67a4b",
+    "prediction": "the maximum time taken over all inputs of size n",
+    "references": [
+      "T(n)",
+      "T(n)",
+      "T(n)"
+    ],
+    "scores": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        0,
+        0
+      ],
+      "mean": [
+        0.0,
+        0.0
+      ],
+      "max": [
+        0,
+        0
+      ],
+      "normalized_unique_mean": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "id": "5726449f1125e71900ae1928",
+    "prediction": "515 million years ago",
+    "references": [
+      "515 million years",
+      "66 million years",
+      "515 million years"
+    ],
+    "scores": [
+      [
+        0,
+        0.8571428571428571
+      ],
+      [
+        0,
+        0.5714285714285715
+      ],
+      [
+        0,
+        0.8571428571428571
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        0,
+        0.8571428571428571
+      ],
+      "mean": [
+        0.0,
+        0.7619047619047619
+      ],
+      "max": [
+        0,
+        0.8571428571428571
+      ],
+      "normalized_unique_mean": [
+        0.0,
+        0.7142857142857143
+      ]
+    }
+  },
+  {
+    "id": "56e1aff7cd28a01900c67a6c",
+    "prediction": "randomized algorithms",
+    "references": [
+      "randomized algorithms",
+      "randomized algorithms",
+      "randomized algorithms"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "571c7d55dd7acb1400e4c0c4",
+    "prediction": "monatomic",
+    "references": [
+      "monatomic",
+      "monatomic",
+      "monatomic",
+      "monatomic",
+      "monatomic"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "57332c1e4776f4190066073c",
+    "prediction": "30%",
+    "references": [
+      "some 30% of the city",
+      "30%",
+      "30%"
+    ],
+    "scores": [
+      [
+        0,
+        0.4
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        0,
+        0.4
+      ],
+      "mean": [
+        0.6666666666666666,
+        0.7999999999999999
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.5,
+        0.7
+      ]
+    }
+  },
+  {
+    "id": "56e1e9dfe3433e14004231fe",
+    "prediction": "polynomial time hierarchy",
+    "references": [
+      "polynomial time hierarchy",
+      "polynomial time",
+      "polynomial time hierarchy"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        0,
+        0.8
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        0.6666666666666666,
+        0.9333333333333332
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.5,
+        0.9
+      ]
+    }
+  },
+  {
+    "id": "5729de24af94a219006aa689",
+    "prediction": "higher economic inequality",
+    "references": [
+      "higher economic inequality",
+      "higher economic inequality",
+      "higher economic inequality"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "572a0e4b6aef051400155214",
+    "prediction": "antigenic variation",
+    "references": [
+      "antigenic variation",
+      "antigenic variation",
+      "antigenic variation"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "5725db98ec44d21400f3d6c5",
+    "prediction": "far southeast side",
+    "references": [
+      "Fresno's far southeast side",
+      "far southeast side",
+      "far southeast side"
+    ],
+    "scores": [
+      [
+        0,
+        0.8571428571428571
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        0,
+        0.8571428571428571
+      ],
+      "mean": [
+        0.6666666666666666,
+        0.9523809523809524
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.5,
+        0.9285714285714286
+      ]
+    }
+  },
+  {
+    "id": "5730126ba23a5019007fcd09",
+    "prediction": "Egyptian Islamic Jihad organization",
+    "references": [
+      "Egyptian Islamic Jihad organization",
+      "the Egyptian Islamic Jihad organization",
+      "Egyptian Islamic Jihad"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        0,
+        0.8571428571428571
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        0.6666666666666666,
+        0.9523809523809524
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.5,
+        0.9285714285714286
+      ]
+    }
+  },
+  {
+    "id": "57107e6ca58dae1900cd69f2",
+    "prediction": "The Catholic Church in France",
+    "references": [
+      "Catholic Church in France",
+      "Catholic Church in France",
+      "The Catholic Church in France"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "572ffbaa947a6a140053cee7",
+    "prediction": "dangerous enemies",
+    "references": [
+      "dangerous enemies",
+      "dangerous enemies",
+      "dangerous enemies"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "57274712708984140094dbb0",
+    "prediction": "North America",
+    "references": [
+      "North America",
+      "North America",
+      "North America"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "573786b51c45671900574490",
+    "prediction": "radius",
+    "references": [
+      "radius () of the Earth",
+      "the radius () of the Earth",
+      "radius"
+    ],
+    "scores": [
+      [
+        0,
+        0.5
+      ],
+      [
+        0,
+        0.5
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        0,
+        0.5
+      ],
+      "mean": [
+        0.3333333333333333,
+        0.6666666666666666
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.5,
+        0.75
+      ]
+    }
+  },
+  {
+    "id": "5729f4273f37b319004785fb",
+    "prediction": "in the possession of already-wealthy individuals or entities",
+    "references": [
+      "the possession of already-wealthy individuals",
+      "in the possession of already-wealthy individuals or entities",
+      "already-wealthy individuals"
+    ],
+    "scores": [
+      [
+        0,
+        0.7272727272727273
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        0,
+        0.4444444444444445
+      ]
+    ],
+    "unique_count": 3,
+    "policies": {
+      "first": [
+        0,
+        0.7272727272727273
+      ],
+      "mean": [
+        0.3333333333333333,
+        0.7239057239057239
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.3333333333333333,
+        0.7239057239057239
+      ]
+    }
+  },
+  {
+    "id": "572f7b33947a6a140053c9a4",
+    "prediction": "Lek",
+    "references": [
+      "Lek",
+      "Lek",
+      "the Lek"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "572754dd708984140094dc3f",
+    "prediction": "innovative school voucher model",
+    "references": [
+      "voucher",
+      "voucher",
+      "pupils are free to choose a private school"
+    ],
+    "scores": [
+      [
+        0,
+        0.4
+      ],
+      [
+        0,
+        0.4
+      ],
+      [
+        0,
+        0.18181818181818182
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        0,
+        0.4
+      ],
+      "mean": [
+        0.0,
+        0.3272727272727273
+      ],
+      "max": [
+        0,
+        0.4
+      ],
+      "normalized_unique_mean": [
+        0.0,
+        0.2909090909090909
+      ]
+    }
+  },
+  {
+    "id": "572879574b864d1900164a16",
+    "prediction": "Taoism",
+    "references": [
+      "Taoism",
+      "Taoism",
+      "Taoism"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        1.0,
+        1.0
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "id": "57300580b2c2fd140056874d",
+    "prediction": "Roman times",
+    "references": [
+      "3000 yr BP",
+      "~3000 yr BP",
+      "~3000 yr BP"
+    ],
+    "scores": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "unique_count": 1,
+    "policies": {
+      "first": [
+        0,
+        0
+      ],
+      "mean": [
+        0.0,
+        0.0
+      ],
+      "max": [
+        0,
+        0
+      ],
+      "normalized_unique_mean": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "id": "57268da7f1498d1400e8e39e",
+    "prediction": "mid-Cambrian period",
+    "references": [
+      "Cambrian period.",
+      "mid-Cambrian period",
+      "mid-Cambrian period"
+    ],
+    "scores": [
+      [
+        0,
+        0.5
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        0,
+        0.5
+      ],
+      "mean": [
+        0.6666666666666666,
+        0.8333333333333334
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.5,
+        0.75
+      ]
+    }
+  },
+  {
+    "id": "5710e8c8a58dae1900cd6b27",
+    "prediction": "Cévennes region",
+    "references": [
+      "Cévennes",
+      "Cévennes",
+      "Cévennes region in the south"
+    ],
+    "scores": [
+      [
+        0,
+        0.6666666666666666
+      ],
+      [
+        0,
+        0.6666666666666666
+      ],
+      [
+        0,
+        0.6666666666666666
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        0,
+        0.6666666666666666
+      ],
+      "mean": [
+        0.0,
+        0.6666666666666666
+      ],
+      "max": [
+        0,
+        0.6666666666666666
+      ],
+      "normalized_unique_mean": [
+        0.0,
+        0.6666666666666666
+      ]
+    }
+  },
+  {
+    "id": "573088da069b53140083216e",
+    "prediction": "necessary for a state’s survival",
+    "references": [
+      "geographical societies in Europe",
+      "necessary for a state’s survival",
+      "survival",
+      "necessary",
+      "necessary"
+    ],
+    "scores": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1.0
+      ],
+      [
+        0,
+        0.4
+      ],
+      [
+        0,
+        0.4
+      ],
+      [
+        0,
+        0.4
+      ]
+    ],
+    "unique_count": 4,
+    "policies": {
+      "first": [
+        0,
+        0
+      ],
+      "mean": [
+        0.2,
+        0.44000000000000006
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.25,
+        0.45
+      ]
+    }
+  },
+  {
+    "id": "5726545f708984140094c2a7",
+    "prediction": "inversely to member state size",
+    "references": [
+      "inversely",
+      "it is weighted inversely to member state size",
+      "it is weighted inversely to member state size",
+      "weighted inversely to member state size"
+    ],
+    "scores": [
+      [
+        0,
+        0.33333333333333337
+      ],
+      [
+        0,
+        0.7692307692307693
+      ],
+      [
+        0,
+        0.7692307692307693
+      ],
+      [
+        0,
+        0.9090909090909091
+      ]
+    ],
+    "unique_count": 3,
+    "policies": {
+      "first": [
+        0,
+        0.33333333333333337
+      ],
+      "mean": [
+        0.0,
+        0.6952214452214452
+      ],
+      "max": [
+        0,
+        0.9090909090909091
+      ],
+      "normalized_unique_mean": [
+        0.0,
+        0.6705516705516706
+      ]
+    }
+  },
+  {
+    "id": "5726385e271a42140099d798",
+    "prediction": "The packets are routed individually",
+    "references": [
+      "individually, sometimes resulting in different paths and out-of-order delivery",
+      "individually",
+      "individually"
+    ],
+    "scores": [
+      [
+        0,
+        0.15384615384615383
+      ],
+      [
+        0,
+        0.4
+      ],
+      [
+        0,
+        0.4
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        0,
+        0.15384615384615383
+      ],
+      "mean": [
+        0.0,
+        0.317948717948718
+      ],
+      "max": [
+        0,
+        0.4
+      ],
+      "normalized_unique_mean": [
+        0.0,
+        0.27692307692307694
+      ]
+    }
+  },
+  {
+    "id": "57274d1cdd62a815002e9ab2",
+    "prediction": "€25,000 per year",
+    "references": [
+      "€25,000 per year",
+      "€25,000",
+      "€25,000 per year"
+    ],
+    "scores": [
+      [
+        1,
+        1.0
+      ],
+      [
+        0,
+        0.5
+      ],
+      [
+        1,
+        1.0
+      ]
+    ],
+    "unique_count": 2,
+    "policies": {
+      "first": [
+        1,
+        1.0
+      ],
+      "mean": [
+        0.6666666666666666,
+        0.8333333333333334
+      ],
+      "max": [
+        1,
+        1.0
+      ],
+      "normalized_unique_mean": [
+        0.5,
+        0.75
+      ]
+    }
+  },
+  {
+    "id": "57060cc352bb89140068980e",
+    "prediction": "business districts",
+    "references": [
+      "business",
+      "major business districts",
+      "major business"
+    ],
+    "scores": [
+      [
+        0,
+        0.6666666666666666
+      ],
+      [
+        0,
+        0.8
+      ],
+      [
+        0,
+        0.5
+      ]
+    ],
+    "unique_count": 3,
+    "policies": {
+      "first": [
+        0,
+        0.6666666666666666
+      ],
+      "mean": [
+        0.0,
+        0.6555555555555556
+      ],
+      "max": [
+        0,
+        0.8
+      ],
+      "normalized_unique_mean": [
+        0.0,
+        0.6555555555555556
+      ]
+    }
+  }
+]

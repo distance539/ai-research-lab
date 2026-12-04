@@ -1,0 +1,23 @@
+{
+  "registered_at": "2026-12-04T09:05:09.579523+08:00",
+  "scope": "128 previously observed development answerable predictions; no new selection or confirmation",
+  "variable": "reference aggregation only",
+  "policies": [
+    "first",
+    "mean",
+    "max",
+    "normalized_unique_mean"
+  ],
+  "primary": "macro EM/F1 and max-minus-first rescue counts",
+  "invariants": [
+    "max invariant under reversal and duplicate insertion",
+    "deduplicated mean invariant under duplicate insertion"
+  ],
+  "inputs": {
+    "formal.json": "88c423a8ab6003ea20bb424dc453f1182c7f8ec948e49bbb45a1d8c9bee26a65",
+    "pools.json": "15aefccf2a356821d60793a3eddeb0b283328e7a1ede11ade4d8e2900aa9baf9",
+    "selected.json": "8e353974af594f7f8d9fb7d8ca0373fd6417a7eee978a2737625e2dfc0314427",
+    "resources.json": "e4f9715ddf89cd47893ea66a11acaaac5fb4ee390738c932ec9c5e4fab2dc033"
+  },
+  "budget": "offline analysis plus fresh8 CPU smoke; no training; 30min/6GB cap"
+}

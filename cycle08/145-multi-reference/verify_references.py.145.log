@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "WORKSPACE/drafts/research-trends/2026-12-04_145_multi_reference/code/verify_references.py", line 11, in <module>
+    gs=[g['text'] for g in a['gold_answers'] if norm(g)] or ['']; assert gs==r['references']
+                                                ^^^^^^^
+  File "WORKSPACE/drafts/research-trends/2026-12-04_145_multi_reference/code/verify_references.py", line 5, in <lambda>
+    norm=lambda x:re.sub(r'\b(a|an|the)\b',' ',''.join(c for c in x.lower() if c not in string.punctuation)).split()
+                                                                  ^^^^^^^
+AttributeError: 'dict' object has no attribute 'lower'

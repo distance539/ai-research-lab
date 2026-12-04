@@ -1,0 +1,71 @@
+[
+  {
+    "command": [
+      "python",
+      "analyze.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.403758792
+  },
+  {
+    "command": [
+      "python",
+      "verify_references.py"
+    ],
+    "exit_code": 1,
+    "seconds": 0.05316808299999998
+  },
+  {
+    "command": [
+      "python",
+      "audit_data.py",
+      "VERIFIED_EXTERNAL_CACHE/dev-v2.0.json"
+    ],
+    "exit_code": 0,
+    "seconds": 0.07352033299999994
+  },
+  {
+    "command": [
+      "python",
+      "run.py",
+      "smoke",
+      "--cache",
+      "VERIFIED_EXTERNAL_CACHE",
+      "--data",
+      "VERIFIED_EXTERNAL_CACHE/dev-v2.0.json"
+    ],
+    "exit_code": 0,
+    "seconds": 3.4407599170000003
+  },
+  {
+    "command": [
+      "python",
+      "verify_references.py"
+    ],
+    "exit_code": 0,
+    "log": "verify_references.retry.log",
+    "note": "corrected dict/text field, prior failure retained"
+  },
+  {
+    "command": [
+      "python",
+      "official_evaluate.py",
+      "formal_eval_input.json",
+      "formal_predictions.json",
+      "--out-file",
+      "official_results.json"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "python",
+      "audit.py"
+    ],
+    "exit_code": 0,
+    "stdout": "{\n  \"n\": 128,\n  \"exact_hits\": 107,\n  \"f1_mean\": 0.9101039661931206,\n  \"gold_visible\": 128,\n  \"visible_errors\": 21,\n  \"invisible_errors\": 0,\n  \"partial\": 14,\n  \"zero_overlap\": 7,\n  \"status\": \"passed\",\n  \"input_sha256\": \"88c423a8ab6003ea20bb424dc453f1182c7f8ec948e49bbb45a1d8c9bee26a65\",\n  \"script_sha256\": \"19c9a826625788c688cf28467b69525a3fb587c54d234c5426981f3b976cc95d\",\n  \"human_review\": false\n}\n",
+    "stderr": ""
+  }
+]

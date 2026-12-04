@@ -1,0 +1,2340 @@
+{
+  "data": [
+    {
+      "paragraphs": [
+        {
+          "qas": [
+            {
+              "id": "57094a79efce8f15003a7dc6",
+              "answers": [
+                {
+                  "text": "Sky",
+                  "answer_start": 370
+                },
+                {
+                  "text": "Sky",
+                  "answer_start": 370
+                },
+                {
+                  "text": "Sky",
+                  "answer_start": 370
+                }
+              ]
+            },
+            {
+              "id": "5730ab63396df91900096261",
+              "answers": [
+                {
+                  "text": "middle period of classical antiquity",
+                  "answer_start": 137
+                },
+                {
+                  "text": "the middle period of classical antiquity",
+                  "answer_start": 133
+                },
+                {
+                  "text": "the middle period of classical antiquity",
+                  "answer_start": 133
+                },
+                {
+                  "text": "the middle period of classical antiquity",
+                  "answer_start": 133
+                },
+                {
+                  "text": "middle period of classical antiquity",
+                  "answer_start": 137
+                }
+              ]
+            },
+            {
+              "id": "5730ac782461fd1900a9cf77",
+              "answers": [
+                {
+                  "text": "Napoleon",
+                  "answer_start": 356
+                },
+                {
+                  "text": "Napoleon",
+                  "answer_start": 356
+                },
+                {
+                  "text": "the defeat of Napoleon",
+                  "answer_start": 342
+                },
+                {
+                  "text": "Napoleon",
+                  "answer_start": 356
+                },
+                {
+                  "text": "defeat of Napoleon",
+                  "answer_start": 346
+                }
+              ]
+            },
+            {
+              "id": "56e202e9e3433e1400423243",
+              "answers": [
+                {
+                  "text": "time and space",
+                  "answer_start": 265
+                },
+                {
+                  "text": "definitions of time and space complexity",
+                  "answer_start": 250
+                },
+                {
+                  "text": "time and space complexity",
+                  "answer_start": 265
+                }
+              ]
+            },
+            {
+              "id": "5727ec062ca10214002d99b6",
+              "answers": [
+                {
+                  "text": "workers wages",
+                  "answer_start": 131
+                },
+                {
+                  "text": "workers wages",
+                  "answer_start": 131
+                },
+                {
+                  "text": "wages",
+                  "answer_start": 301
+                }
+              ]
+            },
+            {
+              "id": "56e20a3ae3433e140042324e",
+              "answers": [
+                {
+                  "text": "21",
+                  "answer_start": 502
+                },
+                {
+                  "text": "21",
+                  "answer_start": 502
+                },
+                {
+                  "text": "21",
+                  "answer_start": 502
+                }
+              ]
+            },
+            {
+              "id": "5729f39a6aef05140015514c",
+              "answers": [
+                {
+                  "text": "Killer T cells",
+                  "answer_start": 0
+                },
+                {
+                  "text": "Killer T",
+                  "answer_start": 0
+                },
+                {
+                  "text": "Killer T cells",
+                  "answer_start": 0
+                }
+              ]
+            },
+            {
+              "id": "57300761947a6a140053cf9d",
+              "answers": [
+                {
+                  "text": "Maurus Servius Honoratus",
+                  "answer_start": 584
+                },
+                {
+                  "text": "Maurus Servius Honoratus",
+                  "answer_start": 584
+                }
+              ]
+            },
+            {
+              "id": "572fc78d04bcaa1900d76d0b",
+              "answers": [
+                {
+                  "text": "fourth",
+                  "answer_start": 379
+                },
+                {
+                  "text": "fourth",
+                  "answer_start": 379
+                },
+                {
+                  "text": "the fourth Session",
+                  "answer_start": 375
+                }
+              ]
+            },
+            {
+              "id": "57274eca5951b619008f87ff",
+              "answers": [
+                {
+                  "text": "88",
+                  "answer_start": 28
+                },
+                {
+                  "text": "88",
+                  "answer_start": 28
+                },
+                {
+                  "text": "88",
+                  "answer_start": 28
+                }
+              ]
+            },
+            {
+              "id": "573361404776f4190066093d",
+              "answers": [
+                {
+                  "text": "14th century",
+                  "answer_start": 168
+                },
+                {
+                  "text": "14th century",
+                  "answer_start": 168
+                },
+                {
+                  "text": "14th century",
+                  "answer_start": 168
+                }
+              ]
+            },
+            {
+              "id": "572f65e9b2c2fd14005680cb",
+              "answers": [
+                {
+                  "text": "Rhine",
+                  "answer_start": 4
+                },
+                {
+                  "text": "Rhine",
+                  "answer_start": 4
+                },
+                {
+                  "text": "The Rhine",
+                  "answer_start": 0
+                }
+              ]
+            },
+            {
+              "id": "573020f7b2c2fd14005688fa",
+              "answers": [
+                {
+                  "text": "2007",
+                  "answer_start": 269
+                },
+                {
+                  "text": "2007",
+                  "answer_start": 269
+                },
+                {
+                  "text": "2007",
+                  "answer_start": 269
+                }
+              ]
+            },
+            {
+              "id": "57378862c3c5551400e51f21",
+              "answers": [
+                {
+                  "text": "Newton's Universal Gravitation Constant,",
+                  "answer_start": 134
+                },
+                {
+                  "text": "dimensional constant",
+                  "answer_start": 20
+                },
+                {
+                  "text": "a dimensional constant",
+                  "answer_start": 18
+                },
+                {
+                  "text": "a dimensional constant",
+                  "answer_start": 18
+                }
+              ]
+            },
+            {
+              "id": "5705f7c875f01819005e77e0",
+              "answers": [
+                {
+                  "text": "international metropolitan",
+                  "answer_start": 680
+                },
+                {
+                  "text": "an international metropolitan region",
+                  "answer_start": 677
+                },
+                {
+                  "text": "international metropolitan",
+                  "answer_start": 680
+                }
+              ]
+            },
+            {
+              "id": "57060f3e75f01819005e7922",
+              "answers": [
+                {
+                  "text": "Downtown San Diego",
+                  "answer_start": 0
+                },
+                {
+                  "text": "Downtown San Diego",
+                  "answer_start": 0
+                },
+                {
+                  "text": "Downtown",
+                  "answer_start": 0
+                }
+              ]
+            },
+            {
+              "id": "57060f3e75f01819005e7924",
+              "answers": [
+                {
+                  "text": "North County",
+                  "answer_start": 306
+                },
+                {
+                  "text": "North County",
+                  "answer_start": 306
+                },
+                {
+                  "text": "North County regions",
+                  "answer_start": 306
+                }
+              ]
+            },
+            {
+              "id": "57269aa65951b619008f77ab",
+              "answers": [
+                {
+                  "text": "administrative law",
+                  "answer_start": 77
+                },
+                {
+                  "text": "administrative law",
+                  "answer_start": 77
+                },
+                {
+                  "text": "administrative law",
+                  "answer_start": 77
+                }
+              ]
+            },
+            {
+              "id": "5727d6154b864d1900163e34",
+              "answers": [
+                {
+                  "text": "$38,000",
+                  "answer_start": 47
+                },
+                {
+                  "text": "$38,000",
+                  "answer_start": 47
+                },
+                {
+                  "text": "$38,000",
+                  "answer_start": 47
+                }
+              ]
+            },
+            {
+              "id": "573314e3d058e614000b56f2",
+              "answers": [
+                {
+                  "text": "a UNESCO World Heritage Site",
+                  "answer_start": 365
+                },
+                {
+                  "text": "UNESCO World Heritage Site",
+                  "answer_start": 367
+                },
+                {
+                  "text": "UNESCO World Heritage Site",
+                  "answer_start": 367
+                }
+              ]
+            },
+            {
+              "id": "572883a33acd2414000dfa7a",
+              "answers": [
+                {
+                  "text": "Han Chinese and Khitans",
+                  "answer_start": 119
+                },
+                {
+                  "text": "Han Chinese and Khitans",
+                  "answer_start": 119
+                },
+                {
+                  "text": "Han Chinese and Khitans",
+                  "answer_start": 119
+                }
+              ]
+            },
+            {
+              "id": "5705fc3a52bb89140068976d",
+              "answers": [
+                {
+                  "text": "very rare",
+                  "answer_start": 353
+                },
+                {
+                  "text": "very rare",
+                  "answer_start": 353
+                },
+                {
+                  "text": "very rare",
+                  "answer_start": 353
+                }
+              ]
+            },
+            {
+              "id": "571cd88ddd7acb1400e4c18f",
+              "answers": [
+                {
+                  "text": "exothermic",
+                  "answer_start": 595
+                },
+                {
+                  "text": "exothermic",
+                  "answer_start": 595
+                },
+                {
+                  "text": "exothermic",
+                  "answer_start": 595
+                },
+                {
+                  "text": "exothermic",
+                  "answer_start": 595
+                },
+                {
+                  "text": "exothermic reaction",
+                  "answer_start": 595
+                }
+              ]
+            },
+            {
+              "id": "5726926a5951b619008f770d",
+              "answers": [
+                {
+                  "text": "2012",
+                  "answer_start": 836
+                },
+                {
+                  "text": "2012",
+                  "answer_start": 836
+                },
+                {
+                  "text": "2012",
+                  "answer_start": 836
+                },
+                {
+                  "text": "2012",
+                  "answer_start": 836
+                }
+              ]
+            },
+            {
+              "id": "5727dc473acd2414000dee45",
+              "answers": [
+                {
+                  "text": "three weight rooms",
+                  "answer_start": 511
+                },
+                {
+                  "text": "three",
+                  "answer_start": 511
+                },
+                {
+                  "text": "three",
+                  "answer_start": 511
+                }
+              ]
+            },
+            {
+              "id": "57302a3aa23a5019007fced2",
+              "answers": [
+                {
+                  "text": "Sharia",
+                  "answer_start": 476
+                },
+                {
+                  "text": "an idealized and systematized version of conservative tribal village customs",
+                  "answer_start": 379
+                },
+                {
+                  "text": "Sharia",
+                  "answer_start": 476
+                }
+              ]
+            },
+            {
+              "id": "5728661e2ca10214002da2ec",
+              "answers": [
+                {
+                  "text": "Song dynasty",
+                  "answer_start": 1141
+                },
+                {
+                  "text": "Song dynasty",
+                  "answer_start": 1141
+                },
+                {
+                  "text": "the Song dynasty",
+                  "answer_start": 1137
+                }
+              ]
+            },
+            {
+              "id": "5733dc95d058e614000b644d",
+              "answers": [
+                {
+                  "text": "ignored the warning.",
+                  "answer_start": 518
+                },
+                {
+                  "text": "ignored the warning",
+                  "answer_start": 518
+                },
+                {
+                  "text": "ignored the warning",
+                  "answer_start": 518
+                },
+                {
+                  "text": "ignored the warning",
+                  "answer_start": 518
+                },
+                {
+                  "text": "\"Old Briton\" ignored the warning",
+                  "answer_start": 505
+                }
+              ]
+            },
+            {
+              "id": "57269bb8708984140094cb98",
+              "answers": [
+                {
+                  "text": "Treaty provisions",
+                  "answer_start": 1332
+                },
+                {
+                  "text": "EU Regulations are the same as Treaty provisions in this sense, because as TFEU article 288 states, they are ‘directly applicable in all Member States’",
+                  "answer_start": 1301
+                },
+                {
+                  "text": "they are ‘directly applicable in all Member States’",
+                  "answer_start": 1401
+                }
+              ]
+            },
+            {
+              "id": "57376828c3c5551400e51ebc",
+              "answers": [
+                {
+                  "text": "ambiguous",
+                  "answer_start": 598
+                },
+                {
+                  "text": "ambiguous",
+                  "answer_start": 598
+                },
+                {
+                  "text": "ambiguous",
+                  "answer_start": 598
+                },
+                {
+                  "text": "ambiguous",
+                  "answer_start": 598
+                },
+                {
+                  "text": "ambiguous",
+                  "answer_start": 598
+                }
+              ]
+            },
+            {
+              "id": "572faec7b2c2fd1400568334",
+              "answers": [
+                {
+                  "text": "Enric Miralles",
+                  "answer_start": 214
+                },
+                {
+                  "text": "Enric Miralles",
+                  "answer_start": 214
+                },
+                {
+                  "text": "Enric Miralles",
+                  "answer_start": 214
+                }
+              ]
+            },
+            {
+              "id": "572f5875947a6a140053c89b",
+              "answers": [
+                {
+                  "text": "Fußach",
+                  "answer_start": 99
+                },
+                {
+                  "text": "Fußach",
+                  "answer_start": 99
+                },
+                {
+                  "text": "Fußach",
+                  "answer_start": 99
+                },
+                {
+                  "text": "Fußach",
+                  "answer_start": 99
+                }
+              ]
+            },
+            {
+              "id": "57287b4a4b864d1900164a2a",
+              "answers": [
+                {
+                  "text": "Travels of Marco Polo",
+                  "answer_start": 350
+                },
+                {
+                  "text": "Travels of Marco Polo",
+                  "answer_start": 350
+                },
+                {
+                  "text": "the Travels of Marco Polo",
+                  "answer_start": 346
+                }
+              ]
+            },
+            {
+              "id": "57339ad74776f41900660e89",
+              "answers": [
+                {
+                  "text": "Warsaw",
+                  "answer_start": 271
+                },
+                {
+                  "text": "Warsaw",
+                  "answer_start": 271
+                },
+                {
+                  "text": "Warsaw",
+                  "answer_start": 271
+                }
+              ]
+            },
+            {
+              "id": "570961aa200fba1400367f19",
+              "answers": [
+                {
+                  "text": "3.5 million",
+                  "answer_start": 876
+                },
+                {
+                  "text": "3.5 million",
+                  "answer_start": 876
+                },
+                {
+                  "text": "3.5 million",
+                  "answer_start": 876
+                }
+              ]
+            },
+            {
+              "id": "572a13841d0469140077973e",
+              "answers": [
+                {
+                  "text": "Economist",
+                  "answer_start": 200
+                },
+                {
+                  "text": "Economist",
+                  "answer_start": 200
+                },
+                {
+                  "text": "Economist",
+                  "answer_start": 200
+                }
+              ]
+            },
+            {
+              "id": "572fbea404bcaa1900d76c5f",
+              "answers": [
+                {
+                  "text": "vote",
+                  "answer_start": 604
+                },
+                {
+                  "text": "vote",
+                  "answer_start": 604
+                },
+                {
+                  "text": "vote",
+                  "answer_start": 604
+                }
+              ]
+            },
+            {
+              "id": "572f59b4a23a5019007fc587",
+              "answers": [
+                {
+                  "text": "greater density of cold water",
+                  "answer_start": 290
+                },
+                {
+                  "text": "greater density of cold water",
+                  "answer_start": 290
+                },
+                {
+                  "text": "because of the greater density of cold water",
+                  "answer_start": 275
+                }
+              ]
+            },
+            {
+              "id": "56e17644e3433e1400422f41",
+              "answers": [
+                {
+                  "text": "analysis of algorithms",
+                  "answer_start": 59
+                },
+                {
+                  "text": "analysis of algorithms",
+                  "answer_start": 134
+                },
+                {
+                  "text": "analysis of algorithms",
+                  "answer_start": 134
+                }
+              ]
+            },
+            {
+              "id": "57274e145951b619008f87e7",
+              "answers": [
+                {
+                  "text": "aided",
+                  "answer_start": 189
+                },
+                {
+                  "text": "aided",
+                  "answer_start": 189
+                },
+                {
+                  "text": "aided",
+                  "answer_start": 189
+                }
+              ]
+            },
+            {
+              "id": "5730b7ce069b5314008322c7",
+              "answers": [
+                {
+                  "text": "a \"racket\"",
+                  "answer_start": 979
+                },
+                {
+                  "text": "racket",
+                  "answer_start": 982
+                },
+                {
+                  "text": "racket",
+                  "answer_start": 982
+                },
+                {
+                  "text": "a \"racket\"",
+                  "answer_start": 979
+                },
+                {
+                  "text": "racket",
+                  "answer_start": 982
+                }
+              ]
+            },
+            {
+              "id": "5727e8424b864d1900163fc2",
+              "answers": [
+                {
+                  "text": "Inherited wealth",
+                  "answer_start": 253
+                },
+                {
+                  "text": "Inherited wealth",
+                  "answer_start": 253
+                },
+                {
+                  "text": "Inherited wealth",
+                  "answer_start": 253
+                }
+              ]
+            },
+            {
+              "id": "57338007d058e614000b5bda",
+              "answers": [
+                {
+                  "text": "multi-cultural",
+                  "answer_start": 44
+                },
+                {
+                  "text": "multi-cultural city",
+                  "answer_start": 44
+                },
+                {
+                  "text": "multi-cultural",
+                  "answer_start": 44
+                }
+              ]
+            },
+            {
+              "id": "571cb27fdd7acb1400e4c136",
+              "answers": [
+                {
+                  "text": "lower global temperatures",
+                  "answer_start": 433
+                },
+                {
+                  "text": "periods of lower global temperatures",
+                  "answer_start": 422
+                },
+                {
+                  "text": "lower temperatures",
+                  "answer_start": 395
+                },
+                {
+                  "text": "periods of lower global temperatures",
+                  "answer_start": 422
+                },
+                {
+                  "text": "lower global temperatures",
+                  "answer_start": 433
+                }
+              ]
+            },
+            {
+              "id": "5730876a396df9190009617c",
+              "answers": [
+                {
+                  "text": "imperialism",
+                  "answer_start": 526
+                },
+                {
+                  "text": "imperialism",
+                  "answer_start": 526
+                },
+                {
+                  "text": "imperialism",
+                  "answer_start": 526
+                },
+                {
+                  "text": "imperialism",
+                  "answer_start": 526
+                },
+                {
+                  "text": "imperialism",
+                  "answer_start": 526
+                }
+              ]
+            },
+            {
+              "id": "5705f7c875f01819005e77de",
+              "answers": [
+                {
+                  "text": "suburban",
+                  "answer_start": 378
+                },
+                {
+                  "text": "suburban",
+                  "answer_start": 378
+                },
+                {
+                  "text": "suburban communities and use of automobiles and highways",
+                  "answer_start": 378
+                }
+              ]
+            },
+            {
+              "id": "5725e748ec44d21400f3d736",
+              "answers": [
+                {
+                  "text": "in recent decades",
+                  "answer_start": 95
+                },
+                {
+                  "text": "recent decades",
+                  "answer_start": 98
+                },
+                {
+                  "text": "recent decades",
+                  "answer_start": 98
+                }
+              ]
+            },
+            {
+              "id": "57332f81d058e614000b577a",
+              "answers": [
+                {
+                  "text": "UNESCO's World Heritage list",
+                  "answer_start": 612
+                },
+                {
+                  "text": "UNESCO's World Heritage",
+                  "answer_start": 612
+                },
+                {
+                  "text": "UNESCO's World Heritage",
+                  "answer_start": 612
+                }
+              ]
+            },
+            {
+              "id": "57339902d058e614000b5e74",
+              "answers": [
+                {
+                  "text": "10,000 m2",
+                  "answer_start": 421
+                },
+                {
+                  "text": "more than 10,000 m2",
+                  "answer_start": 411
+                },
+                {
+                  "text": "10,000 m2",
+                  "answer_start": 421
+                }
+              ]
+            },
+            {
+              "id": "56e1ec83cd28a01900c67c0a",
+              "answers": [
+                {
+                  "text": "The integer factorization problem",
+                  "answer_start": 0
+                },
+                {
+                  "text": "integer factorization",
+                  "answer_start": 4
+                },
+                {
+                  "text": "integer factorization problem",
+                  "answer_start": 4
+                }
+              ]
+            },
+            {
+              "id": "5727478cf1498d1400e8f59d",
+              "answers": [
+                {
+                  "text": "peer tuitions",
+                  "answer_start": 405
+                },
+                {
+                  "text": "peer tuitions",
+                  "answer_start": 405
+                },
+                {
+                  "text": "peer tuitions and the school's financial endowment",
+                  "answer_start": 405
+                }
+              ]
+            },
+            {
+              "id": "5725c28a271a42140099d14e",
+              "answers": [
+                {
+                  "text": "direct effect or indirect effect",
+                  "answer_start": 105
+                },
+                {
+                  "text": "direct effect or indirect effect on the laws of European Union member states",
+                  "answer_start": 105
+                },
+                {
+                  "text": "direct effect or indirect effect",
+                  "answer_start": 105
+                },
+                {
+                  "text": "direct effect or indirect effect",
+                  "answer_start": 105
+                }
+              ]
+            },
+            {
+              "id": "57268c01dd62a815002e8915",
+              "answers": [
+                {
+                  "text": "by the accidental introduction of the Mnemiopsis-eating North American ctenophore Beroe ovata,",
+                  "answer_start": 925
+                },
+                {
+                  "text": "the accidental introduction of the Mnemiopsis-eating North American ctenophore Beroe ovata",
+                  "answer_start": 928
+                },
+                {
+                  "text": "the accidental introduction of the Mnemiopsis-eating North American ctenophore Beroe ovata, and by a cooling of the local climate from 1991 to 1993",
+                  "answer_start": 928
+                }
+              ]
+            },
+            {
+              "id": "57337ddc4776f41900660bbe",
+              "answers": [
+                {
+                  "text": "to clean them",
+                  "answer_start": 590
+                },
+                {
+                  "text": "clean them",
+                  "answer_start": 593
+                },
+                {
+                  "text": "to clean them of plants and sediments",
+                  "answer_start": 590
+                }
+              ]
+            },
+            {
+              "id": "57060cc352bb891400689811",
+              "answers": [
+                {
+                  "text": "Los Angeles",
+                  "answer_start": 148
+                },
+                {
+                  "text": "Los Angeles",
+                  "answer_start": 148
+                },
+                {
+                  "text": "Los Angeles",
+                  "answer_start": 218
+                }
+              ]
+            },
+            {
+              "id": "5728855d3acd2414000dfa8f",
+              "answers": [
+                {
+                  "text": "the Korean King",
+                  "answer_start": 302
+                },
+                {
+                  "text": "Korean King",
+                  "answer_start": 306
+                },
+                {
+                  "text": "the Korean King",
+                  "answer_start": 302
+                }
+              ]
+            },
+            {
+              "id": "5733a560d058e614000b5f77",
+              "answers": [
+                {
+                  "text": "legend",
+                  "answer_start": 70
+                },
+                {
+                  "text": "The best-known legend",
+                  "answer_start": 55
+                },
+                {
+                  "text": "legend",
+                  "answer_start": 70
+                }
+              ]
+            },
+            {
+              "id": "57332b66d058e614000b5759",
+              "answers": [
+                {
+                  "text": "areas controlled by Russia in 1914",
+                  "answer_start": 148
+                },
+                {
+                  "text": "areas controlled by Russia in 1914",
+                  "answer_start": 148
+                },
+                {
+                  "text": "areas controlled by Russia",
+                  "answer_start": 148
+                }
+              ]
+            },
+            {
+              "id": "5725ec8289a1e219009ac0b0",
+              "answers": [
+                {
+                  "text": "1914",
+                  "answer_start": 1014
+                },
+                {
+                  "text": "1914",
+                  "answer_start": 1014
+                },
+                {
+                  "text": "1914",
+                  "answer_start": 1014
+                }
+              ]
+            },
+            {
+              "id": "573382d24776f41900660c3b",
+              "answers": [
+                {
+                  "text": "191.766 billion PLN",
+                  "answer_start": 892
+                },
+                {
+                  "text": "191.766 billion PLN",
+                  "answer_start": 892
+                },
+                {
+                  "text": "191.766 billion PLN",
+                  "answer_start": 892
+                }
+              ]
+            },
+            {
+              "id": "57286c8cff5b5019007da21b",
+              "answers": [
+                {
+                  "text": "Kong Duancao",
+                  "answer_start": 243
+                },
+                {
+                  "text": "Kong Duancao",
+                  "answer_start": 243
+                },
+                {
+                  "text": "Kong Duancao",
+                  "answer_start": 243
+                }
+              ]
+            },
+            {
+              "id": "57309564069b5314008321a5",
+              "answers": [
+                {
+                  "text": "1919",
+                  "answer_start": 52
+                },
+                {
+                  "text": "1919",
+                  "answer_start": 52
+                },
+                {
+                  "text": "1919",
+                  "answer_start": 52
+                },
+                {
+                  "text": "1919",
+                  "answer_start": 52
+                },
+                {
+                  "text": "1919",
+                  "answer_start": 52
+                }
+              ]
+            },
+            {
+              "id": "57097c8fed30961900e841f2",
+              "answers": [
+                {
+                  "text": "Welfare Cash Card",
+                  "answer_start": 558
+                },
+                {
+                  "text": "Welfare Cash Card",
+                  "answer_start": 558
+                },
+                {
+                  "text": "Welfare Cash Card",
+                  "answer_start": 558
+                }
+              ]
+            },
+            {
+              "id": "572ff56304bcaa1900d76f31",
+              "answers": [
+                {
+                  "text": "Wijk bij Duurstede",
+                  "answer_start": 339
+                },
+                {
+                  "text": "at Wijk bij Duurstede",
+                  "answer_start": 336
+                },
+                {
+                  "text": "Wijk bij Duurstede",
+                  "answer_start": 339
+                }
+              ]
+            },
+            {
+              "id": "572fe393947a6a140053cdbd",
+              "answers": [
+                {
+                  "text": "Hoek van Holland",
+                  "answer_start": 178
+                },
+                {
+                  "text": "Hoek van Holland",
+                  "answer_start": 178
+                },
+                {
+                  "text": "Hoek van Holland",
+                  "answer_start": 178
+                },
+                {
+                  "text": "Hoek van Holland",
+                  "answer_start": 178
+                },
+                {
+                  "text": "Hoek van Holland",
+                  "answer_start": 178
+                }
+              ]
+            },
+            {
+              "id": "5727e6cbff5b5019007d97f0",
+              "answers": [
+                {
+                  "text": "$759,900",
+                  "answer_start": 1371
+                },
+                {
+                  "text": "$759,900",
+                  "answer_start": 1371
+                },
+                {
+                  "text": "$759,900",
+                  "answer_start": 1371
+                }
+              ]
+            },
+            {
+              "id": "57302a3aa23a5019007fcecf",
+              "answers": [
+                {
+                  "text": "The Taliban",
+                  "answer_start": 0
+                },
+                {
+                  "text": "The Taliban",
+                  "answer_start": 0
+                },
+                {
+                  "text": "Taliban",
+                  "answer_start": 4
+                }
+              ]
+            },
+            {
+              "id": "57265c10f1498d1400e8dd38",
+              "answers": [
+                {
+                  "text": "nerves",
+                  "answer_start": 679
+                },
+                {
+                  "text": "nerves rather than by water disturbances created by the cilia",
+                  "answer_start": 679
+                },
+                {
+                  "text": "nerves",
+                  "answer_start": 679
+                }
+              ]
+            },
+            {
+              "id": "571a484210f8ca1400304fc1",
+              "answers": [
+                {
+                  "text": "almost half",
+                  "answer_start": 788
+                },
+                {
+                  "text": "almost half",
+                  "answer_start": 788
+                },
+                {
+                  "text": "half",
+                  "answer_start": 795
+                },
+                {
+                  "text": "almost half",
+                  "answer_start": 788
+                },
+                {
+                  "text": "half",
+                  "answer_start": 795
+                }
+              ]
+            },
+            {
+              "id": "573009a004bcaa1900d77051",
+              "answers": [
+                {
+                  "text": "Lower Lorraine",
+                  "answer_start": 248
+                },
+                {
+                  "text": "Lower Lorraine",
+                  "answer_start": 248
+                },
+                {
+                  "text": "Lower Lorraine",
+                  "answer_start": 248
+                }
+              ]
+            },
+            {
+              "id": "572f57c704bcaa1900d7686e",
+              "answers": [
+                {
+                  "text": "Alter Rhein",
+                  "answer_start": 108
+                },
+                {
+                  "text": "Alter Rhein",
+                  "answer_start": 108
+                },
+                {
+                  "text": "the Alter Rhein",
+                  "answer_start": 104
+                },
+                {
+                  "text": "Alter Rhein",
+                  "answer_start": 108
+                }
+              ]
+            },
+            {
+              "id": "570960cf200fba1400367f03",
+              "answers": [
+                {
+                  "text": "OneDrive",
+                  "answer_start": 555
+                },
+                {
+                  "text": "OneDrive",
+                  "answer_start": 555
+                },
+                {
+                  "text": "OneDrive",
+                  "answer_start": 555
+                }
+              ]
+            },
+            {
+              "id": "572a05eb3f37b31900478657",
+              "answers": [
+                {
+                  "text": "economic",
+                  "answer_start": 737
+                },
+                {
+                  "text": "economic",
+                  "answer_start": 737
+                },
+                {
+                  "text": "economic",
+                  "answer_start": 737
+                }
+              ]
+            },
+            {
+              "id": "5705edcd52bb8914006896cd",
+              "answers": [
+                {
+                  "text": "Tehachapi Mountains",
+                  "answer_start": 740
+                },
+                {
+                  "text": "Tehachapi Mountains",
+                  "answer_start": 740
+                }
+              ]
+            },
+            {
+              "id": "5727d0f73acd2414000ded15",
+              "answers": [
+                {
+                  "text": "$230 million",
+                  "answer_start": 503
+                },
+                {
+                  "text": "$230 million",
+                  "answer_start": 503
+                },
+                {
+                  "text": "$230 million",
+                  "answer_start": 503
+                }
+              ]
+            },
+            {
+              "id": "5725f00938643c19005aced7",
+              "answers": [
+                {
+                  "text": "M. Theo Kearney",
+                  "answer_start": 105
+                },
+                {
+                  "text": "M. Theo Kearney",
+                  "answer_start": 105
+                },
+                {
+                  "text": "M. Theo Kearney",
+                  "answer_start": 105
+                }
+              ]
+            },
+            {
+              "id": "5729fb003f37b3190047862a",
+              "answers": [
+                {
+                  "text": "cholecalciferol",
+                  "answer_start": 556
+                },
+                {
+                  "text": "cholecalciferol",
+                  "answer_start": 556
+                },
+                {
+                  "text": "cholecalciferol",
+                  "answer_start": 556
+                }
+              ]
+            },
+            {
+              "id": "572fce13a23a5019007fca13",
+              "answers": [
+                {
+                  "text": "whether the bill is within the legislative competence of the Parliament",
+                  "answer_start": 458
+                },
+                {
+                  "text": "whether the bill is within the legislative competence of the Parliament",
+                  "answer_start": 458
+                },
+                {
+                  "text": "whether the bill is within the legislative competence of the Parliament",
+                  "answer_start": 458
+                }
+              ]
+            },
+            {
+              "id": "57264e455951b619008f6f65",
+              "answers": [
+                {
+                  "text": "the Santer Commission",
+                  "answer_start": 255
+                },
+                {
+                  "text": "the Santer Commission",
+                  "answer_start": 255
+                },
+                {
+                  "text": "the Santer Commission",
+                  "answer_start": 255
+                },
+                {
+                  "text": "the Santer Commission",
+                  "answer_start": 255
+                }
+              ]
+            },
+            {
+              "id": "5727ea45ff5b5019007d986f",
+              "answers": [
+                {
+                  "text": "less workers are required",
+                  "answer_start": 262
+                },
+                {
+                  "text": "raises the productivity of each worker,",
+                  "answer_start": 506
+                }
+              ]
+            },
+            {
+              "id": "5728f3724b864d1900165119",
+              "answers": [
+                {
+                  "text": "Athens in 430 BC",
+                  "answer_start": 237
+                },
+                {
+                  "text": "430 BC",
+                  "answer_start": 247
+                },
+                {
+                  "text": "430 BC.",
+                  "answer_start": 247
+                }
+              ]
+            },
+            {
+              "id": "572a12386aef051400155236",
+              "answers": [
+                {
+                  "text": "Th1",
+                  "answer_start": 1153
+                },
+                {
+                  "text": "one that supports Th1",
+                  "answer_start": 1135
+                }
+              ]
+            },
+            {
+              "id": "5726bcde708984140094cfc1",
+              "answers": [
+                {
+                  "text": "Commission v Austria",
+                  "answer_start": 380
+                },
+                {
+                  "text": "Commission v Austria the Court",
+                  "answer_start": 380
+                },
+                {
+                  "text": "Commission v Austria",
+                  "answer_start": 380
+                }
+              ]
+            },
+            {
+              "id": "57300200b2c2fd140056872b",
+              "answers": [
+                {
+                  "text": "unity of God",
+                  "answer_start": 214
+                },
+                {
+                  "text": "unity of God",
+                  "answer_start": 214
+                },
+                {
+                  "text": "unity of God",
+                  "answer_start": 214
+                }
+              ]
+            },
+            {
+              "id": "571a4ead10f8ca1400304fdf",
+              "answers": [
+                {
+                  "text": "2nd century BCE",
+                  "answer_start": 103
+                },
+                {
+                  "text": "2nd century BCE",
+                  "answer_start": 103
+                },
+                {
+                  "text": "2nd century BCE",
+                  "answer_start": 103
+                },
+                {
+                  "text": "2nd century BCE",
+                  "answer_start": 103
+                },
+                {
+                  "text": "2nd century BCE",
+                  "answer_start": 103
+                }
+              ]
+            },
+            {
+              "id": "5730035e04bcaa1900d77001",
+              "answers": [
+                {
+                  "text": "1928",
+                  "answer_start": 104
+                },
+                {
+                  "text": "1928",
+                  "answer_start": 104
+                },
+                {
+                  "text": "1928",
+                  "answer_start": 104
+                }
+              ]
+            },
+            {
+              "id": "57109275b654c5140001f9a0",
+              "answers": [
+                {
+                  "text": "New France",
+                  "answer_start": 227
+                },
+                {
+                  "text": "New France",
+                  "answer_start": 227
+                },
+                {
+                  "text": "New France",
+                  "answer_start": 227
+                }
+              ]
+            },
+            {
+              "id": "57107e6ca58dae1900cd69f5",
+              "answers": [
+                {
+                  "text": "their own militia",
+                  "answer_start": 509
+                },
+                {
+                  "text": "the Huguenots had their own militia",
+                  "answer_start": 491
+                }
+              ]
+            },
+            {
+              "id": "571c8eb9dd7acb1400e4c0f8",
+              "answers": [
+                {
+                  "text": "weight",
+                  "answer_start": 346
+                },
+                {
+                  "text": "weight",
+                  "answer_start": 301
+                },
+                {
+                  "text": "weight",
+                  "answer_start": 346
+                },
+                {
+                  "text": "weight",
+                  "answer_start": 346
+                },
+                {
+                  "text": "weight",
+                  "answer_start": 346
+                }
+              ]
+            },
+            {
+              "id": "57288428ff5b5019007da292",
+              "answers": [
+                {
+                  "text": "Muslims in the semu class",
+                  "answer_start": 919
+                },
+                {
+                  "text": "Muslims in the semu class",
+                  "answer_start": 919
+                },
+                {
+                  "text": "Muslims in the semu class",
+                  "answer_start": 919
+                }
+              ]
+            },
+            {
+              "id": "5733f5264776f419006615a5",
+              "answers": [
+                {
+                  "text": "The plan that the delegates agreed to was never ratified by the colonial legislatures nor approved of by the crown",
+                  "answer_start": 359
+                },
+                {
+                  "text": "was never ratified",
+                  "answer_start": 397
+                },
+                {
+                  "text": "never ratified",
+                  "answer_start": 401
+                },
+                {
+                  "text": "never ratified",
+                  "answer_start": 401
+                },
+                {
+                  "text": "The plan that the delegates agreed to was never ratified",
+                  "answer_start": 359
+                }
+              ]
+            },
+            {
+              "id": "572883a33acd2414000dfa7d",
+              "answers": [
+                {
+                  "text": "a Qara-Khitay (Khitan",
+                  "answer_start": 1136
+                },
+                {
+                  "text": "Ahai",
+                  "answer_start": 1226
+                },
+                {
+                  "text": "Ahai",
+                  "answer_start": 1226
+                }
+              ]
+            },
+            {
+              "id": "573786b51c4567190057448f",
+              "answers": [
+                {
+                  "text": "mass",
+                  "answer_start": 395
+                },
+                {
+                  "text": "the mass of the attracting body",
+                  "answer_start": 391
+                },
+                {
+                  "text": "the mass of the attracting body",
+                  "answer_start": 391
+                },
+                {
+                  "text": "the mass of the attracting body",
+                  "answer_start": 391
+                }
+              ]
+            },
+            {
+              "id": "5727d88b4b864d1900163e5f",
+              "answers": [
+                {
+                  "text": "Western art from the Middle Ages to the present",
+                  "answer_start": 348
+                },
+                {
+                  "text": "Western art from the Middle Ages to the present",
+                  "answer_start": 348
+                },
+                {
+                  "text": "Western art from the Middle Ages to the present",
+                  "answer_start": 348
+                }
+              ]
+            },
+            {
+              "id": "5705e33f52bb89140068964c",
+              "answers": [
+                {
+                  "text": "Southern California Megaregion",
+                  "answer_start": 62
+                },
+                {
+                  "text": "the greater Southern California Megaregion",
+                  "answer_start": 50
+                },
+                {
+                  "text": "Southern California Megaregion",
+                  "answer_start": 62
+                }
+              ]
+            },
+            {
+              "id": "572757bef1498d1400e8f690",
+              "answers": [
+                {
+                  "text": "Brown v. Board of Education of Topeka",
+                  "answer_start": 87
+                },
+                {
+                  "text": "Brown v. Board of Education of Topeka",
+                  "answer_start": 87
+                },
+                {
+                  "text": "Brown v. Board of Education of Topeka",
+                  "answer_start": 87
+                }
+              ]
+            },
+            {
+              "id": "57263677ec44d21400f3dc4a",
+              "answers": [
+                {
+                  "text": "a general architecture for a large-scale, distributed, survivable communications network",
+                  "answer_start": 366
+                },
+                {
+                  "text": "a general architecture for a large-scale, distributed, survivable communications network",
+                  "answer_start": 366
+                },
+                {
+                  "text": "briefing B-265",
+                  "answer_start": 240
+                }
+              ]
+            },
+            {
+              "id": "572648d1708984140094c15d",
+              "answers": [
+                {
+                  "text": "The Very high-speed Backbone Network Service",
+                  "answer_start": 0
+                },
+                {
+                  "text": "Very high-speed Backbone Network Service",
+                  "answer_start": 4
+                },
+                {
+                  "text": "Very high-speed Backbone Network Service",
+                  "answer_start": 4
+                }
+              ]
+            },
+            {
+              "id": "5705e3f252bb89140068966e",
+              "answers": [
+                {
+                  "text": "17.5 million",
+                  "answer_start": 1020
+                },
+                {
+                  "text": "over 17.5 million",
+                  "answer_start": 1015
+                },
+                {
+                  "text": "17.5 million",
+                  "answer_start": 1020
+                }
+              ]
+            },
+            {
+              "id": "57268e2bf1498d1400e8e3b0",
+              "answers": [
+                {
+                  "text": "common rules for coal and steel, and then atomic energy",
+                  "answer_start": 63
+                },
+                {
+                  "text": "common rules for coal and steel, and then atomic energy",
+                  "answer_start": 63
+                },
+                {
+                  "text": "with common rules for coal and steel",
+                  "answer_start": 58
+                },
+                {
+                  "text": "with common rules for coal and steel",
+                  "answer_start": 58
+                }
+              ]
+            },
+            {
+              "id": "573766251c45671900574471",
+              "answers": [
+                {
+                  "text": "intuitive understanding",
+                  "answer_start": 67
+                },
+                {
+                  "text": "an intuitive understanding",
+                  "answer_start": 64
+                },
+                {
+                  "text": "an intuitive understanding",
+                  "answer_start": 64
+                },
+                {
+                  "text": "intuitive understanding",
+                  "answer_start": 67
+                },
+                {
+                  "text": "an intuitive understanding",
+                  "answer_start": 64
+                }
+              ]
+            },
+            {
+              "id": "5730035e04bcaa1900d77004",
+              "answers": [
+                {
+                  "text": "the Qur'an",
+                  "answer_start": 252
+                },
+                {
+                  "text": "the Qur'an",
+                  "answer_start": 252
+                },
+                {
+                  "text": "Qur'an",
+                  "answer_start": 256
+                }
+              ]
+            },
+            {
+              "id": "56e1a564cd28a01900c67a4b",
+              "answers": [
+                {
+                  "text": "T(n)",
+                  "answer_start": 183
+                },
+                {
+                  "text": "T(n)",
+                  "answer_start": 183
+                },
+                {
+                  "text": "T(n)",
+                  "answer_start": 183
+                }
+              ]
+            },
+            {
+              "id": "5726449f1125e71900ae1928",
+              "answers": [
+                {
+                  "text": "515 million years",
+                  "answer_start": 226
+                },
+                {
+                  "text": "66 million years",
+                  "answer_start": 760
+                },
+                {
+                  "text": "515 million years",
+                  "answer_start": 226
+                }
+              ]
+            },
+            {
+              "id": "56e1aff7cd28a01900c67a6c",
+              "answers": [
+                {
+                  "text": "randomized algorithms",
+                  "answer_start": 375
+                },
+                {
+                  "text": "randomized algorithms",
+                  "answer_start": 375
+                },
+                {
+                  "text": "randomized algorithms",
+                  "answer_start": 375
+                }
+              ]
+            },
+            {
+              "id": "571c7d55dd7acb1400e4c0c4",
+              "answers": [
+                {
+                  "text": "monatomic",
+                  "answer_start": 72
+                },
+                {
+                  "text": "monatomic",
+                  "answer_start": 72
+                },
+                {
+                  "text": "monatomic",
+                  "answer_start": 72
+                },
+                {
+                  "text": "monatomic",
+                  "answer_start": 72
+                },
+                {
+                  "text": "monatomic",
+                  "answer_start": 72
+                }
+              ]
+            },
+            {
+              "id": "57332c1e4776f4190066073c",
+              "answers": [
+                {
+                  "text": "some 30% of the city",
+                  "answer_start": 367
+                },
+                {
+                  "text": "30%",
+                  "answer_start": 372
+                },
+                {
+                  "text": "30%",
+                  "answer_start": 372
+                }
+              ]
+            },
+            {
+              "id": "56e1e9dfe3433e14004231fe",
+              "answers": [
+                {
+                  "text": "polynomial time hierarchy",
+                  "answer_start": 381
+                },
+                {
+                  "text": "polynomial time",
+                  "answer_start": 381
+                },
+                {
+                  "text": "polynomial time hierarchy",
+                  "answer_start": 381
+                }
+              ]
+            },
+            {
+              "id": "5729de24af94a219006aa689",
+              "answers": [
+                {
+                  "text": "higher economic inequality",
+                  "answer_start": 19
+                },
+                {
+                  "text": "higher economic inequality",
+                  "answer_start": 19
+                },
+                {
+                  "text": "higher economic inequality",
+                  "answer_start": 19
+                }
+              ]
+            },
+            {
+              "id": "572a0e4b6aef051400155214",
+              "answers": [
+                {
+                  "text": "antigenic variation",
+                  "answer_start": 263
+                },
+                {
+                  "text": "antigenic variation",
+                  "answer_start": 263
+                },
+                {
+                  "text": "antigenic variation",
+                  "answer_start": 263
+                }
+              ]
+            },
+            {
+              "id": "5725db98ec44d21400f3d6c5",
+              "answers": [
+                {
+                  "text": "Fresno's far southeast side",
+                  "answer_start": 36
+                },
+                {
+                  "text": "far southeast side",
+                  "answer_start": 45
+                },
+                {
+                  "text": "far southeast side",
+                  "answer_start": 45
+                }
+              ]
+            },
+            {
+              "id": "5730126ba23a5019007fcd09",
+              "answers": [
+                {
+                  "text": "Egyptian Islamic Jihad organization",
+                  "answer_start": 68
+                },
+                {
+                  "text": "the Egyptian Islamic Jihad organization",
+                  "answer_start": 64
+                },
+                {
+                  "text": "Egyptian Islamic Jihad",
+                  "answer_start": 68
+                }
+              ]
+            },
+            {
+              "id": "57107e6ca58dae1900cd69f2",
+              "answers": [
+                {
+                  "text": "Catholic Church in France",
+                  "answer_start": 4
+                },
+                {
+                  "text": "Catholic Church in France",
+                  "answer_start": 4
+                },
+                {
+                  "text": "The Catholic Church in France",
+                  "answer_start": 0
+                }
+              ]
+            },
+            {
+              "id": "572ffbaa947a6a140053cee7",
+              "answers": [
+                {
+                  "text": "dangerous enemies",
+                  "answer_start": 170
+                },
+                {
+                  "text": "dangerous enemies",
+                  "answer_start": 170
+                },
+                {
+                  "text": "dangerous enemies",
+                  "answer_start": 170
+                }
+              ]
+            },
+            {
+              "id": "57274712708984140094dbb0",
+              "answers": [
+                {
+                  "text": "North America",
+                  "answer_start": 278
+                },
+                {
+                  "text": "North America",
+                  "answer_start": 278
+                },
+                {
+                  "text": "North America",
+                  "answer_start": 278
+                }
+              ]
+            },
+            {
+              "id": "573786b51c45671900574490",
+              "answers": [
+                {
+                  "text": "radius () of the Earth",
+                  "answer_start": 495
+                },
+                {
+                  "text": "the radius () of the Earth",
+                  "answer_start": 491
+                },
+                {
+                  "text": "radius",
+                  "answer_start": 495
+                }
+              ]
+            },
+            {
+              "id": "5729f4273f37b319004785fb",
+              "answers": [
+                {
+                  "text": "the possession of already-wealthy individuals",
+                  "answer_start": 139
+                },
+                {
+                  "text": "in the possession of already-wealthy individuals or entities",
+                  "answer_start": 136
+                },
+                {
+                  "text": "already-wealthy individuals",
+                  "answer_start": 157
+                }
+              ]
+            },
+            {
+              "id": "572f7b33947a6a140053c9a4",
+              "answers": [
+                {
+                  "text": "Lek",
+                  "answer_start": 406
+                },
+                {
+                  "text": "Lek",
+                  "answer_start": 406
+                },
+                {
+                  "text": "the Lek",
+                  "answer_start": 402
+                }
+              ]
+            },
+            {
+              "id": "572754dd708984140094dc3f",
+              "answers": [
+                {
+                  "text": "voucher",
+                  "answer_start": 253
+                },
+                {
+                  "text": "voucher",
+                  "answer_start": 253
+                },
+                {
+                  "text": "pupils are free to choose a private school",
+                  "answer_start": 11
+                }
+              ]
+            },
+            {
+              "id": "572879574b864d1900164a16",
+              "answers": [
+                {
+                  "text": "Taoism",
+                  "answer_start": 349
+                },
+                {
+                  "text": "Taoism",
+                  "answer_start": 349
+                },
+                {
+                  "text": "Taoism",
+                  "answer_start": 349
+                }
+              ]
+            },
+            {
+              "id": "57300580b2c2fd140056874d",
+              "answers": [
+                {
+                  "text": "3000 yr BP",
+                  "answer_start": 7
+                },
+                {
+                  "text": "~3000 yr BP",
+                  "answer_start": 6
+                },
+                {
+                  "text": "~3000 yr BP",
+                  "answer_start": 6
+                }
+              ]
+            },
+            {
+              "id": "57268da7f1498d1400e8e39e",
+              "answers": [
+                {
+                  "text": "Cambrian period.",
+                  "answer_start": 564
+                },
+                {
+                  "text": "mid-Cambrian period",
+                  "answer_start": 560
+                },
+                {
+                  "text": "mid-Cambrian period",
+                  "answer_start": 560
+                }
+              ]
+            },
+            {
+              "id": "5710e8c8a58dae1900cd6b27",
+              "answers": [
+                {
+                  "text": "Cévennes",
+                  "answer_start": 407
+                },
+                {
+                  "text": "Cévennes",
+                  "answer_start": 407
+                },
+                {
+                  "text": "Cévennes region in the south",
+                  "answer_start": 407
+                }
+              ]
+            },
+            {
+              "id": "573088da069b53140083216e",
+              "answers": [
+                {
+                  "text": "geographical societies in Europe",
+                  "answer_start": 51
+                },
+                {
+                  "text": "necessary for a state’s survival",
+                  "answer_start": 415
+                },
+                {
+                  "text": "survival",
+                  "answer_start": 439
+                },
+                {
+                  "text": "necessary",
+                  "answer_start": 415
+                },
+                {
+                  "text": "necessary",
+                  "answer_start": 415
+                }
+              ]
+            },
+            {
+              "id": "5726545f708984140094c2a7",
+              "answers": [
+                {
+                  "text": "inversely",
+                  "answer_start": 980
+                },
+                {
+                  "text": "it is weighted inversely to member state size",
+                  "answer_start": 965
+                },
+                {
+                  "text": "it is weighted inversely to member state size",
+                  "answer_start": 965
+                },
+                {
+                  "text": "weighted inversely to member state size",
+                  "answer_start": 971
+                }
+              ]
+            },
+            {
+              "id": "5726385e271a42140099d798",
+              "answers": [
+                {
+                  "text": "individually, sometimes resulting in different paths and out-of-order delivery",
+                  "answer_start": 100
+                },
+                {
+                  "text": "individually",
+                  "answer_start": 100
+                },
+                {
+                  "text": "individually",
+                  "answer_start": 100
+                }
+              ]
+            },
+            {
+              "id": "57274d1cdd62a815002e9ab2",
+              "answers": [
+                {
+                  "text": "€25,000 per year",
+                  "answer_start": 794
+                },
+                {
+                  "text": "€25,000",
+                  "answer_start": 794
+                },
+                {
+                  "text": "€25,000 per year",
+                  "answer_start": 794
+                }
+              ]
+            },
+            {
+              "id": "57060cc352bb89140068980e",
+              "answers": [
+                {
+                  "text": "business",
+                  "answer_start": 42
+                },
+                {
+                  "text": "major business districts",
+                  "answer_start": 36
+                },
+                {
+                  "text": "major business",
+                  "answer_start": 36
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
