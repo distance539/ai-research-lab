@@ -1,0 +1,41 @@
+{
+  "registered_at": "2026-12-05T08:59:55.629149+08:00",
+  "scope": "exploratory development slicing; original predictions already observed; no causal claims",
+  "inputs": {
+    "run.py": "3d6dcd6a4ef0618a922efa141bd8c16ed7de470c80116bd1bd33845bd41ab684",
+    "audit.py": "19c9a826625788c688cf28467b69525a3fb587c54d234c5426981f3b976cc95d",
+    "audit_data.py": "e9ac76e94131882b4c6dc22366ca19e6561e4fd0263abb5a88f09ea996a7b06e",
+    "official_evaluate.py": "710840ce2c2c61716334c056777032f24660b83eb9869a451036e6a24d8103c4",
+    "LICENSE": "69bff1acc4b58babc0df529f82a315cb87ced2b263b5e24d93aa34aeb5e843b9",
+    "LICENSE-SQuAD-code": "9c92e90621a47dc8508ddd78f0ee41a7b6a8fd5d37fd00709ff1c6eb1a7d7019",
+    "DATA_LICENSE.md": "31ffd8e846970d6093d5dbd0df975d4a80b7b4fbb1911290e86dfd1bb6f91ed6",
+    "SOURCE_MAP.md": "6c737152a83ad4d584c4b30d5acc64567d39a5d98ca599a1b1e38ecf6f0bfe59",
+    "baseline_README.md": "59f1aa352b4ba197970d2c969fe37abc293d10790010f35467670928cdf22f4d",
+    "requirements.txt": "9d7db64738cb562df3f481a42b561c9326ea26653718df77013f34fb8ac0c0d6",
+    "environment.lock.txt": "9572a79e8837b549b587b0ddbcb99260c3ccb0a4c15038b061470dd1ead4c646",
+    "config.json": "092646b00a403fb9b2fff4243ed519b6d350cbcc7e906a943d450d5ed7659ad0",
+    "resources.json": "e4f9715ddf89cd47893ea66a11acaaac5fb4ee390738c932ec9c5e4fab2dc033",
+    "formal.json": "88c423a8ab6003ea20bb424dc453f1182c7f8ec948e49bbb45a1d8c9bee26a65",
+    "formal_env.json": "6863849181c8404d307797351949d326f87a2f03a08ddc65a8a9a5d683447633",
+    "formal_predictions.json": "7138a56929262167b20f9a075df1fb68a47d3e2d135f3b3dcd5d8aec63f6ac8c",
+    "formal_eval_input.json": "b95861b821dc7b3261ec747461b5a805cfe1f9c1cee2bfe674e49e8363ca62d4",
+    "selected.json": "8e353974af594f7f8d9fb7d8ca0373fd6417a7eee978a2737625e2dfc0314427",
+    "pools.json": "15aefccf2a356821d60793a3eddeb0b283328e7a1ede11ade4d8e2900aa9baf9",
+    "source_verification.json": "4d33cb36a896e172afda0d7b146d3d3c07cd67f04ff5d4edc85cf0644c31fa54"
+  },
+  "seed": 146,
+  "slices": {
+    "gold_length": "minimum normalized token length among nonempty official references: 1,2-3,4+",
+    "context_length": "visible context tokens: <=128,129-256,257+",
+    "article": "all source article hashes; no selective omission"
+  },
+  "outcomes": [
+    "EM",
+    "F1",
+    "partial: EM=0 and F1>0",
+    "zero: F1=0"
+  ],
+  "no_new_inference_required": true,
+  "confirmation": "sealed until171",
+  "budget": "analysis CPU <30min <6GB"
+}

@@ -1,0 +1,70 @@
+[
+  {
+    "command": [
+      "python",
+      "analyze.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.439718959
+  },
+  {
+    "command": [
+      "python",
+      "verify_slices.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.060858458000000004
+  },
+  {
+    "command": [
+      "python",
+      "official_evaluate.py",
+      "formal_eval_input.json",
+      "formal_predictions.json",
+      "--out-file",
+      "official_results.json"
+    ],
+    "exit_code": 0,
+    "seconds": 0.12461499999999992
+  },
+  {
+    "command": [
+      "python",
+      "audit.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.3215485
+  },
+  {
+    "command": [
+      "python",
+      "audit_data.py",
+      "WORKSPACE/data/research_cycle8/dev-v2.0.json"
+    ],
+    "exit_code": 0,
+    "seconds": 0.07264262500000007
+  },
+  {
+    "command": [
+      "python",
+      "run.py",
+      "smoke",
+      "--cache",
+      "WORKSPACE/data/research_cycle8",
+      "--data",
+      "WORKSPACE/data/research_cycle8/dev-v2.0.json"
+    ],
+    "exit_code": 0,
+    "seconds": 3.46346375
+  },
+  {
+    "command": [
+      "python",
+      "plot.py",
+      "--output",
+      "WORKSPACE/drafts/research-trends/2026-12-05_146_error_slices/images/error_slices.png"
+    ],
+    "exit_code": 0,
+    "seconds": 17.317358292
+  }
+]
