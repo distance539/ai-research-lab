@@ -1,0 +1,65 @@
+[
+  {
+    "command": [
+      "RUNTIME/bin/python",
+      "run.py",
+      "smoke",
+      "--cache",
+      "/Users/zhangzijian/Library/CloudStorage/OneDrive-\u4e2a\u4eba/\u591a\u5e73\u53f0\u535a\u5ba2\u64b0\u5199/data/research_cycle8",
+      "--data",
+      "/Users/zhangzijian/Library/CloudStorage/OneDrive-\u4e2a\u4eba/\u591a\u5e73\u53f0\u535a\u5ba2\u64b0\u5199/data/research_cycle8/dev-v2.0.json"
+    ],
+    "exit_code": 0,
+    "seconds": 2.976282625
+  },
+  {
+    "command": [
+      "RUNTIME/bin/python",
+      "run.py",
+      "formal",
+      "--cache",
+      "/Users/zhangzijian/Library/CloudStorage/OneDrive-\u4e2a\u4eba/\u591a\u5e73\u53f0\u535a\u5ba2\u64b0\u5199/data/research_cycle8",
+      "--data",
+      "/Users/zhangzijian/Library/CloudStorage/OneDrive-\u4e2a\u4eba/\u591a\u5e73\u53f0\u535a\u5ba2\u64b0\u5199/data/research_cycle8/dev-v2.0.json"
+    ],
+    "exit_code": 0,
+    "seconds": 6.42619425
+  },
+  {
+    "command": [
+      "RUNTIME/bin/python",
+      "analyze.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.2002364583313465
+  },
+  {
+    "command": [
+      "RUNTIME/bin/python",
+      "official_evaluate.py",
+      "formal_eval_input.json",
+      "formal_predictions.json",
+      "--out-file",
+      "official_results.json"
+    ],
+    "exit_code": 0,
+    "seconds": 0.12059558369219303
+  },
+  {
+    "command": [
+      "RUNTIME/bin/python",
+      "verify.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.24802183359861374
+  },
+  {
+    "command": [
+      "RUNTIME/bin/python",
+      "audit_data.py",
+      "/Users/zhangzijian/Library/CloudStorage/OneDrive-\u4e2a\u4eba/\u591a\u5e73\u53f0\u535a\u5ba2\u64b0\u5199/data/research_cycle8/dev-v2.0.json"
+    ],
+    "exit_code": 0,
+    "seconds": 0.07659604120999575
+  }
+]

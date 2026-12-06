@@ -1,0 +1,23 @@
+{
+  "answerable": {
+    "n": 128,
+    "articles": 21,
+    "raw_nonempty": 128,
+    "normalized_nonempty": 128,
+    "exact": 83.59375,
+    "f1": 91.01039661931206
+  },
+  "unanswerable": {
+    "n": 128,
+    "articles": 21,
+    "raw_nonempty": 128,
+    "normalized_nonempty": 128,
+    "exact": 0.0,
+    "f1": 0.0
+  },
+  "balanced": {
+    "n": 256,
+    "exact": 41.796875,
+    "f1": 45.50519830965603
+  }
+}
