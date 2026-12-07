@@ -1,0 +1,24 @@
+{
+  "url": "https://raw.githubusercontent.com/huggingface/transformers/a22a4378d97d06b7a1d9abad6e0086d30fdea199/examples/pytorch/question-answering/utils_qa.py",
+  "sha256": "f0a88f86c264d2a7a3b89276cbfcaf170248f06ec29081f233cf494d7c92e689",
+  "accessed_at": "2026-12-07",
+  "null_lines": [
+    "            feature_null_score = start_logits[0] + end_logits[0]",
+    "            if min_null_prediction is None or min_null_prediction[\"score\"] > feature_null_score:",
+    "                min_null_prediction = {",
+    "                    \"offsets\": (0, 0),",
+    "                    \"score\": feature_null_score,",
+    "                    \"start_logit\": start_logits[0],",
+    "                    \"end_logit\": end_logits[0],",
+    "                }"
+  ],
+  "difference_lines": [
+    "            score_diff = null_score - best_non_null_pred[\"start_logit\"] - best_non_null_pred[\"end_logit\"]",
+    "            scores_diff_json[example[\"id\"]] = float(score_diff)  # To be JSON-serializable.",
+    "            if score_diff > null_score_diff_threshold:",
+    "                all_predictions[example[\"id\"]] = \"\"",
+    "            else:",
+    "                all_predictions[example[\"id\"]] = best_non_null_pred[\"text\"]",
+    ""
+  ]
+}

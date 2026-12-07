@@ -1,0 +1,77 @@
+[
+  {
+    "command": [
+      "null_analysis.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.422039625,
+    "stdout": "{\n  \"n\": 256,\n  \"auc\": {\n    \"null\": 0.92645263671875,\n    \"margin\": 0.94378662109375\n  },\n  \"groups\": {\n    \"answerable\": {\n      \"n\": 128,\n      \"reject_at_zero\": 10,\n      \"articles\": 21,\n      \"null\": {\n        \"min\": -6.649816036224365,\n        \"median\": 0.9634002149105072,\n        \"max\": 11.982844352722168\n      },\n      \"best\": {\n        \"min\": 0.3341972231864929,\n        \"median\": 13.000258684158325,\n        \"max\": 15.04892349243164\n      },\n      \"margin\": {\n        \"min\": -19.898624420166016,\n        \"median\": -12.641384713351727,\n        \"max\": 10.871048748493195\n      }\n    },\n    \"unanswerable\": {\n      \"n\": 128,\n      \"reject_at_zero\": 101,\n      \"articles\": 21,\n      \"null\": {\n        \"min\": -4.020218372344971,\n        \"median\": 11.508485555648804,\n        \"max\": 12.250849723815918\n      },\n      \"best\": {\n        \"min\": -10.541360855102539,\n        \"median\": 1.4296970590949059,\n        \"max\": 13.954273223876953\n      },\n      \"margin\": {\n        \"min\": -17.974491596221924,\n        \"median\": 9.966050956398249,\n        \"max\": 22.47647476196289\n      }\n    }\n  },\n  \"shift_max_error\": 0.0\n}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "verify_null.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.459036958,
+    "stdout": "{\"status\": \"passed\", \"rows\": 256, \"pairs\": 16384, \"rank_auc\": {\"null\": 0.92645263671875, \"margin\": 0.94378662109375}, \"input_hashes\": {\"formal.json\": \"aaff1cc19a7236de5ded48a1b181a4976191989a447f6812fa046c288d5c587d\", \"answerable_formal.json\": \"88c423a8ab6003ea20bb424dc453f1182c7f8ec948e49bbb45a1d8c9bee26a65\", \"pools.json\": \"15aefccf2a356821d60793a3eddeb0b283328e7a1ede11ade4d8e2900aa9baf9\", \"selected.json\": \"fa43979997167a646c07280d3d6fc982507fa55c578941e7a282e0f3915b5bd4\"}, \"script_sha256\": \"84d81db0aa2271d3831f7573a86a7d1c0a66a30a1c669696812ba56aaf1f6535\", \"human_review\": false}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "analyze.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.1771721249999999,
+    "stdout": "{\n  \"answerable\": {\n    \"n\": 128,\n    \"articles\": 21,\n    \"raw_nonempty\": 128,\n    \"normalized_nonempty\": 128,\n    \"exact\": 83.59375,\n    \"f1\": 91.01039661931206\n  },\n  \"unanswerable\": {\n    \"n\": 128,\n    \"articles\": 21,\n    \"raw_nonempty\": 128,\n    \"normalized_nonempty\": 128,\n    \"exact\": 0.0,\n    \"f1\": 0.0\n  },\n  \"balanced\": {\n    \"n\": 256,\n    \"exact\": 41.796875,\n    \"f1\": 45.50519830965603\n  }\n}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "verify.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.23773579200000006,
+    "stdout": "{\"status\": \"passed\", \"metrics_checked\": 256, \"exhaustive_spans_checked\": 128, \"human_review\": false, \"inputs\": {\"formal.json\": \"aaff1cc19a7236de5ded48a1b181a4976191989a447f6812fa046c288d5c587d\", \"answerable_formal.json\": \"88c423a8ab6003ea20bb424dc453f1182c7f8ec948e49bbb45a1d8c9bee26a65\", \"pools.json\": \"15aefccf2a356821d60793a3eddeb0b283328e7a1ede11ade4d8e2900aa9baf9\", \"selected.json\": \"fa43979997167a646c07280d3d6fc982507fa55c578941e7a282e0f3915b5bd4\", \"protocol147.json\": \"656e167c72797bd2873a9ba0b23a21e1dbba340ac8f63ad75756d5d2a233153f\", \"verify.py\": \"85eeec94cadb757c063816937fd30bcc2e413b1a490eb65d768257cd96235466\"}}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "audit_data.py",
+      "WORKSPACE/data/research_cycle8/dev-v2.0.json"
+    ],
+    "exit_code": 0,
+    "seconds": 0.06684479100000007,
+    "stdout": "{\"status\": \"passed\", \"n\": 128, \"dataset_sha256\": \"80a5225e94905956a6446d296ca1093975c4d3b3260f1d6c8f68bc2ab77182d8\", \"prediction_slice_exact\": true, \"labels_exact\": true, \"visibility_exact\": true, \"human_review\": false}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "run.py",
+      "smoke",
+      "--cache",
+      "WORKSPACE/data/research_cycle8",
+      "--data",
+      "WORKSPACE/data/research_cycle8/dev-v2.0.json"
+    ],
+    "exit_code": 1,
+    "seconds": 0.030624874999999996,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"WORKSPACE/drafts/research-trends/2026-12-07_148_null_score/code/run.py\", line 74, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"WORKSPACE/drafts/research-trends/2026-12-07_148_null_score/code/run.py\", line 73, in main\n    else:infer(a)\n         ^^^^^^^^\n  File \"WORKSPACE/drafts/research-trends/2026-12-07_148_null_score/code/run.py\", line 42, in infer\n    import torch,transformers\nModuleNotFoundError: No module named 'torch'\n"
+  },
+  {
+    "command": [
+      "RUNTIME/bin/python",
+      "run.py",
+      "smoke",
+      "--cache",
+      "WORKSPACE/data/research_cycle8",
+      "--data",
+      "WORKSPACE/data/research_cycle8/dev-v2.0.json"
+    ],
+    "exit_code": 0,
+    "seconds": 15.01276583224535,
+    "stdout": "smoke 8 seconds 0.18648875039070845\n",
+    "stderr": "Some weights of the model checkpoint at WORKSPACE/data/research_cycle8/934656cdda79824eabf503ed56e15c01ddbdbe3f were not used when initializing BertForQuestionAnswering: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight']\n- This IS expected if you are initializing BertForQuestionAnswering from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).\n- This IS NOT expected if you are initializing BertForQuestionAnswering from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).\nhuggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...\nTo disable this warning, you can either:\n\t- Avoid using `tokenizers` before the fork if possible\n\t- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)\nhuggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...\nTo disable this warning, you can either:\n\t- Avoid using `tokenizers` before the fork if possible\n\t- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)\n"
+  }
+]

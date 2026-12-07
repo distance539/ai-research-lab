@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "rows": 256,
+  "pairs": 16384,
+  "rank_auc": {
+    "null": 0.92645263671875,
+    "margin": 0.94378662109375
+  },
+  "input_hashes": {
+    "formal.json": "aaff1cc19a7236de5ded48a1b181a4976191989a447f6812fa046c288d5c587d",
+    "answerable_formal.json": "88c423a8ab6003ea20bb424dc453f1182c7f8ec948e49bbb45a1d8c9bee26a65",
+    "pools.json": "15aefccf2a356821d60793a3eddeb0b283328e7a1ede11ade4d8e2900aa9baf9",
+    "selected.json": "fa43979997167a646c07280d3d6fc982507fa55c578941e7a282e0f3915b5bd4"
+  },
+  "script_sha256": "84d81db0aa2271d3831f7573a86a7d1c0a66a30a1c669696812ba56aaf1f6535",
+  "human_review": false
+}

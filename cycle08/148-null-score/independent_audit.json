@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "metrics_checked": 256,
+  "exhaustive_spans_checked": 128,
+  "human_review": false,
+  "inputs": {
+    "formal.json": "aaff1cc19a7236de5ded48a1b181a4976191989a447f6812fa046c288d5c587d",
+    "answerable_formal.json": "88c423a8ab6003ea20bb424dc453f1182c7f8ec948e49bbb45a1d8c9bee26a65",
+    "pools.json": "15aefccf2a356821d60793a3eddeb0b283328e7a1ede11ade4d8e2900aa9baf9",
+    "selected.json": "fa43979997167a646c07280d3d6fc982507fa55c578941e7a282e0f3915b5bd4",
+    "protocol147.json": "656e167c72797bd2873a9ba0b23a21e1dbba340ac8f63ad75756d5d2a233153f",
+    "verify.py": "85eeec94cadb757c063816937fd30bcc2e413b1a490eb65d768257cd96235466"
+  }
+}
