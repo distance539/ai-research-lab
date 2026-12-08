@@ -1,0 +1,10 @@
+# Threshold selection on isolated source articles
+Python3.12; install `python -m pip install -r requirements.txt`. Offline entry: `python threshold.py` then `python audit_threshold.py`. Expected selection threshold -7.2716217041015625; development EM79.296875. Outputs threshold_rows.json, threshold_curve.json, threshold_results.json, threshold_audit.json.
+
+## Reproduce real inference
+Run `python run.py fetch`, `python run.py smoke`, `python run.py formal`, then the offline commands above. Use `python audit_data149.py dev-v2.0.json` to audit public data identity. run.py accepts --cache PATH and --data PATH. Allow2GBRAM/1GBdisk; approximately140MB download. All downloads hash checked. Resources and model revision fixed in resources.json. No secrets required.
+
+## Actual scope
+New128 selection questions (first64 per official class in original hash ordering), preceded by8smoke. Development256 outputs inherited142/147 unchanged. Original model CPUfloat32/eager/batch8/threads4/seed142, first384window/question64/span30. No training. Confirmation sealed until171. Protocol149 frozen before inference. Main objective normalized EM; secondary F1. Strict margin>threshold rejection; candidates minimum minus1 and unique margins; ties smallest threshold. Development fit is retrospective diagnosis, not final evaluation; sample sizes and articles differ. Model upstream SQuAD2dev exposure cannot be excluded.
+
+execution149.json and validation_execution.json retain command/stdout/stderr/exit status; environment149.lock.txt records actual packages, formal_env.json measured timing/RSS/platform/shapes. Time excludes loading. Cache key includes model/tokenizer/data/config/pools/selection/protocols/code. No generative prompt, question-context encoding in run.py. SOURCE_MAP.md maps official formulas and licenses. Full upstream repositories, weights, complete data, caches and environments excluded. Limited answer excerpts CC BY-SA4.0, scorer MIT, model CC BY4.0, self-authored code MIT. WORKSPACE/RUNTIME in logs anonymize author paths only. Independent audit is arithmetic, not human semantic labeling.

@@ -1,0 +1,3078 @@
+{
+  "selection": [
+    {
+      "id": "570d418dfed7b91900d45dbe",
+      "article": "3ff6ddb911a5c8ea41b97c1ccf991e7e55c64074ae77a089a12476f92a9c280e",
+      "answerable": true,
+      "margin": -12.969664841890335,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57283adcff5b5019007d9f94",
+      "article": "28b8f1dd0bc0d941119ff2ef448ed69ca8492550dee78e80701c0284782182e6",
+      "answerable": true,
+      "margin": -5.076129198074341,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57115e532419e314009555b3",
+      "article": "a7b91965e8e5cc19290291386777d531c88616674351417f06d8c78b53505e2e",
+      "answerable": true,
+      "margin": -19.024964094161987,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "570d50a5fed7b91900d45e7e",
+      "article": "3ff6ddb911a5c8ea41b97c1ccf991e7e55c64074ae77a089a12476f92a9c280e",
+      "answerable": true,
+      "margin": -13.278385229408741,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "571127a5a58dae1900cd6cc6",
+      "article": "a7b91965e8e5cc19290291386777d531c88616674351417f06d8c78b53505e2e",
+      "answerable": true,
+      "margin": -8.315006136894226,
+      "em": 0,
+      "f1": 0.5714285714285715
+    },
+    {
+      "id": "57274046dd62a815002e9a14",
+      "article": "9dc7e90e56b2f2635e18b04c731ea09762e1acd223b106df46e0013851b532b1",
+      "answerable": true,
+      "margin": -5.44069242477417,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5726ea985951b619008f8265",
+      "article": "98f3d29f6ca4a904ae5e2adca6c24ba840fa3a39b4fa3dd7beeb0e9094df3654",
+      "answerable": true,
+      "margin": -7.454041838645935,
+      "em": 0,
+      "f1": 0.6
+    },
+    {
+      "id": "5726dcbddd62a815002e9321",
+      "article": "98f3d29f6ca4a904ae5e2adca6c24ba840fa3a39b4fa3dd7beeb0e9094df3654",
+      "answerable": true,
+      "margin": -11.654911309480667,
+      "em": 0,
+      "f1": 0.4
+    },
+    {
+      "id": "5729517d6aef051400154cc9",
+      "article": "edc75a2f685d9eeee677c9053340430d919587f66822bf54c052a9bb9b59ce33",
+      "answerable": true,
+      "margin": -10.69114899635315,
+      "em": 0,
+      "f1": 0.9600000000000001
+    },
+    {
+      "id": "5726ef73f1498d1400e8f060",
+      "article": "98f3d29f6ca4a904ae5e2adca6c24ba840fa3a39b4fa3dd7beeb0e9094df3654",
+      "answerable": true,
+      "margin": -7.2716217041015625,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5711607f2419e314009555d0",
+      "article": "a7b91965e8e5cc19290291386777d531c88616674351417f06d8c78b53505e2e",
+      "answerable": true,
+      "margin": -17.133833289146423,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572756fe708984140094dc74",
+      "article": "9dc7e90e56b2f2635e18b04c731ea09762e1acd223b106df46e0013851b532b1",
+      "answerable": true,
+      "margin": -17.07970130443573,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "570d2417fed7b91900d45c3e",
+      "article": "3ff6ddb911a5c8ea41b97c1ccf991e7e55c64074ae77a089a12476f92a9c280e",
+      "answerable": true,
+      "margin": -15.940172672271729,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5725c071271a42140099d128",
+      "article": "28b8f1dd0bc0d941119ff2ef448ed69ca8492550dee78e80701c0284782182e6",
+      "answerable": true,
+      "margin": -14.569897830486298,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5726d8bd708984140094d35d",
+      "article": "98f3d29f6ca4a904ae5e2adca6c24ba840fa3a39b4fa3dd7beeb0e9094df3654",
+      "answerable": true,
+      "margin": -8.20241665840149,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572a005f1d046914007796b7",
+      "article": "28b8f1dd0bc0d941119ff2ef448ed69ca8492550dee78e80701c0284782182e6",
+      "answerable": true,
+      "margin": -13.954227030277252,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572a0bebaf94a219006aa771",
+      "article": "28b8f1dd0bc0d941119ff2ef448ed69ca8492550dee78e80701c0284782182e6",
+      "answerable": true,
+      "margin": -14.172349512577057,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572821274b864d1900164514",
+      "article": "1298ab01e6055722afc92dbeb4bb43f24cfa7c7e6e22e6b39864956c92f7fd93",
+      "answerable": true,
+      "margin": -19.090766429901123,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5729e6313f37b319004785a9",
+      "article": "28b8f1dd0bc0d941119ff2ef448ed69ca8492550dee78e80701c0284782182e6",
+      "answerable": true,
+      "margin": -18.005932331085205,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572847dd4b864d19001648bf",
+      "article": "28b8f1dd0bc0d941119ff2ef448ed69ca8492550dee78e80701c0284782182e6",
+      "answerable": true,
+      "margin": -16.81436038017273,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57113ba6b654c5140001fc21",
+      "article": "a7b91965e8e5cc19290291386777d531c88616674351417f06d8c78b53505e2e",
+      "answerable": true,
+      "margin": -5.559633493423462,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "570d35b7b3d812140066d551",
+      "article": "3ff6ddb911a5c8ea41b97c1ccf991e7e55c64074ae77a089a12476f92a9c280e",
+      "answerable": true,
+      "margin": -15.523522138595581,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57280e1aff5b5019007d9bf0",
+      "article": "1298ab01e6055722afc92dbeb4bb43f24cfa7c7e6e22e6b39864956c92f7fd93",
+      "answerable": true,
+      "margin": -20.198303699493408,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57281940ff5b5019007d9d45",
+      "article": "1298ab01e6055722afc92dbeb4bb43f24cfa7c7e6e22e6b39864956c92f7fd93",
+      "answerable": true,
+      "margin": -14.750777125358582,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "570d30fdfed7b91900d45ce6",
+      "article": "3ff6ddb911a5c8ea41b97c1ccf991e7e55c64074ae77a089a12476f92a9c280e",
+      "answerable": true,
+      "margin": -1.5281829833984375,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57293d116aef051400154bcb",
+      "article": "edc75a2f685d9eeee677c9053340430d919587f66822bf54c052a9bb9b59ce33",
+      "answerable": true,
+      "margin": -1.7816498279571533,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5726f7715951b619008f838d",
+      "article": "98f3d29f6ca4a904ae5e2adca6c24ba840fa3a39b4fa3dd7beeb0e9094df3654",
+      "answerable": true,
+      "margin": -8.057874083518982,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572949306aef051400154c6a",
+      "article": "edc75a2f685d9eeee677c9053340430d919587f66822bf54c052a9bb9b59ce33",
+      "answerable": true,
+      "margin": -3.0225958824157715,
+      "em": 0,
+      "f1": 0.6666666666666666
+    },
+    {
+      "id": "5726da89dd62a815002e92b6",
+      "article": "98f3d29f6ca4a904ae5e2adca6c24ba840fa3a39b4fa3dd7beeb0e9094df3654",
+      "answerable": true,
+      "margin": -7.674371600151062,
+      "em": 0,
+      "f1": 0.9473684210526316
+    },
+    {
+      "id": "5726f7715951b619008f8391",
+      "article": "98f3d29f6ca4a904ae5e2adca6c24ba840fa3a39b4fa3dd7beeb0e9094df3654",
+      "answerable": true,
+      "margin": -8.706835269927979,
+      "em": 0,
+      "f1": 0.625
+    },
+    {
+      "id": "5726f868dd62a815002e9687",
+      "article": "98f3d29f6ca4a904ae5e2adca6c24ba840fa3a39b4fa3dd7beeb0e9094df3654",
+      "answerable": true,
+      "margin": -9.68375289440155,
+      "em": 0,
+      "f1": 0.782608695652174
+    },
+    {
+      "id": "572a07c11d046914007796d5",
+      "article": "28b8f1dd0bc0d941119ff2ef448ed69ca8492550dee78e80701c0284782182e6",
+      "answerable": true,
+      "margin": -10.637552261352539,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57293f8a6aef051400154be1",
+      "article": "edc75a2f685d9eeee677c9053340430d919587f66822bf54c052a9bb9b59ce33",
+      "answerable": true,
+      "margin": -7.159088373184204,
+      "em": 0,
+      "f1": 0.6
+    },
+    {
+      "id": "5725cf3238643c19005acd63",
+      "article": "28b8f1dd0bc0d941119ff2ef448ed69ca8492550dee78e80701c0284782182e6",
+      "answerable": true,
+      "margin": -11.374328255653381,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5726eb4b5951b619008f826c",
+      "article": "98f3d29f6ca4a904ae5e2adca6c24ba840fa3a39b4fa3dd7beeb0e9094df3654",
+      "answerable": true,
+      "margin": -8.850303053855896,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572a0bfaaf94a219006aa77c",
+      "article": "28b8f1dd0bc0d941119ff2ef448ed69ca8492550dee78e80701c0284782182e6",
+      "answerable": true,
+      "margin": -8.920101642608643,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "571161092419e314009555d8",
+      "article": "a7b91965e8e5cc19290291386777d531c88616674351417f06d8c78b53505e2e",
+      "answerable": true,
+      "margin": -13.840922728180885,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5729ef266aef05140015511d",
+      "article": "28b8f1dd0bc0d941119ff2ef448ed69ca8492550dee78e80701c0284782182e6",
+      "answerable": true,
+      "margin": -12.883662641048431,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5725cbb289a1e219009abed3",
+      "article": "28b8f1dd0bc0d941119ff2ef448ed69ca8492550dee78e80701c0284782182e6",
+      "answerable": true,
+      "margin": -16.92619216442108,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57293b843f37b31900478135",
+      "article": "edc75a2f685d9eeee677c9053340430d919587f66822bf54c052a9bb9b59ce33",
+      "answerable": true,
+      "margin": 0.3709101676940918,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572a020f6aef05140015519c",
+      "article": "28b8f1dd0bc0d941119ff2ef448ed69ca8492550dee78e80701c0284782182e6",
+      "answerable": true,
+      "margin": -5.540227651596069,
+      "em": 0,
+      "f1": 0.45454545454545453
+    },
+    {
+      "id": "572a03a06aef0514001551ad",
+      "article": "28b8f1dd0bc0d941119ff2ef448ed69ca8492550dee78e80701c0284782182e6",
+      "answerable": true,
+      "margin": -11.32140827178955,
+      "em": 0,
+      "f1": 0.8
+    },
+    {
+      "id": "57273cca708984140094db37",
+      "article": "9dc7e90e56b2f2635e18b04c731ea09762e1acd223b106df46e0013851b532b1",
+      "answerable": true,
+      "margin": -10.301390707492828,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5725b81b271a42140099d09b",
+      "article": "28b8f1dd0bc0d941119ff2ef448ed69ca8492550dee78e80701c0284782182e6",
+      "answerable": true,
+      "margin": -13.97446596622467,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572a09abaf94a219006aa75f",
+      "article": "28b8f1dd0bc0d941119ff2ef448ed69ca8492550dee78e80701c0284782182e6",
+      "answerable": true,
+      "margin": -11.365662276744843,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572a0bfaaf94a219006aa77d",
+      "article": "28b8f1dd0bc0d941119ff2ef448ed69ca8492550dee78e80701c0284782182e6",
+      "answerable": true,
+      "margin": -16.133490443229675,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57293d6d1d046914007791ba",
+      "article": "edc75a2f685d9eeee677c9053340430d919587f66822bf54c052a9bb9b59ce33",
+      "answerable": true,
+      "margin": -5.769860744476318,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "570d50a5fed7b91900d45e80",
+      "article": "3ff6ddb911a5c8ea41b97c1ccf991e7e55c64074ae77a089a12476f92a9c280e",
+      "answerable": true,
+      "margin": -15.880513429641724,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572a005f1d046914007796bb",
+      "article": "28b8f1dd0bc0d941119ff2ef448ed69ca8492550dee78e80701c0284782182e6",
+      "answerable": true,
+      "margin": -14.130698323249817,
+      "em": 0,
+      "f1": 0.6666666666666666
+    },
+    {
+      "id": "57114e8d50c2381900b54a5c",
+      "article": "a7b91965e8e5cc19290291386777d531c88616674351417f06d8c78b53505e2e",
+      "answerable": true,
+      "margin": -14.259449124336243,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5725b81b271a42140099d097",
+      "article": "28b8f1dd0bc0d941119ff2ef448ed69ca8492550dee78e80701c0284782182e6",
+      "answerable": true,
+      "margin": -18.322070479393005,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "570d35b7b3d812140066d550",
+      "article": "3ff6ddb911a5c8ea41b97c1ccf991e7e55c64074ae77a089a12476f92a9c280e",
+      "answerable": true,
+      "margin": 7.622988343238831,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57283adcff5b5019007d9f95",
+      "article": "28b8f1dd0bc0d941119ff2ef448ed69ca8492550dee78e80701c0284782182e6",
+      "answerable": true,
+      "margin": -13.74379924684763,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57281d494b864d19001644bf",
+      "article": "1298ab01e6055722afc92dbeb4bb43f24cfa7c7e6e22e6b39864956c92f7fd93",
+      "answerable": true,
+      "margin": -18.097613096237183,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57293ca73f37b3190047815c",
+      "article": "edc75a2f685d9eeee677c9053340430d919587f66822bf54c052a9bb9b59ce33",
+      "answerable": true,
+      "margin": -9.121826767921448,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57293ca73f37b3190047815f",
+      "article": "edc75a2f685d9eeee677c9053340430d919587f66822bf54c052a9bb9b59ce33",
+      "answerable": true,
+      "margin": 0.6627790927886963,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5726f635dd62a815002e9657",
+      "article": "98f3d29f6ca4a904ae5e2adca6c24ba840fa3a39b4fa3dd7beeb0e9094df3654",
+      "answerable": true,
+      "margin": -4.7642481327056885,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "572945b11d04691400779231",
+      "article": "edc75a2f685d9eeee677c9053340430d919587f66822bf54c052a9bb9b59ce33",
+      "answerable": true,
+      "margin": -0.5085322856903076,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5711648850c2381900b54ac6",
+      "article": "a7b91965e8e5cc19290291386777d531c88616674351417f06d8c78b53505e2e",
+      "answerable": true,
+      "margin": -16.470589339733124,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "571144d1a58dae1900cd6d71",
+      "article": "a7b91965e8e5cc19290291386777d531c88616674351417f06d8c78b53505e2e",
+      "answerable": true,
+      "margin": -16.740588665008545,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57274e0d708984140094dbe8",
+      "article": "9dc7e90e56b2f2635e18b04c731ea09762e1acd223b106df46e0013851b532b1",
+      "answerable": true,
+      "margin": -11.794047474861145,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5725c41eec44d21400f3d50d",
+      "article": "28b8f1dd0bc0d941119ff2ef448ed69ca8492550dee78e80701c0284782182e6",
+      "answerable": true,
+      "margin": -13.190383806824684,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "570d2d68fed7b91900d45cbe",
+      "article": "3ff6ddb911a5c8ea41b97c1ccf991e7e55c64074ae77a089a12476f92a9c280e",
+      "answerable": true,
+      "margin": -12.769756823778152,
+      "em": 0,
+      "f1": 0.6666666666666666
+    },
+    {
+      "id": "57114e8d50c2381900b54a5b",
+      "article": "a7b91965e8e5cc19290291386777d531c88616674351417f06d8c78b53505e2e",
+      "answerable": true,
+      "margin": -14.278387200087309,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5ad3c46a604f3c001a3fefb2",
+      "article": "a7b91965e8e5cc19290291386777d531c88616674351417f06d8c78b53505e2e",
+      "answerable": false,
+      "margin": 1.3650140762329102,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a6394b768151a001a922396",
+      "article": "3ff6ddb911a5c8ea41b97c1ccf991e7e55c64074ae77a089a12476f92a9c280e",
+      "answerable": false,
+      "margin": -3.940160870552063,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a2350d582b03a001a4aa775",
+      "article": "9dc7e90e56b2f2635e18b04c731ea09762e1acd223b106df46e0013851b532b1",
+      "answerable": false,
+      "margin": -13.864189952611923,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a3e4e57378766001a002567",
+      "article": "edc75a2f685d9eeee677c9053340430d919587f66822bf54c052a9bb9b59ce33",
+      "answerable": false,
+      "margin": 12.491726860404015,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a3e5697378766001a002595",
+      "article": "edc75a2f685d9eeee677c9053340430d919587f66822bf54c052a9bb9b59ce33",
+      "answerable": false,
+      "margin": 18.119643449783325,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad419f8604f3c001a40049b",
+      "article": "a7b91965e8e5cc19290291386777d531c88616674351417f06d8c78b53505e2e",
+      "answerable": false,
+      "margin": -2.883213520050049,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad3f4ed604f3c001a3ff964",
+      "article": "a7b91965e8e5cc19290291386777d531c88616674351417f06d8c78b53505e2e",
+      "answerable": false,
+      "margin": 10.551779210567474,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad418fb604f3c001a400433",
+      "article": "a7b91965e8e5cc19290291386777d531c88616674351417f06d8c78b53505e2e",
+      "answerable": false,
+      "margin": 6.9013752937316895,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad3d4db604f3c001a3ff2b4",
+      "article": "a7b91965e8e5cc19290291386777d531c88616674351417f06d8c78b53505e2e",
+      "answerable": false,
+      "margin": 5.403598070144653,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad3e83e604f3c001a3ff63f",
+      "article": "a7b91965e8e5cc19290291386777d531c88616674351417f06d8c78b53505e2e",
+      "answerable": false,
+      "margin": 7.00731086730957,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad3c061604f3c001a3fef70",
+      "article": "a7b91965e8e5cc19290291386777d531c88616674351417f06d8c78b53505e2e",
+      "answerable": false,
+      "margin": -2.448404550552368,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a25c41def59cd001a623cda",
+      "article": "9dc7e90e56b2f2635e18b04c731ea09762e1acd223b106df46e0013851b532b1",
+      "answerable": false,
+      "margin": 11.472587453201413,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a6ce7444eec6b001a80a6b0",
+      "article": "98f3d29f6ca4a904ae5e2adca6c24ba840fa3a39b4fa3dd7beeb0e9094df3654",
+      "answerable": false,
+      "margin": -9.042020797729492,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a0c6c78f5590b0018dab402",
+      "article": "28b8f1dd0bc0d941119ff2ef448ed69ca8492550dee78e80701c0284782182e6",
+      "answerable": false,
+      "margin": 16.000863194465637,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a637c6268151a001a922312",
+      "article": "3ff6ddb911a5c8ea41b97c1ccf991e7e55c64074ae77a089a12476f92a9c280e",
+      "answerable": false,
+      "margin": 14.71080482006073,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad3f03c604f3c001a3ff82c",
+      "article": "a7b91965e8e5cc19290291386777d531c88616674351417f06d8c78b53505e2e",
+      "answerable": false,
+      "margin": -14.861414670944214,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad3eb61604f3c001a3ff71c",
+      "article": "a7b91965e8e5cc19290291386777d531c88616674351417f06d8c78b53505e2e",
+      "answerable": false,
+      "margin": 8.795532584190369,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a1c88d2b4fb5d001871467b",
+      "article": "1298ab01e6055722afc92dbeb4bb43f24cfa7c7e6e22e6b39864956c92f7fd93",
+      "answerable": false,
+      "margin": 6.5188711285591125,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a63969068151a001a9223ac",
+      "article": "3ff6ddb911a5c8ea41b97c1ccf991e7e55c64074ae77a089a12476f92a9c280e",
+      "answerable": false,
+      "margin": 13.082867324352264,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a3e495c378766001a002547",
+      "article": "edc75a2f685d9eeee677c9053340430d919587f66822bf54c052a9bb9b59ce33",
+      "answerable": false,
+      "margin": 11.629265189170837,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a0c958bf5590b0018dab480",
+      "article": "28b8f1dd0bc0d941119ff2ef448ed69ca8492550dee78e80701c0284782182e6",
+      "answerable": false,
+      "margin": -5.521687984466553,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a1c8753b4fb5d001871466b",
+      "article": "1298ab01e6055722afc92dbeb4bb43f24cfa7c7e6e22e6b39864956c92f7fd93",
+      "answerable": false,
+      "margin": -11.716003060340881,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a2352f782b03a001a4aa77b",
+      "article": "9dc7e90e56b2f2635e18b04c731ea09762e1acd223b106df46e0013851b532b1",
+      "answerable": false,
+      "margin": -0.3252568244934082,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a3e495c378766001a002548",
+      "article": "edc75a2f685d9eeee677c9053340430d919587f66822bf54c052a9bb9b59ce33",
+      "answerable": false,
+      "margin": 9.779393553733826,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a6ce55e4eec6b001a80a693",
+      "article": "98f3d29f6ca4a904ae5e2adca6c24ba840fa3a39b4fa3dd7beeb0e9094df3654",
+      "answerable": false,
+      "margin": 17.523388624191284,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad40ec6604f3c001a400130",
+      "article": "a7b91965e8e5cc19290291386777d531c88616674351417f06d8c78b53505e2e",
+      "answerable": false,
+      "margin": -6.947342276573181,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad3c637604f3c001a3ff01a",
+      "article": "a7b91965e8e5cc19290291386777d531c88616674351417f06d8c78b53505e2e",
+      "answerable": false,
+      "margin": 1.7400610446929932,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad3e8f6604f3c001a3ff66c",
+      "article": "a7b91965e8e5cc19290291386777d531c88616674351417f06d8c78b53505e2e",
+      "answerable": false,
+      "margin": -18.11095881462097,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a23548782b03a001a4aa786",
+      "article": "9dc7e90e56b2f2635e18b04c731ea09762e1acd223b106df46e0013851b532b1",
+      "answerable": false,
+      "margin": -11.075889587402344,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a6ce1054eec6b001a80a666",
+      "article": "98f3d29f6ca4a904ae5e2adca6c24ba840fa3a39b4fa3dd7beeb0e9094df3654",
+      "answerable": false,
+      "margin": 20.84947395324707,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad414dd604f3c001a4002c7",
+      "article": "a7b91965e8e5cc19290291386777d531c88616674351417f06d8c78b53505e2e",
+      "answerable": false,
+      "margin": 8.780319631099701,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad3d7e0604f3c001a3ff35e",
+      "article": "a7b91965e8e5cc19290291386777d531c88616674351417f06d8c78b53505e2e",
+      "answerable": false,
+      "margin": 6.445802211761475,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a3e4a34378766001a002553",
+      "article": "edc75a2f685d9eeee677c9053340430d919587f66822bf54c052a9bb9b59ce33",
+      "answerable": false,
+      "margin": 4.399102210998535,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a1c8d0bb4fb5d00187146bf",
+      "article": "1298ab01e6055722afc92dbeb4bb43f24cfa7c7e6e22e6b39864956c92f7fd93",
+      "answerable": false,
+      "margin": 3.4121615886688232,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a6cee244eec6b001a80a6eb",
+      "article": "98f3d29f6ca4a904ae5e2adca6c24ba840fa3a39b4fa3dd7beeb0e9094df3654",
+      "answerable": false,
+      "margin": -0.6092996597290039,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a6ce4fa4eec6b001a80a688",
+      "article": "98f3d29f6ca4a904ae5e2adca6c24ba840fa3a39b4fa3dd7beeb0e9094df3654",
+      "answerable": false,
+      "margin": 15.242530226707458,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a25d529ef59cd001a623cec",
+      "article": "9dc7e90e56b2f2635e18b04c731ea09762e1acd223b106df46e0013851b532b1",
+      "answerable": false,
+      "margin": 15.41643238067627,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad3cab2604f3c001a3ff0e5",
+      "article": "a7b91965e8e5cc19290291386777d531c88616674351417f06d8c78b53505e2e",
+      "answerable": false,
+      "margin": 5.5602099895477295,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a63888168151a001a922342",
+      "article": "3ff6ddb911a5c8ea41b97c1ccf991e7e55c64074ae77a089a12476f92a9c280e",
+      "answerable": false,
+      "margin": -5.929177165031433,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a1c883cb4fb5d0018714671",
+      "article": "1298ab01e6055722afc92dbeb4bb43f24cfa7c7e6e22e6b39864956c92f7fd93",
+      "answerable": false,
+      "margin": 0.7574124336242676,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a23548782b03a001a4aa783",
+      "article": "9dc7e90e56b2f2635e18b04c731ea09762e1acd223b106df46e0013851b532b1",
+      "answerable": false,
+      "margin": 11.273684442043304,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad3e8f6604f3c001a3ff66b",
+      "article": "a7b91965e8e5cc19290291386777d531c88616674351417f06d8c78b53505e2e",
+      "answerable": false,
+      "margin": 3.6079862117767334,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad3ef13604f3c001a3ff7fa",
+      "article": "a7b91965e8e5cc19290291386777d531c88616674351417f06d8c78b53505e2e",
+      "answerable": false,
+      "margin": 4.604899168014526,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a3e4e57378766001a002564",
+      "article": "edc75a2f685d9eeee677c9053340430d919587f66822bf54c052a9bb9b59ce33",
+      "answerable": false,
+      "margin": 3.1393396854400635,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a1c6d30b4fb5d0018714622",
+      "article": "1298ab01e6055722afc92dbeb4bb43f24cfa7c7e6e22e6b39864956c92f7fd93",
+      "answerable": false,
+      "margin": 4.859302520751953,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a6ceb7a4eec6b001a80a6d2",
+      "article": "98f3d29f6ca4a904ae5e2adca6c24ba840fa3a39b4fa3dd7beeb0e9094df3654",
+      "answerable": false,
+      "margin": 15.101714938879013,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a25a709ef59cd001a623c0f",
+      "article": "9dc7e90e56b2f2635e18b04c731ea09762e1acd223b106df46e0013851b532b1",
+      "answerable": false,
+      "margin": 9.755356013774872,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a0c99fcf5590b0018dab4a6",
+      "article": "28b8f1dd0bc0d941119ff2ef448ed69ca8492550dee78e80701c0284782182e6",
+      "answerable": false,
+      "margin": 11.591533407568932,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a638e4468151a001a922379",
+      "article": "3ff6ddb911a5c8ea41b97c1ccf991e7e55c64074ae77a089a12476f92a9c280e",
+      "answerable": false,
+      "margin": 6.860882997512817,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a6ce2ec4eec6b001a80a676",
+      "article": "98f3d29f6ca4a904ae5e2adca6c24ba840fa3a39b4fa3dd7beeb0e9094df3654",
+      "answerable": false,
+      "margin": 14.52340430021286,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a0c6a7ef5590b0018dab3f8",
+      "article": "28b8f1dd0bc0d941119ff2ef448ed69ca8492550dee78e80701c0284782182e6",
+      "answerable": false,
+      "margin": 5.302061319351196,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a0c99fcf5590b0018dab4a7",
+      "article": "28b8f1dd0bc0d941119ff2ef448ed69ca8492550dee78e80701c0284782182e6",
+      "answerable": false,
+      "margin": 0.13050031661987305,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad3d689604f3c001a3ff311",
+      "article": "a7b91965e8e5cc19290291386777d531c88616674351417f06d8c78b53505e2e",
+      "answerable": false,
+      "margin": 1.1722428798675537,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad3c3bc604f3c001a3fefa2",
+      "article": "a7b91965e8e5cc19290291386777d531c88616674351417f06d8c78b53505e2e",
+      "answerable": false,
+      "margin": -13.14370208978653,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad3d3af604f3c001a3ff294",
+      "article": "a7b91965e8e5cc19290291386777d531c88616674351417f06d8c78b53505e2e",
+      "answerable": false,
+      "margin": 2.664027214050293,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a6ce9ab4eec6b001a80a6c3",
+      "article": "98f3d29f6ca4a904ae5e2adca6c24ba840fa3a39b4fa3dd7beeb0e9094df3654",
+      "answerable": false,
+      "margin": 6.6650755405426025,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a6cbba74eec6b001a80a655",
+      "article": "98f3d29f6ca4a904ae5e2adca6c24ba840fa3a39b4fa3dd7beeb0e9094df3654",
+      "answerable": false,
+      "margin": 8.780333161354065,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a6374de68151a001a9222e7",
+      "article": "3ff6ddb911a5c8ea41b97c1ccf991e7e55c64074ae77a089a12476f92a9c280e",
+      "answerable": false,
+      "margin": -15.03113579750061,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a63866968151a001a92233a",
+      "article": "3ff6ddb911a5c8ea41b97c1ccf991e7e55c64074ae77a089a12476f92a9c280e",
+      "answerable": false,
+      "margin": -9.365667700767517,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a638ffe68151a001a922384",
+      "article": "3ff6ddb911a5c8ea41b97c1ccf991e7e55c64074ae77a089a12476f92a9c280e",
+      "answerable": false,
+      "margin": -14.738980114459991,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad3fabc604f3c001a3ffb1e",
+      "article": "a7b91965e8e5cc19290291386777d531c88616674351417f06d8c78b53505e2e",
+      "answerable": false,
+      "margin": -4.159305095672607,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a63730568151a001a9222e0",
+      "article": "3ff6ddb911a5c8ea41b97c1ccf991e7e55c64074ae77a089a12476f92a9c280e",
+      "answerable": false,
+      "margin": 7.2605297565460205,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad3ef13604f3c001a3ff7fc",
+      "article": "a7b91965e8e5cc19290291386777d531c88616674351417f06d8c78b53505e2e",
+      "answerable": false,
+      "margin": -5.8188862800598145,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a637a8868151a001a922305",
+      "article": "3ff6ddb911a5c8ea41b97c1ccf991e7e55c64074ae77a089a12476f92a9c280e",
+      "answerable": false,
+      "margin": 3.619701862335205,
+      "em": 0,
+      "f1": 0
+    }
+  ],
+  "development": [
+    {
+      "id": "57094a79efce8f15003a7dc6",
+      "article": "3fea6c9dc1f6b58100fecc1d4054119abe7cf6ec70c2148e279cddc7866976dc",
+      "answerable": true,
+      "margin": -8.091670870780945,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5730ab63396df91900096261",
+      "article": "696e142c065cd7599718e137f780ecbe4029d6a956dbf4e731948f2ce45a3736",
+      "answerable": true,
+      "margin": -10.82731831073761,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5730ac782461fd1900a9cf77",
+      "article": "696e142c065cd7599718e137f780ecbe4029d6a956dbf4e731948f2ce45a3736",
+      "answerable": true,
+      "margin": -15.375619649887085,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "56e202e9e3433e1400423243",
+      "article": "c2d47d9f95109ab90d88ac97a1f87fd6398ad326fd9c801bc4e399e695e9fd58",
+      "answerable": true,
+      "margin": -13.357747465372086,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5727ec062ca10214002d99b6",
+      "article": "6ac84eda6c124da20c2bbfa90ed62c662d933246e56afc1f582daa791efa82b6",
+      "answerable": true,
+      "margin": 10.871048748493195,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "56e20a3ae3433e140042324e",
+      "article": "c2d47d9f95109ab90d88ac97a1f87fd6398ad326fd9c801bc4e399e695e9fd58",
+      "answerable": true,
+      "margin": -11.660214871168137,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5729f39a6aef05140015514c",
+      "article": "ec224fa7e4440e486e59d6fca66baf79a84d0b392dce50e9bc90010f3a5a0501",
+      "answerable": true,
+      "margin": -10.33360081911087,
+      "em": 0,
+      "f1": 0.7499999999999999
+    },
+    {
+      "id": "57300761947a6a140053cf9d",
+      "article": "d21a06552bb13cd9390565f06257dd6164fda5333b25638e88f8a199652c25eb",
+      "answerable": true,
+      "margin": -4.40253758430481,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "572fc78d04bcaa1900d76d0b",
+      "article": "4debe4b254353e26496b2d369e30810306d8e1744dd19aa5026dc18feb7fa2e7",
+      "answerable": true,
+      "margin": -3.0728540420532227,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57274eca5951b619008f87ff",
+      "article": "118e7421e0433a4b50f9b6384926e485ba192dd9078d858797f0af3d8e0c9c32",
+      "answerable": true,
+      "margin": -16.496559381484985,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "573361404776f4190066093d",
+      "article": "2d59f8dd13aafd7bc42766de703e6dd4dc2933b802ed3ed743edac6631e4dc8c",
+      "answerable": true,
+      "margin": -18.48012387752533,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572f65e9b2c2fd14005680cb",
+      "article": "d21a06552bb13cd9390565f06257dd6164fda5333b25638e88f8a199652c25eb",
+      "answerable": true,
+      "margin": -15.429444968700409,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "573020f7b2c2fd14005688fa",
+      "article": "f3af36a65de39c652dab1c95753f77a67cddac67acf5f76f901980c9883b3597",
+      "answerable": true,
+      "margin": -18.486215353012085,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57378862c3c5551400e51f21",
+      "article": "cfda1755ffb11565e5b6b5081f92f40749fedd31fa578e8af78b89937f89a6a3",
+      "answerable": true,
+      "margin": -9.20907211303711,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5705f7c875f01819005e77e0",
+      "article": "d27aeb9fb477cbb8ca94f67fd2b41abe952c751e656e48b48fbb4b1363b0eeec",
+      "answerable": true,
+      "margin": -9.369306325912476,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57060f3e75f01819005e7922",
+      "article": "d27aeb9fb477cbb8ca94f67fd2b41abe952c751e656e48b48fbb4b1363b0eeec",
+      "answerable": true,
+      "margin": -16.11575412750244,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57060f3e75f01819005e7924",
+      "article": "d27aeb9fb477cbb8ca94f67fd2b41abe952c751e656e48b48fbb4b1363b0eeec",
+      "answerable": true,
+      "margin": -10.665011286735535,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57269aa65951b619008f77ab",
+      "article": "e3988183fe82ff55b61ad2c5a4d2de3f9eabcff56d3ff486405e1f96aed884b0",
+      "answerable": true,
+      "margin": -12.059725761413574,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5727d6154b864d1900163e34",
+      "article": "9afe59f447fe65f7c74a1e35280178d86ed2a110dec644c9032d99dde83bb049",
+      "answerable": true,
+      "margin": -16.926023364067078,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "573314e3d058e614000b56f2",
+      "article": "2d59f8dd13aafd7bc42766de703e6dd4dc2933b802ed3ed743edac6631e4dc8c",
+      "answerable": true,
+      "margin": -19.306588411331177,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572883a33acd2414000dfa7a",
+      "article": "d4fc1d233c9b686d6e7b6913bf00f44d60ced57f4a581cb54c3e0faf908b1712",
+      "answerable": true,
+      "margin": -9.604440212249756,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5705fc3a52bb89140068976d",
+      "article": "d27aeb9fb477cbb8ca94f67fd2b41abe952c751e656e48b48fbb4b1363b0eeec",
+      "answerable": true,
+      "margin": -6.751636981964111,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "571cd88ddd7acb1400e4c18f",
+      "article": "943077f0507ddf71e79a6b07cdc9a1f452bab07502be36ba125a6f5250038012",
+      "answerable": true,
+      "margin": -5.957841157913208,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5726926a5951b619008f770d",
+      "article": "e3988183fe82ff55b61ad2c5a4d2de3f9eabcff56d3ff486405e1f96aed884b0",
+      "answerable": true,
+      "margin": -14.525903344154358,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5727dc473acd2414000dee45",
+      "article": "9afe59f447fe65f7c74a1e35280178d86ed2a110dec644c9032d99dde83bb049",
+      "answerable": true,
+      "margin": -12.865091532468796,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57302a3aa23a5019007fced2",
+      "article": "f3af36a65de39c652dab1c95753f77a67cddac67acf5f76f901980c9883b3597",
+      "answerable": true,
+      "margin": -9.656998872756958,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5728661e2ca10214002da2ec",
+      "article": "d4fc1d233c9b686d6e7b6913bf00f44d60ced57f4a581cb54c3e0faf908b1712",
+      "answerable": true,
+      "margin": 0.21666383743286133,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5733dc95d058e614000b644d",
+      "article": "06eabc30b60dc9ed813ce4c675c3193d976d6cabd95d23b032c21cf7434c0702",
+      "answerable": true,
+      "margin": -16.251723408699036,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57269bb8708984140094cb98",
+      "article": "e3988183fe82ff55b61ad2c5a4d2de3f9eabcff56d3ff486405e1f96aed884b0",
+      "answerable": true,
+      "margin": -10.850291728973389,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57376828c3c5551400e51ebc",
+      "article": "cfda1755ffb11565e5b6b5081f92f40749fedd31fa578e8af78b89937f89a6a3",
+      "answerable": true,
+      "margin": -13.464036643505096,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572faec7b2c2fd1400568334",
+      "article": "4debe4b254353e26496b2d369e30810306d8e1744dd19aa5026dc18feb7fa2e7",
+      "answerable": true,
+      "margin": -18.663212299346924,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572f5875947a6a140053c89b",
+      "article": "d21a06552bb13cd9390565f06257dd6164fda5333b25638e88f8a199652c25eb",
+      "answerable": true,
+      "margin": -5.7889416217803955,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57287b4a4b864d1900164a2a",
+      "article": "d4fc1d233c9b686d6e7b6913bf00f44d60ced57f4a581cb54c3e0faf908b1712",
+      "answerable": true,
+      "margin": -16.77690625190735,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "57339ad74776f41900660e89",
+      "article": "2d59f8dd13aafd7bc42766de703e6dd4dc2933b802ed3ed743edac6631e4dc8c",
+      "answerable": true,
+      "margin": -15.820776462554932,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "570961aa200fba1400367f19",
+      "article": "3fea6c9dc1f6b58100fecc1d4054119abe7cf6ec70c2148e279cddc7866976dc",
+      "answerable": true,
+      "margin": -10.87871265411377,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572a13841d0469140077973e",
+      "article": "6ac84eda6c124da20c2bbfa90ed62c662d933246e56afc1f582daa791efa82b6",
+      "answerable": true,
+      "margin": -10.888644993305206,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572fbea404bcaa1900d76c5f",
+      "article": "4debe4b254353e26496b2d369e30810306d8e1744dd19aa5026dc18feb7fa2e7",
+      "answerable": true,
+      "margin": 1.094128131866455,
+      "em": 0,
+      "f1": 0.6666666666666666
+    },
+    {
+      "id": "572f59b4a23a5019007fc587",
+      "article": "d21a06552bb13cd9390565f06257dd6164fda5333b25638e88f8a199652c25eb",
+      "answerable": true,
+      "margin": -12.944682747125626,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "56e17644e3433e1400422f41",
+      "article": "c2d47d9f95109ab90d88ac97a1f87fd6398ad326fd9c801bc4e399e695e9fd58",
+      "answerable": true,
+      "margin": -4.567479372024536,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "57274e145951b619008f87e7",
+      "article": "118e7421e0433a4b50f9b6384926e485ba192dd9078d858797f0af3d8e0c9c32",
+      "answerable": true,
+      "margin": -17.615216970443726,
+      "em": 0,
+      "f1": 0.6666666666666666
+    },
+    {
+      "id": "5730b7ce069b5314008322c7",
+      "article": "696e142c065cd7599718e137f780ecbe4029d6a956dbf4e731948f2ce45a3736",
+      "answerable": true,
+      "margin": -8.773707389831543,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5727e8424b864d1900163fc2",
+      "article": "6ac84eda6c124da20c2bbfa90ed62c662d933246e56afc1f582daa791efa82b6",
+      "answerable": true,
+      "margin": -16.94235324859619,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57338007d058e614000b5bda",
+      "article": "2d59f8dd13aafd7bc42766de703e6dd4dc2933b802ed3ed743edac6631e4dc8c",
+      "answerable": true,
+      "margin": -12.82398372888565,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "571cb27fdd7acb1400e4c136",
+      "article": "943077f0507ddf71e79a6b07cdc9a1f452bab07502be36ba125a6f5250038012",
+      "answerable": true,
+      "margin": -6.515437841415405,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5730876a396df9190009617c",
+      "article": "696e142c065cd7599718e137f780ecbe4029d6a956dbf4e731948f2ce45a3736",
+      "answerable": true,
+      "margin": -15.497462630271912,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5705f7c875f01819005e77de",
+      "article": "d27aeb9fb477cbb8ca94f67fd2b41abe952c751e656e48b48fbb4b1363b0eeec",
+      "answerable": true,
+      "margin": -18.919150829315186,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5725e748ec44d21400f3d736",
+      "article": "35ac8b61dc5764fb151060840373dd026a5a201fb84233a6567827947d6caf3a",
+      "answerable": true,
+      "margin": -13.005316436290741,
+      "em": 0,
+      "f1": 0.6666666666666666
+    },
+    {
+      "id": "57332f81d058e614000b577a",
+      "article": "2d59f8dd13aafd7bc42766de703e6dd4dc2933b802ed3ed743edac6631e4dc8c",
+      "answerable": true,
+      "margin": -17.586966037750244,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57339902d058e614000b5e74",
+      "article": "2d59f8dd13aafd7bc42766de703e6dd4dc2933b802ed3ed743edac6631e4dc8c",
+      "answerable": true,
+      "margin": -10.827821373939514,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "56e1ec83cd28a01900c67c0a",
+      "article": "c2d47d9f95109ab90d88ac97a1f87fd6398ad326fd9c801bc4e399e695e9fd58",
+      "answerable": true,
+      "margin": -9.112233877182007,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5727478cf1498d1400e8f59d",
+      "article": "118e7421e0433a4b50f9b6384926e485ba192dd9078d858797f0af3d8e0c9c32",
+      "answerable": true,
+      "margin": -15.005280405282974,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5725c28a271a42140099d14e",
+      "article": "e3988183fe82ff55b61ad2c5a4d2de3f9eabcff56d3ff486405e1f96aed884b0",
+      "answerable": true,
+      "margin": -10.91872626543045,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57268c01dd62a815002e8915",
+      "article": "42ef2ce366f07f0e800794948a24142c20a33d3330f7c731396e94b58a2f0ed8",
+      "answerable": true,
+      "margin": -14.257090330123901,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57337ddc4776f41900660bbe",
+      "article": "2d59f8dd13aafd7bc42766de703e6dd4dc2933b802ed3ed743edac6631e4dc8c",
+      "answerable": true,
+      "margin": -19.647549867630005,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57060cc352bb891400689811",
+      "article": "d27aeb9fb477cbb8ca94f67fd2b41abe952c751e656e48b48fbb4b1363b0eeec",
+      "answerable": true,
+      "margin": -13.95103645324707,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5728855d3acd2414000dfa8f",
+      "article": "d4fc1d233c9b686d6e7b6913bf00f44d60ced57f4a581cb54c3e0faf908b1712",
+      "answerable": true,
+      "margin": -1.0168194770812988,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5733a560d058e614000b5f77",
+      "article": "2d59f8dd13aafd7bc42766de703e6dd4dc2933b802ed3ed743edac6631e4dc8c",
+      "answerable": true,
+      "margin": 8.17290273308754,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57332b66d058e614000b5759",
+      "article": "2d59f8dd13aafd7bc42766de703e6dd4dc2933b802ed3ed743edac6631e4dc8c",
+      "answerable": true,
+      "margin": -14.898096978664398,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5725ec8289a1e219009ac0b0",
+      "article": "35ac8b61dc5764fb151060840373dd026a5a201fb84233a6567827947d6caf3a",
+      "answerable": true,
+      "margin": -18.017343521118164,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "573382d24776f41900660c3b",
+      "article": "2d59f8dd13aafd7bc42766de703e6dd4dc2933b802ed3ed743edac6631e4dc8c",
+      "answerable": true,
+      "margin": -19.66207790374756,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57286c8cff5b5019007da21b",
+      "article": "d4fc1d233c9b686d6e7b6913bf00f44d60ced57f4a581cb54c3e0faf908b1712",
+      "answerable": true,
+      "margin": -6.229755163192749,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57309564069b5314008321a5",
+      "article": "696e142c065cd7599718e137f780ecbe4029d6a956dbf4e731948f2ce45a3736",
+      "answerable": true,
+      "margin": -9.253313899040222,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57097c8fed30961900e841f2",
+      "article": "3fea6c9dc1f6b58100fecc1d4054119abe7cf6ec70c2148e279cddc7866976dc",
+      "answerable": true,
+      "margin": -13.93539248406887,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572ff56304bcaa1900d76f31",
+      "article": "d21a06552bb13cd9390565f06257dd6164fda5333b25638e88f8a199652c25eb",
+      "answerable": true,
+      "margin": -14.016532219946384,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572fe393947a6a140053cdbd",
+      "article": "d21a06552bb13cd9390565f06257dd6164fda5333b25638e88f8a199652c25eb",
+      "answerable": true,
+      "margin": 1.1078248023986816,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5727e6cbff5b5019007d97f0",
+      "article": "6ac84eda6c124da20c2bbfa90ed62c662d933246e56afc1f582daa791efa82b6",
+      "answerable": true,
+      "margin": -6.668168306350708,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57302a3aa23a5019007fcecf",
+      "article": "f3af36a65de39c652dab1c95753f77a67cddac67acf5f76f901980c9883b3597",
+      "answerable": true,
+      "margin": -7.142622709274292,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57265c10f1498d1400e8dd38",
+      "article": "42ef2ce366f07f0e800794948a24142c20a33d3330f7c731396e94b58a2f0ed8",
+      "answerable": true,
+      "margin": -10.638717651367188,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "571a484210f8ca1400304fc1",
+      "article": "943077f0507ddf71e79a6b07cdc9a1f452bab07502be36ba125a6f5250038012",
+      "answerable": true,
+      "margin": -15.10117495059967,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "573009a004bcaa1900d77051",
+      "article": "d21a06552bb13cd9390565f06257dd6164fda5333b25638e88f8a199652c25eb",
+      "answerable": true,
+      "margin": -16.84714776277542,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572f57c704bcaa1900d7686e",
+      "article": "d21a06552bb13cd9390565f06257dd6164fda5333b25638e88f8a199652c25eb",
+      "answerable": true,
+      "margin": -9.210595726966858,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "570960cf200fba1400367f03",
+      "article": "3fea6c9dc1f6b58100fecc1d4054119abe7cf6ec70c2148e279cddc7866976dc",
+      "answerable": true,
+      "margin": -9.497366666793823,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572a05eb3f37b31900478657",
+      "article": "6ac84eda6c124da20c2bbfa90ed62c662d933246e56afc1f582daa791efa82b6",
+      "answerable": true,
+      "margin": -10.082763910293579,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5705edcd52bb8914006896cd",
+      "article": "d27aeb9fb477cbb8ca94f67fd2b41abe952c751e656e48b48fbb4b1363b0eeec",
+      "answerable": true,
+      "margin": -14.820495903491974,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5727d0f73acd2414000ded15",
+      "article": "9afe59f447fe65f7c74a1e35280178d86ed2a110dec644c9032d99dde83bb049",
+      "answerable": true,
+      "margin": -13.463557213544846,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5725f00938643c19005aced7",
+      "article": "35ac8b61dc5764fb151060840373dd026a5a201fb84233a6567827947d6caf3a",
+      "answerable": true,
+      "margin": -19.898624420166016,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5729fb003f37b3190047862a",
+      "article": "ec224fa7e4440e486e59d6fca66baf79a84d0b392dce50e9bc90010f3a5a0501",
+      "answerable": true,
+      "margin": -17.50053632259369,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572fce13a23a5019007fca13",
+      "article": "4debe4b254353e26496b2d369e30810306d8e1744dd19aa5026dc18feb7fa2e7",
+      "answerable": true,
+      "margin": 1.9806733131408691,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57264e455951b619008f6f65",
+      "article": "e3988183fe82ff55b61ad2c5a4d2de3f9eabcff56d3ff486405e1f96aed884b0",
+      "answerable": true,
+      "margin": -11.099269032478333,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5727ea45ff5b5019007d986f",
+      "article": "6ac84eda6c124da20c2bbfa90ed62c662d933246e56afc1f582daa791efa82b6",
+      "answerable": true,
+      "margin": -3.336085796356201,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5728f3724b864d1900165119",
+      "article": "ec224fa7e4440e486e59d6fca66baf79a84d0b392dce50e9bc90010f3a5a0501",
+      "answerable": true,
+      "margin": -13.843827433884144,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572a12386aef051400155236",
+      "article": "ec224fa7e4440e486e59d6fca66baf79a84d0b392dce50e9bc90010f3a5a0501",
+      "answerable": true,
+      "margin": -15.385871708393097,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5726bcde708984140094cfc1",
+      "article": "e3988183fe82ff55b61ad2c5a4d2de3f9eabcff56d3ff486405e1f96aed884b0",
+      "answerable": true,
+      "margin": -10.799610257148743,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57300200b2c2fd140056872b",
+      "article": "f3af36a65de39c652dab1c95753f77a67cddac67acf5f76f901980c9883b3597",
+      "answerable": true,
+      "margin": -17.871564745903015,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "571a4ead10f8ca1400304fdf",
+      "article": "943077f0507ddf71e79a6b07cdc9a1f452bab07502be36ba125a6f5250038012",
+      "answerable": true,
+      "margin": -14.008877776563168,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5730035e04bcaa1900d77001",
+      "article": "f3af36a65de39c652dab1c95753f77a67cddac67acf5f76f901980c9883b3597",
+      "answerable": true,
+      "margin": -17.418493509292603,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57109275b654c5140001f9a0",
+      "article": "af0c01d88958e12e2611065d10855bc8ed353385d202753224e5b2d368650d7e",
+      "answerable": true,
+      "margin": -0.7781224250793457,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57107e6ca58dae1900cd69f5",
+      "article": "af0c01d88958e12e2611065d10855bc8ed353385d202753224e5b2d368650d7e",
+      "answerable": true,
+      "margin": -12.191083490848541,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "571c8eb9dd7acb1400e4c0f8",
+      "article": "943077f0507ddf71e79a6b07cdc9a1f452bab07502be36ba125a6f5250038012",
+      "answerable": true,
+      "margin": 10.45219835639,
+      "em": 0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "id": "57288428ff5b5019007da292",
+      "article": "d4fc1d233c9b686d6e7b6913bf00f44d60ced57f4a581cb54c3e0faf908b1712",
+      "answerable": true,
+      "margin": -12.733507625758648,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5733f5264776f419006615a5",
+      "article": "06eabc30b60dc9ed813ce4c675c3193d976d6cabd95d23b032c21cf7434c0702",
+      "answerable": true,
+      "margin": -14.378382921218872,
+      "em": 0,
+      "f1": 0.7692307692307693
+    },
+    {
+      "id": "572883a33acd2414000dfa7d",
+      "article": "d4fc1d233c9b686d6e7b6913bf00f44d60ced57f4a581cb54c3e0faf908b1712",
+      "answerable": true,
+      "margin": -13.447616577148438,
+      "em": 0,
+      "f1": 0.6666666666666666
+    },
+    {
+      "id": "573786b51c4567190057448f",
+      "article": "cfda1755ffb11565e5b6b5081f92f40749fedd31fa578e8af78b89937f89a6a3",
+      "answerable": true,
+      "margin": -11.974673390388489,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5727d88b4b864d1900163e5f",
+      "article": "9afe59f447fe65f7c74a1e35280178d86ed2a110dec644c9032d99dde83bb049",
+      "answerable": true,
+      "margin": -15.311738193035126,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5705e33f52bb89140068964c",
+      "article": "d27aeb9fb477cbb8ca94f67fd2b41abe952c751e656e48b48fbb4b1363b0eeec",
+      "answerable": true,
+      "margin": -12.382227182388306,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572757bef1498d1400e8f690",
+      "article": "118e7421e0433a4b50f9b6384926e485ba192dd9078d858797f0af3d8e0c9c32",
+      "answerable": true,
+      "margin": -14.05761756002903,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57263677ec44d21400f3dc4a",
+      "article": "4b006c8f1b964b395bee960dd1b635108aca3ff2bcf15494de8f392150c48eec",
+      "answerable": true,
+      "margin": -10.043260902166367,
+      "em": 0,
+      "f1": 0.9411764705882353
+    },
+    {
+      "id": "572648d1708984140094c15d",
+      "article": "4b006c8f1b964b395bee960dd1b635108aca3ff2bcf15494de8f392150c48eec",
+      "answerable": true,
+      "margin": -15.051402866840363,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5705e3f252bb89140068966e",
+      "article": "d27aeb9fb477cbb8ca94f67fd2b41abe952c751e656e48b48fbb4b1363b0eeec",
+      "answerable": true,
+      "margin": -5.687618017196655,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57268e2bf1498d1400e8e3b0",
+      "article": "e3988183fe82ff55b61ad2c5a4d2de3f9eabcff56d3ff486405e1f96aed884b0",
+      "answerable": true,
+      "margin": -6.6904377937316895,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "573766251c45671900574471",
+      "article": "cfda1755ffb11565e5b6b5081f92f40749fedd31fa578e8af78b89937f89a6a3",
+      "answerable": true,
+      "margin": -15.295300364494324,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5730035e04bcaa1900d77004",
+      "article": "f3af36a65de39c652dab1c95753f77a67cddac67acf5f76f901980c9883b3597",
+      "answerable": true,
+      "margin": -16.613383054733276,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "56e1a564cd28a01900c67a4b",
+      "article": "c2d47d9f95109ab90d88ac97a1f87fd6398ad326fd9c801bc4e399e695e9fd58",
+      "answerable": true,
+      "margin": 4.388533592224121,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5726449f1125e71900ae1928",
+      "article": "42ef2ce366f07f0e800794948a24142c20a33d3330f7c731396e94b58a2f0ed8",
+      "answerable": true,
+      "margin": -12.577569380402565,
+      "em": 0,
+      "f1": 0.8571428571428571
+    },
+    {
+      "id": "56e1aff7cd28a01900c67a6c",
+      "article": "c2d47d9f95109ab90d88ac97a1f87fd6398ad326fd9c801bc4e399e695e9fd58",
+      "answerable": true,
+      "margin": -15.745338886976242,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "571c7d55dd7acb1400e4c0c4",
+      "article": "943077f0507ddf71e79a6b07cdc9a1f452bab07502be36ba125a6f5250038012",
+      "answerable": true,
+      "margin": -3.4056568145751953,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57332c1e4776f4190066073c",
+      "article": "2d59f8dd13aafd7bc42766de703e6dd4dc2933b802ed3ed743edac6631e4dc8c",
+      "answerable": true,
+      "margin": -16.606772780418396,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "56e1e9dfe3433e14004231fe",
+      "article": "c2d47d9f95109ab90d88ac97a1f87fd6398ad326fd9c801bc4e399e695e9fd58",
+      "answerable": true,
+      "margin": 10.853508532047272,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5729de24af94a219006aa689",
+      "article": "6ac84eda6c124da20c2bbfa90ed62c662d933246e56afc1f582daa791efa82b6",
+      "answerable": true,
+      "margin": -14.233091667294502,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572a0e4b6aef051400155214",
+      "article": "ec224fa7e4440e486e59d6fca66baf79a84d0b392dce50e9bc90010f3a5a0501",
+      "answerable": true,
+      "margin": -8.74962329864502,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5725db98ec44d21400f3d6c5",
+      "article": "35ac8b61dc5764fb151060840373dd026a5a201fb84233a6567827947d6caf3a",
+      "answerable": true,
+      "margin": -14.801520824432373,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5730126ba23a5019007fcd09",
+      "article": "f3af36a65de39c652dab1c95753f77a67cddac67acf5f76f901980c9883b3597",
+      "answerable": true,
+      "margin": -12.576482474803925,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57107e6ca58dae1900cd69f2",
+      "article": "af0c01d88958e12e2611065d10855bc8ed353385d202753224e5b2d368650d7e",
+      "answerable": true,
+      "margin": -12.705200046300888,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572ffbaa947a6a140053cee7",
+      "article": "f3af36a65de39c652dab1c95753f77a67cddac67acf5f76f901980c9883b3597",
+      "answerable": true,
+      "margin": -18.244643211364746,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57274712708984140094dbb0",
+      "article": "118e7421e0433a4b50f9b6384926e485ba192dd9078d858797f0af3d8e0c9c32",
+      "answerable": true,
+      "margin": 2.3131263256073,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "573786b51c45671900574490",
+      "article": "cfda1755ffb11565e5b6b5081f92f40749fedd31fa578e8af78b89937f89a6a3",
+      "answerable": true,
+      "margin": -6.112825393676758,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5729f4273f37b319004785fb",
+      "article": "6ac84eda6c124da20c2bbfa90ed62c662d933246e56afc1f582daa791efa82b6",
+      "answerable": true,
+      "margin": -12.751719653606415,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572f7b33947a6a140053c9a4",
+      "article": "d21a06552bb13cd9390565f06257dd6164fda5333b25638e88f8a199652c25eb",
+      "answerable": true,
+      "margin": -13.72496847435832,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572754dd708984140094dc3f",
+      "article": "118e7421e0433a4b50f9b6384926e485ba192dd9078d858797f0af3d8e0c9c32",
+      "answerable": true,
+      "margin": -16.109829306602478,
+      "em": 0,
+      "f1": 0.4
+    },
+    {
+      "id": "572879574b864d1900164a16",
+      "article": "d4fc1d233c9b686d6e7b6913bf00f44d60ced57f4a581cb54c3e0faf908b1712",
+      "answerable": true,
+      "margin": -5.672625303268433,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57300580b2c2fd140056874d",
+      "article": "d21a06552bb13cd9390565f06257dd6164fda5333b25638e88f8a199652c25eb",
+      "answerable": true,
+      "margin": -12.092710465192795,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "57268da7f1498d1400e8e39e",
+      "article": "42ef2ce366f07f0e800794948a24142c20a33d3330f7c731396e94b58a2f0ed8",
+      "answerable": true,
+      "margin": -10.163474082946777,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5710e8c8a58dae1900cd6b27",
+      "article": "af0c01d88958e12e2611065d10855bc8ed353385d202753224e5b2d368650d7e",
+      "answerable": true,
+      "margin": -13.238509628921747,
+      "em": 0,
+      "f1": 0.6666666666666666
+    },
+    {
+      "id": "573088da069b53140083216e",
+      "article": "696e142c065cd7599718e137f780ecbe4029d6a956dbf4e731948f2ce45a3736",
+      "answerable": true,
+      "margin": -6.070762872695923,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5726545f708984140094c2a7",
+      "article": "e3988183fe82ff55b61ad2c5a4d2de3f9eabcff56d3ff486405e1f96aed884b0",
+      "answerable": true,
+      "margin": -13.328388333320618,
+      "em": 0,
+      "f1": 0.9090909090909091
+    },
+    {
+      "id": "5726385e271a42140099d798",
+      "article": "4b006c8f1b964b395bee960dd1b635108aca3ff2bcf15494de8f392150c48eec",
+      "answerable": true,
+      "margin": -14.618518471717834,
+      "em": 0,
+      "f1": 0.4
+    },
+    {
+      "id": "57274d1cdd62a815002e9ab2",
+      "article": "118e7421e0433a4b50f9b6384926e485ba192dd9078d858797f0af3d8e0c9c32",
+      "answerable": true,
+      "margin": -3.9230446815490723,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57060cc352bb89140068980e",
+      "article": "d27aeb9fb477cbb8ca94f67fd2b41abe952c751e656e48b48fbb4b1363b0eeec",
+      "answerable": true,
+      "margin": -12.466083288192749,
+      "em": 0,
+      "f1": 0.8
+    },
+    {
+      "id": "5ad267dbd7d075001a42923f",
+      "article": "af0c01d88958e12e2611065d10855bc8ed353385d202753224e5b2d368650d7e",
+      "answerable": false,
+      "margin": -4.046820402145386,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad2a58bd7d075001a429dcc",
+      "article": "d21a06552bb13cd9390565f06257dd6164fda5333b25638e88f8a199652c25eb",
+      "answerable": false,
+      "margin": 15.082768440246582,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad2afe2d7d075001a429f1d",
+      "article": "d21a06552bb13cd9390565f06257dd6164fda5333b25638e88f8a199652c25eb",
+      "answerable": false,
+      "margin": -2.8754732608795166,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad21f6fd7d075001a4284a4",
+      "article": "943077f0507ddf71e79a6b07cdc9a1f452bab07502be36ba125a6f5250038012",
+      "answerable": false,
+      "margin": -3.414954662322998,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad27a80d7d075001a4295fb",
+      "article": "cfda1755ffb11565e5b6b5081f92f40749fedd31fa578e8af78b89937f89a6a3",
+      "answerable": false,
+      "margin": 15.949312567710876,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad0291f77cf76001a686c2a",
+      "article": "4debe4b254353e26496b2d369e30810306d8e1744dd19aa5026dc18feb7fa2e7",
+      "answerable": false,
+      "margin": 7.2173779010772705,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5acfea0677cf76001a686466",
+      "article": "f3af36a65de39c652dab1c95753f77a67cddac67acf5f76f901980c9883b3597",
+      "answerable": false,
+      "margin": -17.974491596221924,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad04f7977cf76001a686fbc",
+      "article": "d27aeb9fb477cbb8ca94f67fd2b41abe952c751e656e48b48fbb4b1363b0eeec",
+      "answerable": false,
+      "margin": -3.355104446411133,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a551492134fea001a0e18e2",
+      "article": "4b006c8f1b964b395bee960dd1b635108aca3ff2bcf15494de8f392150c48eec",
+      "answerable": false,
+      "margin": -11.031547360122204,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad03b7977cf76001a686eaa",
+      "article": "696e142c065cd7599718e137f780ecbe4029d6a956dbf4e731948f2ce45a3736",
+      "answerable": false,
+      "margin": 14.148752570152283,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad02de677cf76001a686d21",
+      "article": "4debe4b254353e26496b2d369e30810306d8e1744dd19aa5026dc18feb7fa2e7",
+      "answerable": false,
+      "margin": 15.138304471969604,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad4de4c5b96ef001a10a4db",
+      "article": "ec224fa7e4440e486e59d6fca66baf79a84d0b392dce50e9bc90010f3a5a0501",
+      "answerable": false,
+      "margin": 16.85104203224182,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad0394877cf76001a686e56",
+      "article": "d27aeb9fb477cbb8ca94f67fd2b41abe952c751e656e48b48fbb4b1363b0eeec",
+      "answerable": false,
+      "margin": 14.134358406066895,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad138f4645df0001a2d125c",
+      "article": "e3988183fe82ff55b61ad2c5a4d2de3f9eabcff56d3ff486405e1f96aed884b0",
+      "answerable": false,
+      "margin": 7.398900747299194,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad262aad7d075001a4290c0",
+      "article": "6ac84eda6c124da20c2bbfa90ed62c662d933246e56afc1f582daa791efa82b6",
+      "answerable": false,
+      "margin": 21.495906829833984,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad40d28604f3c001a4000b8",
+      "article": "d4fc1d233c9b686d6e7b6913bf00f44d60ced57f4a581cb54c3e0faf908b1712",
+      "answerable": false,
+      "margin": 12.256887942552567,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad24057d7d075001a42892f",
+      "article": "af0c01d88958e12e2611065d10855bc8ed353385d202753224e5b2d368650d7e",
+      "answerable": false,
+      "margin": 7.7405372858047485,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad3a01a604f3c001a3fe974",
+      "article": "06eabc30b60dc9ed813ce4c675c3193d976d6cabd95d23b032c21cf7434c0702",
+      "answerable": false,
+      "margin": 15.923832774162292,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad2afe2d7d075001a429f1c",
+      "article": "d21a06552bb13cd9390565f06257dd6164fda5333b25638e88f8a199652c25eb",
+      "answerable": false,
+      "margin": 4.9480369091033936,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a605eaae9e1cc001a33cd56",
+      "article": "4b006c8f1b964b395bee960dd1b635108aca3ff2bcf15494de8f392150c48eec",
+      "answerable": false,
+      "margin": 18.902822971343994,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad28861d7d075001a429940",
+      "article": "d21a06552bb13cd9390565f06257dd6164fda5333b25638e88f8a199652c25eb",
+      "answerable": false,
+      "margin": 11.548247683793306,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad14573645df0001a2d14b2",
+      "article": "e3988183fe82ff55b61ad2c5a4d2de3f9eabcff56d3ff486405e1f96aed884b0",
+      "answerable": false,
+      "margin": 4.712828874588013,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5acff4b177cf76001a686618",
+      "article": "696e142c065cd7599718e137f780ecbe4029d6a956dbf4e731948f2ce45a3736",
+      "answerable": false,
+      "margin": 15.495087027549744,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad56d3e5b96ef001a10ae88",
+      "article": "c2d47d9f95109ab90d88ac97a1f87fd6398ad326fd9c801bc4e399e695e9fd58",
+      "answerable": false,
+      "margin": 0.7785077095031738,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad541ad5b96ef001a10abeb",
+      "article": "c2d47d9f95109ab90d88ac97a1f87fd6398ad326fd9c801bc4e399e695e9fd58",
+      "answerable": false,
+      "margin": 11.48280867934227,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad26aa8d7d075001a429322",
+      "article": "d21a06552bb13cd9390565f06257dd6164fda5333b25638e88f8a199652c25eb",
+      "answerable": false,
+      "margin": 10.9410979449749,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad28597d7d075001a4298b1",
+      "article": "cfda1755ffb11565e5b6b5081f92f40749fedd31fa578e8af78b89937f89a6a3",
+      "answerable": false,
+      "margin": 21.61194133758545,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad24319d7d075001a4289cc",
+      "article": "af0c01d88958e12e2611065d10855bc8ed353385d202753224e5b2d368650d7e",
+      "answerable": false,
+      "margin": 17.360506534576416,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad40639604f3c001a3ffe4c",
+      "article": "d4fc1d233c9b686d6e7b6913bf00f44d60ced57f4a581cb54c3e0faf908b1712",
+      "answerable": false,
+      "margin": 22.47647476196289,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad22a95d7d075001a4285db",
+      "article": "943077f0507ddf71e79a6b07cdc9a1f452bab07502be36ba125a6f5250038012",
+      "answerable": false,
+      "margin": 11.66848737001419,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad5489b5b96ef001a10ac2c",
+      "article": "c2d47d9f95109ab90d88ac97a1f87fd6398ad326fd9c801bc4e399e695e9fd58",
+      "answerable": false,
+      "margin": 15.1106436252594,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad262e2d7d075001a4290ce",
+      "article": "943077f0507ddf71e79a6b07cdc9a1f452bab07502be36ba125a6f5250038012",
+      "answerable": false,
+      "margin": -2.590534210205078,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad29d35d7d075001a429c15",
+      "article": "d21a06552bb13cd9390565f06257dd6164fda5333b25638e88f8a199652c25eb",
+      "answerable": false,
+      "margin": -2.2415103912353516,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad54f775b96ef001a10ac8b",
+      "article": "c2d47d9f95109ab90d88ac97a1f87fd6398ad326fd9c801bc4e399e695e9fd58",
+      "answerable": false,
+      "margin": 9.153514981269836,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad044f977cf76001a686f63",
+      "article": "4debe4b254353e26496b2d369e30810306d8e1744dd19aa5026dc18feb7fa2e7",
+      "answerable": false,
+      "margin": 11.019804565235972,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad241c7d7d075001a428978",
+      "article": "af0c01d88958e12e2611065d10855bc8ed353385d202753224e5b2d368650d7e",
+      "answerable": false,
+      "margin": 12.840336322784424,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad25e17d7d075001a428f16",
+      "article": "d21a06552bb13cd9390565f06257dd6164fda5333b25638e88f8a199652c25eb",
+      "answerable": false,
+      "margin": 3.678673267364502,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad278add7d075001a429574",
+      "article": "d21a06552bb13cd9390565f06257dd6164fda5333b25638e88f8a199652c25eb",
+      "answerable": false,
+      "margin": 12.130884319543839,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a551492134fea001a0e18e4",
+      "article": "4b006c8f1b964b395bee960dd1b635108aca3ff2bcf15494de8f392150c48eec",
+      "answerable": false,
+      "margin": -5.005513668060303,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad28471d7d075001a429879",
+      "article": "cfda1755ffb11565e5b6b5081f92f40749fedd31fa578e8af78b89937f89a6a3",
+      "answerable": false,
+      "margin": 17.558354139328003,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad4dc755b96ef001a10a46f",
+      "article": "2d59f8dd13aafd7bc42766de703e6dd4dc2933b802ed3ed743edac6631e4dc8c",
+      "answerable": false,
+      "margin": 11.925773993134499,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad0394877cf76001a686e59",
+      "article": "d27aeb9fb477cbb8ca94f67fd2b41abe952c751e656e48b48fbb4b1363b0eeec",
+      "answerable": false,
+      "margin": 0.8673882484436035,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a820c4931013a001a335146",
+      "article": "9afe59f447fe65f7c74a1e35280178d86ed2a110dec644c9032d99dde83bb049",
+      "answerable": false,
+      "margin": 16.139785170555115,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad24180d7d075001a428973",
+      "article": "943077f0507ddf71e79a6b07cdc9a1f452bab07502be36ba125a6f5250038012",
+      "answerable": false,
+      "margin": -1.4759759902954102,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5acfe6eb77cf76001a6863c9",
+      "article": "f3af36a65de39c652dab1c95753f77a67cddac67acf5f76f901980c9883b3597",
+      "answerable": false,
+      "margin": 10.046844571828842,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad4a682ba00c4001a268ecb",
+      "article": "ec224fa7e4440e486e59d6fca66baf79a84d0b392dce50e9bc90010f3a5a0501",
+      "answerable": false,
+      "margin": 6.74235987663269,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad3bd87604f3c001a3fef27",
+      "article": "06eabc30b60dc9ed813ce4c675c3193d976d6cabd95d23b032c21cf7434c0702",
+      "answerable": false,
+      "margin": 11.075117960572243,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a82294a31013a001a335273",
+      "article": "9afe59f447fe65f7c74a1e35280178d86ed2a110dec644c9032d99dde83bb049",
+      "answerable": false,
+      "margin": 11.672429025173187,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad50bb95b96ef001a10aab1",
+      "article": "2d59f8dd13aafd7bc42766de703e6dd4dc2933b802ed3ed743edac6631e4dc8c",
+      "answerable": false,
+      "margin": 5.2013832330703735,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad139b2645df0001a2d1292",
+      "article": "e3988183fe82ff55b61ad2c5a4d2de3f9eabcff56d3ff486405e1f96aed884b0",
+      "answerable": false,
+      "margin": 14.065160870552063,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad3bd87604f3c001a3fef24",
+      "article": "06eabc30b60dc9ed813ce4c675c3193d976d6cabd95d23b032c21cf7434c0702",
+      "answerable": false,
+      "margin": 10.82135996222496,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a2c30dabfd06b001a5aea2b",
+      "article": "3fea6c9dc1f6b58100fecc1d4054119abe7cf6ec70c2148e279cddc7866976dc",
+      "answerable": false,
+      "margin": 17.456641912460327,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad4a75aba00c4001a268eeb",
+      "article": "ec224fa7e4440e486e59d6fca66baf79a84d0b392dce50e9bc90010f3a5a0501",
+      "answerable": false,
+      "margin": 7.7755725383758545,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad02de177cf76001a686d16",
+      "article": "696e142c065cd7599718e137f780ecbe4029d6a956dbf4e731948f2ce45a3736",
+      "answerable": false,
+      "margin": 13.962142944335938,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a668d25f038b7001ab0bfb0",
+      "article": "4b006c8f1b964b395bee960dd1b635108aca3ff2bcf15494de8f392150c48eec",
+      "answerable": false,
+      "margin": 14.376204431056976,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad254a5d7d075001a428d25",
+      "article": "943077f0507ddf71e79a6b07cdc9a1f452bab07502be36ba125a6f5250038012",
+      "answerable": false,
+      "margin": 3.3200783729553223,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad2a901d7d075001a429e2c",
+      "article": "d21a06552bb13cd9390565f06257dd6164fda5333b25638e88f8a199652c25eb",
+      "answerable": false,
+      "margin": 4.260043621063232,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad40346604f3c001a3ffd73",
+      "article": "d4fc1d233c9b686d6e7b6913bf00f44d60ced57f4a581cb54c3e0faf908b1712",
+      "answerable": false,
+      "margin": 3.8293752670288086,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad50bb95b96ef001a10aaaf",
+      "article": "2d59f8dd13aafd7bc42766de703e6dd4dc2933b802ed3ed743edac6631e4dc8c",
+      "answerable": false,
+      "margin": -2.982724189758301,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad044f077cf76001a686f5b",
+      "article": "d27aeb9fb477cbb8ca94f67fd2b41abe952c751e656e48b48fbb4b1363b0eeec",
+      "answerable": false,
+      "margin": 4.147829055786133,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad0383677cf76001a686e3a",
+      "article": "696e142c065cd7599718e137f780ecbe4029d6a956dbf4e731948f2ce45a3736",
+      "answerable": false,
+      "margin": 1.9634456634521484,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad4ff375b96ef001a10a8d8",
+      "article": "2d59f8dd13aafd7bc42766de703e6dd4dc2933b802ed3ed743edac6631e4dc8c",
+      "answerable": false,
+      "margin": 11.702845335006714,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad1373b645df0001a2d11cd",
+      "article": "e3988183fe82ff55b61ad2c5a4d2de3f9eabcff56d3ff486405e1f96aed884b0",
+      "answerable": false,
+      "margin": 16.490023255348206,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a838a2ee60761001a2eb794",
+      "article": "42ef2ce366f07f0e800794948a24142c20a33d3330f7c731396e94b58a2f0ed8",
+      "answerable": false,
+      "margin": 8.722330570220947,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad4eb355b96ef001a10a650",
+      "article": "ec224fa7e4440e486e59d6fca66baf79a84d0b392dce50e9bc90010f3a5a0501",
+      "answerable": false,
+      "margin": 18.451517820358276,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad4f0675b96ef001a10a6e9",
+      "article": "ec224fa7e4440e486e59d6fca66baf79a84d0b392dce50e9bc90010f3a5a0501",
+      "answerable": false,
+      "margin": 6.052442789077759,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad560b85b96ef001a10ad1e",
+      "article": "c2d47d9f95109ab90d88ac97a1f87fd6398ad326fd9c801bc4e399e695e9fd58",
+      "answerable": false,
+      "margin": -7.830694198608398,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad26925d7d075001a4292c5",
+      "article": "cfda1755ffb11565e5b6b5081f92f40749fedd31fa578e8af78b89937f89a6a3",
+      "answerable": false,
+      "margin": 8.906257629394531,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad3ffef604f3c001a3ffcb1",
+      "article": "d4fc1d233c9b686d6e7b6913bf00f44d60ced57f4a581cb54c3e0faf908b1712",
+      "answerable": false,
+      "margin": 0.7484731674194336,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a82025a31013a001a3350b5",
+      "article": "9afe59f447fe65f7c74a1e35280178d86ed2a110dec644c9032d99dde83bb049",
+      "answerable": false,
+      "margin": 9.916581988334656,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad27a80d7d075001a4295fd",
+      "article": "cfda1755ffb11565e5b6b5081f92f40749fedd31fa578e8af78b89937f89a6a3",
+      "answerable": false,
+      "margin": 13.927771210670471,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a67a2c7f038b7001ab0c3a2",
+      "article": "118e7421e0433a4b50f9b6384926e485ba192dd9078d858797f0af3d8e0c9c32",
+      "answerable": false,
+      "margin": 5.416638374328613,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a550c52134fea001a0e1858",
+      "article": "4b006c8f1b964b395bee960dd1b635108aca3ff2bcf15494de8f392150c48eec",
+      "answerable": false,
+      "margin": -3.8993186950683594,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a678dcef038b7001ab0c2be",
+      "article": "118e7421e0433a4b50f9b6384926e485ba192dd9078d858797f0af3d8e0c9c32",
+      "answerable": false,
+      "margin": 14.56637966632843,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a67e5278476ee001a58a764",
+      "article": "118e7421e0433a4b50f9b6384926e485ba192dd9078d858797f0af3d8e0c9c32",
+      "answerable": false,
+      "margin": 12.430450022220612,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad24600d7d075001a428ac8",
+      "article": "af0c01d88958e12e2611065d10855bc8ed353385d202753224e5b2d368650d7e",
+      "answerable": false,
+      "margin": 20.29714012145996,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad03f8077cf76001a686ee7",
+      "article": "4debe4b254353e26496b2d369e30810306d8e1744dd19aa5026dc18feb7fa2e7",
+      "answerable": false,
+      "margin": 17.2845196723938,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad54a375b96ef001a10ac4a",
+      "article": "c2d47d9f95109ab90d88ac97a1f87fd6398ad326fd9c801bc4e399e695e9fd58",
+      "answerable": false,
+      "margin": -10.766785085201263,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad26acad7d075001a42932b",
+      "article": "af0c01d88958e12e2611065d10855bc8ed353385d202753224e5b2d368650d7e",
+      "answerable": false,
+      "margin": 13.202666521072388,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad54e7c5b96ef001a10ac7a",
+      "article": "c2d47d9f95109ab90d88ac97a1f87fd6398ad326fd9c801bc4e399e695e9fd58",
+      "answerable": false,
+      "margin": 11.78419405221939,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad26fafd7d075001a42942e",
+      "article": "d21a06552bb13cd9390565f06257dd6164fda5333b25638e88f8a199652c25eb",
+      "answerable": false,
+      "margin": -3.3718676567077637,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad4fe635b96ef001a10a8b9",
+      "article": "2d59f8dd13aafd7bc42766de703e6dd4dc2933b802ed3ed743edac6631e4dc8c",
+      "answerable": false,
+      "margin": -2.7857062816619873,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad02e8277cf76001a686d50",
+      "article": "696e142c065cd7599718e137f780ecbe4029d6a956dbf4e731948f2ce45a3736",
+      "answerable": false,
+      "margin": 12.41858720779419,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a7b34fa21c2de001afe9dc6",
+      "article": "35ac8b61dc5764fb151060840373dd026a5a201fb84233a6567827947d6caf3a",
+      "answerable": false,
+      "margin": 1.5903794765472412,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad4f3a25b96ef001a10a758",
+      "article": "ec224fa7e4440e486e59d6fca66baf79a84d0b392dce50e9bc90010f3a5a0501",
+      "answerable": false,
+      "margin": 10.84766435623169,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad0206677cf76001a686afc",
+      "article": "d27aeb9fb477cbb8ca94f67fd2b41abe952c751e656e48b48fbb4b1363b0eeec",
+      "answerable": false,
+      "margin": 2.6840343475341797,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5acfe99177cf76001a686458",
+      "article": "f3af36a65de39c652dab1c95753f77a67cddac67acf5f76f901980c9883b3597",
+      "answerable": false,
+      "margin": 8.706945955753326,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad28ea7d7d075001a429a51",
+      "article": "d21a06552bb13cd9390565f06257dd6164fda5333b25638e88f8a199652c25eb",
+      "answerable": false,
+      "margin": 14.891425013542175,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a81f28431013a001a334fb2",
+      "article": "9afe59f447fe65f7c74a1e35280178d86ed2a110dec644c9032d99dde83bb049",
+      "answerable": false,
+      "margin": 13.577485702931881,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a7b485921c2de001afe9e53",
+      "article": "35ac8b61dc5764fb151060840373dd026a5a201fb84233a6567827947d6caf3a",
+      "answerable": false,
+      "margin": 1.5051672458648682,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad3a38c604f3c001a3fea67",
+      "article": "06eabc30b60dc9ed813ce4c675c3193d976d6cabd95d23b032c21cf7434c0702",
+      "answerable": false,
+      "margin": 18.630507469177246,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad26105d7d075001a428ff5",
+      "article": "943077f0507ddf71e79a6b07cdc9a1f452bab07502be36ba125a6f5250038012",
+      "answerable": false,
+      "margin": -1.49617338180542,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a2c14b4bfd06b001a5ae9d7",
+      "article": "3fea6c9dc1f6b58100fecc1d4054119abe7cf6ec70c2148e279cddc7866976dc",
+      "answerable": false,
+      "margin": 18.724355459213257,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad4d9be5b96ef001a10a3b1",
+      "article": "2d59f8dd13aafd7bc42766de703e6dd4dc2933b802ed3ed743edac6631e4dc8c",
+      "answerable": false,
+      "margin": 11.741431474685669,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad289c2d7d075001a42999e",
+      "article": "cfda1755ffb11565e5b6b5081f92f40749fedd31fa578e8af78b89937f89a6a3",
+      "answerable": false,
+      "margin": 14.663178324699402,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a7b070121c2de001afe9cee",
+      "article": "35ac8b61dc5764fb151060840373dd026a5a201fb84233a6567827947d6caf3a",
+      "answerable": false,
+      "margin": -4.56830620765686,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad3ae4f604f3c001a3fec4b",
+      "article": "06eabc30b60dc9ed813ce4c675c3193d976d6cabd95d23b032c21cf7434c0702",
+      "answerable": false,
+      "margin": 10.015519924461842,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a82432131013a001a33536e",
+      "article": "9afe59f447fe65f7c74a1e35280178d86ed2a110dec644c9032d99dde83bb049",
+      "answerable": false,
+      "margin": 19.59578537940979,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad0410977cf76001a686efe",
+      "article": "d27aeb9fb477cbb8ca94f67fd2b41abe952c751e656e48b48fbb4b1363b0eeec",
+      "answerable": false,
+      "margin": 5.693845272064209,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad25af2d7d075001a428e56",
+      "article": "6ac84eda6c124da20c2bbfa90ed62c662d933246e56afc1f582daa791efa82b6",
+      "answerable": false,
+      "margin": 5.68598484992981,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad405f0604f3c001a3ffe31",
+      "article": "d4fc1d233c9b686d6e7b6913bf00f44d60ced57f4a581cb54c3e0faf908b1712",
+      "answerable": false,
+      "margin": -1.6074891090393066,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad275ccd7d075001a429511",
+      "article": "af0c01d88958e12e2611065d10855bc8ed353385d202753224e5b2d368650d7e",
+      "answerable": false,
+      "margin": -10.544122159481049,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad4dd325b96ef001a10a4ac",
+      "article": "ec224fa7e4440e486e59d6fca66baf79a84d0b392dce50e9bc90010f3a5a0501",
+      "answerable": false,
+      "margin": 12.49589128792286,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad40a41604f3c001a3fff8d",
+      "article": "d4fc1d233c9b686d6e7b6913bf00f44d60ced57f4a581cb54c3e0faf908b1712",
+      "answerable": false,
+      "margin": -9.462503552436829,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a669d5cf038b7001ab0c060",
+      "article": "4b006c8f1b964b395bee960dd1b635108aca3ff2bcf15494de8f392150c48eec",
+      "answerable": false,
+      "margin": 18.663991451263428,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a55167b134fea001a0e1900",
+      "article": "4b006c8f1b964b395bee960dd1b635108aca3ff2bcf15494de8f392150c48eec",
+      "answerable": false,
+      "margin": -12.651833325624466,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad140ab645df0001a2d13cb",
+      "article": "e3988183fe82ff55b61ad2c5a4d2de3f9eabcff56d3ff486405e1f96aed884b0",
+      "answerable": false,
+      "margin": 10.287787854671478,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad24d2ad7d075001a428c1e",
+      "article": "af0c01d88958e12e2611065d10855bc8ed353385d202753224e5b2d368650d7e",
+      "answerable": false,
+      "margin": 2.036391496658325,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad0178577cf76001a68698c",
+      "article": "d27aeb9fb477cbb8ca94f67fd2b41abe952c751e656e48b48fbb4b1363b0eeec",
+      "answerable": false,
+      "margin": -2.9615402221679688,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad56ef05b96ef001a10aeab",
+      "article": "c2d47d9f95109ab90d88ac97a1f87fd6398ad326fd9c801bc4e399e695e9fd58",
+      "answerable": false,
+      "margin": 14.827760457992554,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad286b4d7d075001a4298f8",
+      "article": "d21a06552bb13cd9390565f06257dd6164fda5333b25638e88f8a199652c25eb",
+      "answerable": false,
+      "margin": 4.5886640548706055,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a7b054521c2de001afe9ccf",
+      "article": "35ac8b61dc5764fb151060840373dd026a5a201fb84233a6567827947d6caf3a",
+      "answerable": false,
+      "margin": 17.818683624267578,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad26420d7d075001a429134",
+      "article": "6ac84eda6c124da20c2bbfa90ed62c662d933246e56afc1f582daa791efa82b6",
+      "answerable": false,
+      "margin": 13.507229834794998,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad4e56d5b96ef001a10a59c",
+      "article": "ec224fa7e4440e486e59d6fca66baf79a84d0b392dce50e9bc90010f3a5a0501",
+      "answerable": false,
+      "margin": -6.567747116088867,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5acfee4777cf76001a68655f",
+      "article": "f3af36a65de39c652dab1c95753f77a67cddac67acf5f76f901980c9883b3597",
+      "answerable": false,
+      "margin": 7.451770782470703,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a55157f134fea001a0e18ed",
+      "article": "4b006c8f1b964b395bee960dd1b635108aca3ff2bcf15494de8f392150c48eec",
+      "answerable": false,
+      "margin": 9.576951786875725,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad13ef3645df0001a2d138f",
+      "article": "e3988183fe82ff55b61ad2c5a4d2de3f9eabcff56d3ff486405e1f96aed884b0",
+      "answerable": false,
+      "margin": 18.23075532913208,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad25f29d7d075001a428f61",
+      "article": "af0c01d88958e12e2611065d10855bc8ed353385d202753224e5b2d368650d7e",
+      "answerable": false,
+      "margin": -4.305757999420166,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad4f7235b96ef001a10a7df",
+      "article": "2d59f8dd13aafd7bc42766de703e6dd4dc2933b802ed3ed743edac6631e4dc8c",
+      "answerable": false,
+      "margin": -5.557482361793518,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad408aa604f3c001a3ffeff",
+      "article": "d4fc1d233c9b686d6e7b6913bf00f44d60ced57f4a581cb54c3e0faf908b1712",
+      "answerable": false,
+      "margin": 17.934021830558777,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a550c52134fea001a0e185a",
+      "article": "4b006c8f1b964b395bee960dd1b635108aca3ff2bcf15494de8f392150c48eec",
+      "answerable": false,
+      "margin": 7.300922632217407,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a7b054521c2de001afe9cd2",
+      "article": "35ac8b61dc5764fb151060840373dd026a5a201fb84233a6567827947d6caf3a",
+      "answerable": false,
+      "margin": -12.199401438236237,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a55114d134fea001a0e18c3",
+      "article": "4b006c8f1b964b395bee960dd1b635108aca3ff2bcf15494de8f392150c48eec",
+      "answerable": false,
+      "margin": 4.428866863250732,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad297dbd7d075001a429b2b",
+      "article": "d21a06552bb13cd9390565f06257dd6164fda5333b25638e88f8a199652c25eb",
+      "answerable": false,
+      "margin": 14.242254346609116,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad40346604f3c001a3ffd74",
+      "article": "d4fc1d233c9b686d6e7b6913bf00f44d60ced57f4a581cb54c3e0faf908b1712",
+      "answerable": false,
+      "margin": 9.691465318202972,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5acfedc577cf76001a68654c",
+      "article": "f3af36a65de39c652dab1c95753f77a67cddac67acf5f76f901980c9883b3597",
+      "answerable": false,
+      "margin": 10.630564168095589,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5a2c382dbfd06b001a5aea73",
+      "article": "3fea6c9dc1f6b58100fecc1d4054119abe7cf6ec70c2148e279cddc7866976dc",
+      "answerable": false,
+      "margin": 18.743793487548828,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5ad2a71ad7d075001a429e05",
+      "article": "d21a06552bb13cd9390565f06257dd6164fda5333b25638e88f8a199652c25eb",
+      "answerable": false,
+      "margin": 9.500599384307861,
+      "em": 0,
+      "f1": 0
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "frozen_at": "2026-12-07T09:00:57.540171+08:00",
+  "scope": "reuse256 frozen development logits;fresh8smoke;no selection or confirmation inference",
+  "primary": "null=start[0]+end[0]; best=context ordered length<=30 maximum; margin=null-best",
+  "analyses": [
+    "group medians and min/max",
+    "pairwise rank AUC with ties=0.5",
+    "fixed zero-margin descriptive confusion; no threshold search",
+    "add +5 to all start and end logits: raw null+10, margin invariant"
+  ],
+  "seed": 142,
+  "inputs": {
+    "formal.json": "aaff1cc19a7236de5ded48a1b181a4976191989a447f6812fa046c288d5c587d",
+    "answerable_formal.json": "88c423a8ab6003ea20bb424dc453f1182c7f8ec948e49bbb45a1d8c9bee26a65",
+    "pools.json": "15aefccf2a356821d60793a3eddeb0b283328e7a1ede11ade4d8e2900aa9baf9",
+    "selected.json": "fa43979997167a646c07280d3d6fc982507fa55c578941e7a282e0f3915b5bd4"
+  },
+  "budget": "CPU1800s/6GB;no training",
+  "semantic_review": "no new labels; official labels only"
+}
