@@ -1,0 +1,1360 @@
+{
+  "data": [
+    {
+      "paragraphs": [
+        {
+          "qas": [
+            {
+              "id": "570d418dfed7b91900d45dbe",
+              "answers": [
+                {
+                  "text": "12",
+                  "answer_start": 82
+                },
+                {
+                  "text": "12",
+                  "answer_start": 82
+                },
+                {
+                  "text": "12",
+                  "answer_start": 82
+                }
+              ]
+            },
+            {
+              "id": "57283adcff5b5019007d9f94",
+              "answers": [
+                {
+                  "text": "the extinction of the dinosaurs and the wetter climate",
+                  "answer_start": 53
+                },
+                {
+                  "text": "extinction of the dinosaurs and the wetter climate",
+                  "answer_start": 57
+                },
+                {
+                  "text": "extinction of the dinosaurs",
+                  "answer_start": 57
+                }
+              ]
+            },
+            {
+              "id": "57115e532419e314009555b3",
+              "answers": [
+                {
+                  "text": "road engines",
+                  "answer_start": 65
+                },
+                {
+                  "text": "road engines",
+                  "answer_start": 65
+                },
+                {
+                  "text": "road engines",
+                  "answer_start": 65
+                }
+              ]
+            },
+            {
+              "id": "570d50a5fed7b91900d45e7e",
+              "answers": [
+                {
+                  "text": "17%",
+                  "answer_start": 82
+                },
+                {
+                  "text": "17%",
+                  "answer_start": 82
+                },
+                {
+                  "text": "17%",
+                  "answer_start": 82
+                }
+              ]
+            },
+            {
+              "id": "571127a5a58dae1900cd6cc6",
+              "answers": [
+                {
+                  "text": "Abercynon",
+                  "answer_start": 309
+                },
+                {
+                  "text": "Abercynon in south Wales",
+                  "answer_start": 309
+                },
+                {
+                  "text": "Abercynon",
+                  "answer_start": 309
+                }
+              ]
+            },
+            {
+              "id": "57274046dd62a815002e9a14",
+              "answers": [
+                {
+                  "text": "the owner of the property",
+                  "answer_start": 234
+                },
+                {
+                  "text": "the owner",
+                  "answer_start": 234
+                },
+                {
+                  "text": "owner of the property",
+                  "answer_start": 238
+                }
+              ]
+            },
+            {
+              "id": "5726ea985951b619008f8265",
+              "answers": [
+                {
+                  "text": "employ consultant pharmacists and/or provide consulting services",
+                  "answer_start": 767
+                },
+                {
+                  "text": "employ consultant pharmacists",
+                  "answer_start": 767
+                },
+                {
+                  "text": "employ consultant pharmacists and/or provide consulting services",
+                  "answer_start": 767
+                }
+              ]
+            },
+            {
+              "id": "5726dcbddd62a815002e9321",
+              "answers": [
+                {
+                  "text": "the Taihō Code (701) and re-stated in the Yōrō Code (718)",
+                  "answer_start": 239
+                },
+                {
+                  "text": "Taihō Code (701) and re-stated in the Yōrō Code",
+                  "answer_start": 243
+                },
+                {
+                  "text": "Taihō Code (701) and re-stated in the Yōrō Code",
+                  "answer_start": 243
+                }
+              ]
+            },
+            {
+              "id": "5729517d6aef051400154cc9",
+              "answers": [
+                {
+                  "text": "significant new evidence or events that change our understanding of climate science",
+                  "answer_start": 311
+                },
+                {
+                  "text": "significant new evidence or events that change our understanding",
+                  "answer_start": 311
+                },
+                {
+                  "text": "significant new evidence or events that change our understanding of climate science",
+                  "answer_start": 311
+                }
+              ]
+            },
+            {
+              "id": "5726ef73f1498d1400e8f060",
+              "answers": [
+                {
+                  "text": "to ensure that the prescription is valid",
+                  "answer_start": 774
+                },
+                {
+                  "text": "ensure that the prescription is valid",
+                  "answer_start": 777
+                },
+                {
+                  "text": "The filling pharmacy has a corresponding responsibility to ensure that the prescription is valid",
+                  "answer_start": 718
+                }
+              ]
+            },
+            {
+              "id": "5711607f2419e314009555d0",
+              "answers": [
+                {
+                  "text": "Advanced Steam",
+                  "answer_start": 581
+                },
+                {
+                  "text": "Advanced Steam movement",
+                  "answer_start": 581
+                },
+                {
+                  "text": "cogeneration processes",
+                  "answer_start": 506
+                },
+                {
+                  "text": "Advanced Steam movement",
+                  "answer_start": 581
+                }
+              ]
+            },
+            {
+              "id": "572756fe708984140094dc74",
+              "answers": [
+                {
+                  "text": "Proper safety equipment such as harnesses and guardrails and procedures such as securing ladders and inspecting scaffolding",
+                  "answer_start": 419
+                },
+                {
+                  "text": "Proper safety equipment",
+                  "answer_start": 419
+                },
+                {
+                  "text": "Proper safety equipment",
+                  "answer_start": 419
+                }
+              ]
+            },
+            {
+              "id": "570d2417fed7b91900d45c3e",
+              "answers": [
+                {
+                  "text": "second",
+                  "answer_start": 266
+                },
+                {
+                  "text": "second",
+                  "answer_start": 266
+                },
+                {
+                  "text": "second",
+                  "answer_start": 266
+                }
+              ]
+            },
+            {
+              "id": "5725c071271a42140099d128",
+              "answers": [
+                {
+                  "text": "Water on the eastern side flowed toward the Atlantic,",
+                  "answer_start": 139
+                },
+                {
+                  "text": "toward the Atlantic",
+                  "answer_start": 172
+                },
+                {
+                  "text": "toward the Atlantic",
+                  "answer_start": 172
+                }
+              ]
+            },
+            {
+              "id": "5726d8bd708984140094d35d",
+              "answers": [
+                {
+                  "text": "sorcery or even poison",
+                  "answer_start": 163
+                },
+                {
+                  "text": "sorcery or even poison",
+                  "answer_start": 163
+                },
+                {
+                  "text": "sorcery",
+                  "answer_start": 163
+                },
+                {
+                  "text": "sorcery",
+                  "answer_start": 163
+                }
+              ]
+            },
+            {
+              "id": "572a005f1d046914007796b7",
+              "answers": [
+                {
+                  "text": "soy farmers",
+                  "answer_start": 13
+                },
+                {
+                  "text": "soy",
+                  "answer_start": 13
+                },
+                {
+                  "text": "soy",
+                  "answer_start": 13
+                }
+              ]
+            },
+            {
+              "id": "572a0bebaf94a219006aa771",
+              "answers": [
+                {
+                  "text": "three epicenters",
+                  "answer_start": 284
+                },
+                {
+                  "text": "three epicenters",
+                  "answer_start": 284
+                },
+                {
+                  "text": "three",
+                  "answer_start": 284
+                }
+              ]
+            },
+            {
+              "id": "572821274b864d1900164514",
+              "answers": [
+                {
+                  "text": "its distinctive flared base",
+                  "answer_start": 258
+                },
+                {
+                  "text": "distinctive flared base",
+                  "answer_start": 262
+                },
+                {
+                  "text": "distinctive flared base",
+                  "answer_start": 262
+                }
+              ]
+            },
+            {
+              "id": "5729e6313f37b319004785a9",
+              "answers": [
+                {
+                  "text": "the mid-Eocene",
+                  "answer_start": 7
+                },
+                {
+                  "text": "the mid-Eocene",
+                  "answer_start": 7
+                },
+                {
+                  "text": "mid-Eocene",
+                  "answer_start": 11
+                }
+              ]
+            },
+            {
+              "id": "572847dd4b864d19001648bf",
+              "answers": [
+                {
+                  "text": "Amazonia: Man and Culture in a Counterfeit Paradise",
+                  "answer_start": 277
+                },
+                {
+                  "text": "Amazonia: Man and Culture in a Counterfeit Paradise",
+                  "answer_start": 277
+                },
+                {
+                  "text": "Amazonia: Man and Culture in a Counterfeit Paradise",
+                  "answer_start": 277
+                }
+              ]
+            },
+            {
+              "id": "57113ba6b654c5140001fc21",
+              "answers": [
+                {
+                  "text": "steam escapes",
+                  "answer_start": 193
+                },
+                {
+                  "text": "steam escapes,",
+                  "answer_start": 193
+                },
+                {
+                  "text": "the steam escapes",
+                  "answer_start": 189
+                }
+              ]
+            },
+            {
+              "id": "570d35b7b3d812140066d551",
+              "answers": [
+                {
+                  "text": "helmeted honeyeater",
+                  "answer_start": 845
+                },
+                {
+                  "text": "the helmeted honeyeater",
+                  "answer_start": 841
+                },
+                {
+                  "text": "helmeted honeyeater",
+                  "answer_start": 845
+                }
+              ]
+            },
+            {
+              "id": "57280e1aff5b5019007d9bf0",
+              "answers": [
+                {
+                  "text": "Ossachite",
+                  "answer_start": 668
+                },
+                {
+                  "text": "Ossachite",
+                  "answer_start": 668
+                },
+                {
+                  "text": "Ossachite",
+                  "answer_start": 668
+                }
+              ]
+            },
+            {
+              "id": "57281940ff5b5019007d9d45",
+              "answers": [
+                {
+                  "text": "silent film",
+                  "answer_start": 189
+                },
+                {
+                  "text": "silent film",
+                  "answer_start": 189
+                },
+                {
+                  "text": "silent",
+                  "answer_start": 189
+                }
+              ]
+            },
+            {
+              "id": "570d30fdfed7b91900d45ce6",
+              "answers": [
+                {
+                  "text": "48.8 °C",
+                  "answer_start": 387
+                },
+                {
+                  "text": "48.8 °C",
+                  "answer_start": 387
+                },
+                {
+                  "text": "48.8 °C (119.8 °F)",
+                  "answer_start": 387
+                }
+              ]
+            },
+            {
+              "id": "57293d116aef051400154bcb",
+              "answers": [
+                {
+                  "text": "model results, reports from government agencies and non-governmental organizations, and industry journals",
+                  "answer_start": 439
+                },
+                {
+                  "text": "model results",
+                  "answer_start": 439
+                },
+                {
+                  "text": "model results, reports from government agencies and non-governmental organizations, and industry journals",
+                  "answer_start": 439
+                }
+              ]
+            },
+            {
+              "id": "5726f7715951b619008f838d",
+              "answers": [
+                {
+                  "text": "the high risk of a conflict of interest and/or the avoidance of absolute powers",
+                  "answer_start": 36
+                },
+                {
+                  "text": "high risk of a conflict of interest",
+                  "answer_start": 40
+                },
+                {
+                  "text": "high risk of a conflict of interest and/or the avoidance of absolute powers",
+                  "answer_start": 40
+                }
+              ]
+            },
+            {
+              "id": "572949306aef051400154c6a",
+              "answers": [
+                {
+                  "text": "50–140 cm",
+                  "answer_start": 409
+                },
+                {
+                  "text": "9–88 cm",
+                  "answer_start": 478
+                },
+                {
+                  "text": "0.5–1.4 m [50–140 cm]",
+                  "answer_start": 398
+                }
+              ]
+            },
+            {
+              "id": "5726da89dd62a815002e92b6",
+              "answers": [
+                {
+                  "text": "manage the pharmacy department and specialised areas in pharmacy practice",
+                  "answer_start": 342
+                },
+                {
+                  "text": "manage the pharmacy department and specialised areas",
+                  "answer_start": 342
+                },
+                {
+                  "text": "manage the pharmacy department",
+                  "answer_start": 342
+                }
+              ]
+            },
+            {
+              "id": "5726f7715951b619008f8391",
+              "answers": [
+                {
+                  "text": "exaggerating their seriousness",
+                  "answer_start": 227
+                },
+                {
+                  "text": "avoiding the unnecessary use of medication that may have side-effects",
+                  "answer_start": 433
+                },
+                {
+                  "text": "because he or she can then sell more medications to the patient",
+                  "answer_start": 259
+                }
+              ]
+            },
+            {
+              "id": "5726f868dd62a815002e9687",
+              "answers": [
+                {
+                  "text": "thorough analysis of all medication (prescription, non-prescription, and herbals) currently being taken by an individual",
+                  "answer_start": 389
+                },
+                {
+                  "text": "thorough analysis of all medication (prescription, non-prescription, and herbals) currently being taken by an individual.",
+                  "answer_start": 389
+                },
+                {
+                  "text": "the thorough analysis of all medication (prescription, non-prescription, and herbals) currently being taken by an individual",
+                  "answer_start": 385
+                }
+              ]
+            },
+            {
+              "id": "572a07c11d046914007796d5",
+              "answers": [
+                {
+                  "text": "remote sensing",
+                  "answer_start": 11
+                },
+                {
+                  "text": "remote sensing",
+                  "answer_start": 11
+                },
+                {
+                  "text": "remote sensing",
+                  "answer_start": 11
+                }
+              ]
+            },
+            {
+              "id": "57293f8a6aef051400154be1",
+              "answers": [
+                {
+                  "text": "requested by governments",
+                  "answer_start": 514
+                },
+                {
+                  "text": "requested by governments",
+                  "answer_start": 514
+                },
+                {
+                  "text": "requested by governments.",
+                  "answer_start": 514
+                }
+              ]
+            },
+            {
+              "id": "5725cf3238643c19005acd63",
+              "answers": [
+                {
+                  "text": "agriculture and silviculture",
+                  "answer_start": 199
+                },
+                {
+                  "text": "allowed agriculture and silviculture",
+                  "answer_start": 191
+                },
+                {
+                  "text": "agriculture and silviculture",
+                  "answer_start": 199
+                }
+              ]
+            },
+            {
+              "id": "5726eb4b5951b619008f826c",
+              "answers": [
+                {
+                  "text": "brick-and-mortar community pharmacies that serve consumers online and those that walk in their door",
+                  "answer_start": 213
+                },
+                {
+                  "text": "brick-and-mortar community pharmacies",
+                  "answer_start": 213
+                },
+                {
+                  "text": "brick-and-mortar community pharmacies",
+                  "answer_start": 213
+                }
+              ]
+            },
+            {
+              "id": "572a0bfaaf94a219006aa77c",
+              "answers": [
+                {
+                  "text": "open forest and grassland",
+                  "answer_start": 611
+                },
+                {
+                  "text": "open forest and grassland",
+                  "answer_start": 611
+                },
+                {
+                  "text": "open forest and grassland",
+                  "answer_start": 611
+                }
+              ]
+            },
+            {
+              "id": "571161092419e314009555d8",
+              "answers": [
+                {
+                  "text": "cylinders and valve gear",
+                  "answer_start": 112
+                },
+                {
+                  "text": "cylinders and valve gear",
+                  "answer_start": 112
+                },
+                {
+                  "text": "cylinders and valve gear",
+                  "answer_start": 112
+                }
+              ]
+            },
+            {
+              "id": "5729ef266aef05140015511d",
+              "answers": [
+                {
+                  "text": "agriculture and silviculture",
+                  "answer_start": 199
+                },
+                {
+                  "text": "agriculture and silviculture",
+                  "answer_start": 199
+                },
+                {
+                  "text": "agriculture and silviculture",
+                  "answer_start": 199
+                }
+              ]
+            },
+            {
+              "id": "5725cbb289a1e219009abed3",
+              "answers": [
+                {
+                  "text": "1540s",
+                  "answer_start": 317
+                },
+                {
+                  "text": "1540s",
+                  "answer_start": 317
+                },
+                {
+                  "text": "1540s",
+                  "answer_start": 317
+                }
+              ]
+            },
+            {
+              "id": "57293b843f37b31900478135",
+              "answers": [
+                {
+                  "text": "greenhouse gas concentrations in the atmosphere",
+                  "answer_start": 716
+                },
+                {
+                  "text": "greenhouse gas concentrations in the atmosphere",
+                  "answer_start": 716
+                },
+                {
+                  "text": "stabilize greenhouse gas concentrations in the atmosphere",
+                  "answer_start": 706
+                }
+              ]
+            },
+            {
+              "id": "572a020f6aef05140015519c",
+              "answers": [
+                {
+                  "text": "1.1 × 1011 metric tonnes",
+                  "answer_start": 378
+                },
+                {
+                  "text": "1.1 × 1011",
+                  "answer_start": 378
+                },
+                {
+                  "text": "1.1 × 1011",
+                  "answer_start": 378
+                }
+              ]
+            },
+            {
+              "id": "572a03a06aef0514001551ad",
+              "answers": [
+                {
+                  "text": "though the 21st century",
+                  "answer_start": 546
+                },
+                {
+                  "text": "though the 21st century",
+                  "answer_start": 546
+                },
+                {
+                  "text": "though the 21st century",
+                  "answer_start": 546
+                }
+              ]
+            },
+            {
+              "id": "57273cca708984140094db37",
+              "answers": [
+                {
+                  "text": "Those involved with the design and execution of the infrastructure",
+                  "answer_start": 293
+                },
+                {
+                  "text": "Those involved with the design and execution of the infrastructure",
+                  "answer_start": 293
+                },
+                {
+                  "text": "Those involved with the design and execution of the infrastructure in question",
+                  "answer_start": 293
+                }
+              ]
+            },
+            {
+              "id": "5725b81b271a42140099d09b",
+              "answers": [
+                {
+                  "text": "The Amazon represents over half of the planet's remaining rainforests",
+                  "answer_start": 822
+                },
+                {
+                  "text": "over half",
+                  "answer_start": 844
+                }
+              ]
+            },
+            {
+              "id": "572a09abaf94a219006aa75f",
+              "answers": [
+                {
+                  "text": "Synthetic aperture radar (SAR)",
+                  "answer_start": 504
+                },
+                {
+                  "text": "Synthetic aperture",
+                  "answer_start": 504
+                },
+                {
+                  "text": "Synthetic aperture radar",
+                  "answer_start": 504
+                }
+              ]
+            },
+            {
+              "id": "572a0bfaaf94a219006aa77d",
+              "answers": [
+                {
+                  "text": "data sampling is biased away from the center of the Amazon basin",
+                  "answer_start": 894
+                },
+                {
+                  "text": "practical limitations of working in the rainforest mean that data sampling is biased away from the center of the Amazon basin",
+                  "answer_start": 833
+                },
+                {
+                  "text": "practical limitations of working in the rainforest",
+                  "answer_start": 833
+                }
+              ]
+            },
+            {
+              "id": "57293d6d1d046914007791ba",
+              "answers": [
+                {
+                  "text": "The coordinating lead authors",
+                  "answer_start": 239
+                },
+                {
+                  "text": "coordinating lead authors",
+                  "answer_start": 243
+                },
+                {
+                  "text": "coordinating lead authors",
+                  "answer_start": 243
+                }
+              ]
+            },
+            {
+              "id": "570d50a5fed7b91900d45e80",
+              "answers": [
+                {
+                  "text": "136,000 square kilometres",
+                  "answer_start": 233
+                },
+                {
+                  "text": "136,000 square kilometres",
+                  "answer_start": 233
+                },
+                {
+                  "text": "136,000 square kilometres",
+                  "answer_start": 233
+                }
+              ]
+            },
+            {
+              "id": "572a005f1d046914007796bb",
+              "answers": [
+                {
+                  "text": "deforestation has declined",
+                  "answer_start": 442
+                },
+                {
+                  "text": "declined significantly",
+                  "answer_start": 460
+                },
+                {
+                  "text": "declined significantly",
+                  "answer_start": 460
+                }
+              ]
+            },
+            {
+              "id": "57114e8d50c2381900b54a5c",
+              "answers": [
+                {
+                  "text": "565",
+                  "answer_start": 274
+                },
+                {
+                  "text": "565 °C",
+                  "answer_start": 274
+                },
+                {
+                  "text": "565 °C",
+                  "answer_start": 274
+                }
+              ]
+            },
+            {
+              "id": "5725b81b271a42140099d097",
+              "answers": [
+                {
+                  "text": "also known in English as Amazonia or the Amazon Jungle,",
+                  "answer_start": 176
+                },
+                {
+                  "text": "Amazonia or the Amazon Jungle",
+                  "answer_start": 201
+                },
+                {
+                  "text": "Amazonia",
+                  "answer_start": 201
+                }
+              ]
+            },
+            {
+              "id": "570d35b7b3d812140066d550",
+              "answers": [
+                {
+                  "text": "river systems",
+                  "answer_start": 393
+                },
+                {
+                  "text": "river systems",
+                  "answer_start": 393
+                },
+                {
+                  "text": "river systems",
+                  "answer_start": 393
+                }
+              ]
+            },
+            {
+              "id": "57283adcff5b5019007d9f95",
+              "answers": [
+                {
+                  "text": "45",
+                  "answer_start": 241
+                },
+                {
+                  "text": "45°",
+                  "answer_start": 241
+                },
+                {
+                  "text": "45°",
+                  "answer_start": 241
+                }
+              ]
+            },
+            {
+              "id": "57281d494b864d19001644bf",
+              "answers": [
+                {
+                  "text": "11",
+                  "answer_start": 202
+                },
+                {
+                  "text": "11",
+                  "answer_start": 202
+                },
+                {
+                  "text": "11",
+                  "answer_start": 202
+                }
+              ]
+            },
+            {
+              "id": "57293ca73f37b3190047815c",
+              "answers": [
+                {
+                  "text": "the United Nations Environment Programme (UNEP) and the World Meteorological Organization (WMO)",
+                  "answer_start": 78
+                },
+                {
+                  "text": "United Nations Environment Programme (UNEP) and the World Meteorological Organization (WMO)",
+                  "answer_start": 82
+                },
+                {
+                  "text": "the United Nations Environment Programme (UNEP) and the World Meteorological Organization (WMO),",
+                  "answer_start": 78
+                }
+              ]
+            },
+            {
+              "id": "57293ca73f37b3190047815f",
+              "answers": [
+                {
+                  "text": "the Financial Regulations and Rules of the WMO",
+                  "answer_start": 586
+                },
+                {
+                  "text": "Financial Regulations and Rules of the WMO",
+                  "answer_start": 590
+                },
+                {
+                  "text": "Financial Regulations and Rules of the WMO",
+                  "answer_start": 590
+                }
+              ]
+            },
+            {
+              "id": "5726f635dd62a815002e9657",
+              "answers": [
+                {
+                  "text": "Austria",
+                  "answer_start": 435
+                },
+                {
+                  "text": "Austria",
+                  "answer_start": 435
+                },
+                {
+                  "text": "Austria",
+                  "answer_start": 435
+                }
+              ]
+            },
+            {
+              "id": "572945b11d04691400779231",
+              "answers": [
+                {
+                  "text": "actual temperature rise was near the top end of the range given",
+                  "answer_start": 369
+                },
+                {
+                  "text": "temperature rise was near the top end of the range given",
+                  "answer_start": 376
+                },
+                {
+                  "text": "near the top end of the range given by IPCC's 2001 projection",
+                  "answer_start": 397
+                }
+              ]
+            },
+            {
+              "id": "5711648850c2381900b54ac6",
+              "answers": [
+                {
+                  "text": "1500 °C",
+                  "answer_start": 532
+                },
+                {
+                  "text": "1500 °C",
+                  "answer_start": 532
+                },
+                {
+                  "text": "1500 °C",
+                  "answer_start": 532
+                }
+              ]
+            },
+            {
+              "id": "571144d1a58dae1900cd6d71",
+              "answers": [
+                {
+                  "text": "electric",
+                  "answer_start": 475
+                },
+                {
+                  "text": "electric heating element",
+                  "answer_start": 475
+                },
+                {
+                  "text": "electric",
+                  "answer_start": 475
+                }
+              ]
+            },
+            {
+              "id": "57274e0d708984140094dbe8",
+              "answers": [
+                {
+                  "text": "\"design build\" contract",
+                  "answer_start": 657
+                },
+                {
+                  "text": "design build",
+                  "answer_start": 658
+                },
+                {
+                  "text": "\"design build\" contract",
+                  "answer_start": 657
+                }
+              ]
+            },
+            {
+              "id": "5725c41eec44d21400f3d50d",
+              "answers": [
+                {
+                  "text": "the rainforest was reduced to small, isolated refugia separated by open forest and grassland",
+                  "answer_start": 544
+                },
+                {
+                  "text": "the rainforest was reduced to small, isolated refugia separated by open forest and grassland",
+                  "answer_start": 544
+                },
+                {
+                  "text": "rainforest was reduced",
+                  "answer_start": 548
+                }
+              ]
+            },
+            {
+              "id": "570d2d68fed7b91900d45cbe",
+              "answers": [
+                {
+                  "text": "90%",
+                  "answer_start": 401
+                },
+                {
+                  "text": "90%",
+                  "answer_start": 401
+                },
+                {
+                  "text": "90%",
+                  "answer_start": 401
+                }
+              ]
+            },
+            {
+              "id": "57114e8d50c2381900b54a5b",
+              "answers": [
+                {
+                  "text": "working fluid",
+                  "answer_start": 60
+                },
+                {
+                  "text": "working fluid",
+                  "answer_start": 60
+                },
+                {
+                  "text": "the working fluid",
+                  "answer_start": 56
+                }
+              ]
+            },
+            {
+              "id": "5ad3c46a604f3c001a3fefb2",
+              "answers": []
+            },
+            {
+              "id": "5a6394b768151a001a922396",
+              "answers": []
+            },
+            {
+              "id": "5a2350d582b03a001a4aa775",
+              "answers": []
+            },
+            {
+              "id": "5a3e4e57378766001a002567",
+              "answers": []
+            },
+            {
+              "id": "5a3e5697378766001a002595",
+              "answers": []
+            },
+            {
+              "id": "5ad419f8604f3c001a40049b",
+              "answers": []
+            },
+            {
+              "id": "5ad3f4ed604f3c001a3ff964",
+              "answers": []
+            },
+            {
+              "id": "5ad418fb604f3c001a400433",
+              "answers": []
+            },
+            {
+              "id": "5ad3d4db604f3c001a3ff2b4",
+              "answers": []
+            },
+            {
+              "id": "5ad3e83e604f3c001a3ff63f",
+              "answers": []
+            },
+            {
+              "id": "5ad3c061604f3c001a3fef70",
+              "answers": []
+            },
+            {
+              "id": "5a25c41def59cd001a623cda",
+              "answers": []
+            },
+            {
+              "id": "5a6ce7444eec6b001a80a6b0",
+              "answers": []
+            },
+            {
+              "id": "5a0c6c78f5590b0018dab402",
+              "answers": []
+            },
+            {
+              "id": "5a637c6268151a001a922312",
+              "answers": []
+            },
+            {
+              "id": "5ad3f03c604f3c001a3ff82c",
+              "answers": []
+            },
+            {
+              "id": "5ad3eb61604f3c001a3ff71c",
+              "answers": []
+            },
+            {
+              "id": "5a1c88d2b4fb5d001871467b",
+              "answers": []
+            },
+            {
+              "id": "5a63969068151a001a9223ac",
+              "answers": []
+            },
+            {
+              "id": "5a3e495c378766001a002547",
+              "answers": []
+            },
+            {
+              "id": "5a0c958bf5590b0018dab480",
+              "answers": []
+            },
+            {
+              "id": "5a1c8753b4fb5d001871466b",
+              "answers": []
+            },
+            {
+              "id": "5a2352f782b03a001a4aa77b",
+              "answers": []
+            },
+            {
+              "id": "5a3e495c378766001a002548",
+              "answers": []
+            },
+            {
+              "id": "5a6ce55e4eec6b001a80a693",
+              "answers": []
+            },
+            {
+              "id": "5ad40ec6604f3c001a400130",
+              "answers": []
+            },
+            {
+              "id": "5ad3c637604f3c001a3ff01a",
+              "answers": []
+            },
+            {
+              "id": "5ad3e8f6604f3c001a3ff66c",
+              "answers": []
+            },
+            {
+              "id": "5a23548782b03a001a4aa786",
+              "answers": []
+            },
+            {
+              "id": "5a6ce1054eec6b001a80a666",
+              "answers": []
+            },
+            {
+              "id": "5ad414dd604f3c001a4002c7",
+              "answers": []
+            },
+            {
+              "id": "5ad3d7e0604f3c001a3ff35e",
+              "answers": []
+            },
+            {
+              "id": "5a3e4a34378766001a002553",
+              "answers": []
+            },
+            {
+              "id": "5a1c8d0bb4fb5d00187146bf",
+              "answers": []
+            },
+            {
+              "id": "5a6cee244eec6b001a80a6eb",
+              "answers": []
+            },
+            {
+              "id": "5a6ce4fa4eec6b001a80a688",
+              "answers": []
+            },
+            {
+              "id": "5a25d529ef59cd001a623cec",
+              "answers": []
+            },
+            {
+              "id": "5ad3cab2604f3c001a3ff0e5",
+              "answers": []
+            },
+            {
+              "id": "5a63888168151a001a922342",
+              "answers": []
+            },
+            {
+              "id": "5a1c883cb4fb5d0018714671",
+              "answers": []
+            },
+            {
+              "id": "5a23548782b03a001a4aa783",
+              "answers": []
+            },
+            {
+              "id": "5ad3e8f6604f3c001a3ff66b",
+              "answers": []
+            },
+            {
+              "id": "5ad3ef13604f3c001a3ff7fa",
+              "answers": []
+            },
+            {
+              "id": "5a3e4e57378766001a002564",
+              "answers": []
+            },
+            {
+              "id": "5a1c6d30b4fb5d0018714622",
+              "answers": []
+            },
+            {
+              "id": "5a6ceb7a4eec6b001a80a6d2",
+              "answers": []
+            },
+            {
+              "id": "5a25a709ef59cd001a623c0f",
+              "answers": []
+            },
+            {
+              "id": "5a0c99fcf5590b0018dab4a6",
+              "answers": []
+            },
+            {
+              "id": "5a638e4468151a001a922379",
+              "answers": []
+            },
+            {
+              "id": "5a6ce2ec4eec6b001a80a676",
+              "answers": []
+            },
+            {
+              "id": "5a0c6a7ef5590b0018dab3f8",
+              "answers": []
+            },
+            {
+              "id": "5a0c99fcf5590b0018dab4a7",
+              "answers": []
+            },
+            {
+              "id": "5ad3d689604f3c001a3ff311",
+              "answers": []
+            },
+            {
+              "id": "5ad3c3bc604f3c001a3fefa2",
+              "answers": []
+            },
+            {
+              "id": "5ad3d3af604f3c001a3ff294",
+              "answers": []
+            },
+            {
+              "id": "5a6ce9ab4eec6b001a80a6c3",
+              "answers": []
+            },
+            {
+              "id": "5a6cbba74eec6b001a80a655",
+              "answers": []
+            },
+            {
+              "id": "5a6374de68151a001a9222e7",
+              "answers": []
+            },
+            {
+              "id": "5a63866968151a001a92233a",
+              "answers": []
+            },
+            {
+              "id": "5a638ffe68151a001a922384",
+              "answers": []
+            },
+            {
+              "id": "5ad3fabc604f3c001a3ffb1e",
+              "answers": []
+            },
+            {
+              "id": "5a63730568151a001a9222e0",
+              "answers": []
+            },
+            {
+              "id": "5ad3ef13604f3c001a3ff7fc",
+              "answers": []
+            },
+            {
+              "id": "5a637a8868151a001a922305",
+              "answers": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

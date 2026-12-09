@@ -1,0 +1,11 @@
+{
+  "frozen_at": "2026-12-08T09:02:12.839141+08:00",
+  "n": 128,
+  "selection": "first64answerable+first64unanswerable in original selection pool hash order",
+  "primary": "normalized EM; F1 secondary",
+  "rule": "reject iff null-best > threshold; candidates min(margin)-1 and sorted unique margins; maximize selection EM, ties smallest threshold",
+  "development": "reuse142/147 256 outputs; retrospective development fit diagnostic only",
+  "confirmation": "sealed until171; no inference",
+  "budget": "8smoke then128 formal;1800seconds/6GB",
+  "seed": 142
+}

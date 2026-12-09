@@ -1,0 +1,13 @@
+# Abstention tradeoff on 384 frozen real QA outputs
+Install Python3.12 and `python -m pip install -r requirements.txt`.
+Minimal offline entry: `python tradeoff.py`, then `python audit_tradeoff.py`.
+Expected: costs1/2 select -7.2716217041015625; cost4 selects -15.523522138595581. Outputs tradeoff_results.json, tradeoff_curves.json, tradeoff_audit.json. Independent audit447checks. Development FR30/30/101, FA8/8/1, wrong extraction15/15/3. At common cost4, baseline77/256 beats new108/256: negative transfer retained.
+
+## Real inference and data audit
+`python run.py fetch` downloads hash-pinned public data and model; `python run.py smoke` runs8real selection questions. Optional `python run.py formal` regenerates128selection outputs. `python threshold.py` reconstructs384scored rows from formal.json and inherited development outputs; `python audit_threshold.py` independently checks770items; `python audit_data149.py dev-v2.0.json` verifies384rows against source data.
+Use run.py --cache PATH --data PATH to reuse verified resources. Approximately140MBdownload,1GBdisk,2GBRAM; budget1800seconds/6GB. No credentials. Full dev dataset/weights not bundled. resources.json pins model/tokenizer revision and each file SHA. Frozen development predictions inherited142/147 and selection149; public predecessor24a4f928003a31fe7e848c93f226eb1cde710cc5/cycle08/149-threshold-selection.
+
+## Protocol and actual execution
+protocol150.json frozen before analysis. Only decision costs change: false rejection1, wrong extraction on answerable1, false answer on unanswerable1/2/4. Candidate margins+min-1, strict margin>threshold reject, ties smallest threshold. Select only128selection rows/7articles; report256development rows/21articles. All scenarios retained, no post-hoc preferred scenario. Confirmation sealed until171. CPUfloat32/eager,batch8,threads4,seed142,max_length384,question64,span30. No training. Original384formal outputs reused, fresh8smoke byte-identical predecessor. execution150.json retains six executed commands and exit codes. smoke_env.json contains measured time/RSS/shapes; formal_env.json is inherited149 measurement, not a new150run. environment150.lock.txt records actual deps.
+
+Model upstream SQuAD2dev exposure cannot be ruled out. Balanced sample not production prevalence. No confidence intervals/semantic relabeling. Source_map covers upstream implementation and licenses; DATA_LICENSE.md covers limited CC BY-SA4.0 excerpts; scorerMIT,modelCCBY4.0,self-authored codeMIT. No weights, secrets, private configs or full dataset distributed. Historical149/148 logs explicitly retain provenance; current evidence is execution150.json. WORKSPACE/RUNTIME replace author paths in logs.

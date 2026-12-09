@@ -1,0 +1,86 @@
+[
+  {
+    "false_answer_cost": 1,
+    "selection": {
+      "n": 128,
+      "false_reject": 14,
+      "false_answer": 10,
+      "wrong_extraction": 10,
+      "correct_answer": 40,
+      "correct_reject": 54,
+      "coverage": 0.46875,
+      "answered_error": 0.3333333333333333,
+      "em": 73.4375,
+      "threshold": -7.2716217041015625,
+      "cost": 0.265625
+    },
+    "development": {
+      "n": 256,
+      "false_reject": 30,
+      "false_answer": 8,
+      "wrong_extraction": 15,
+      "correct_answer": 83,
+      "correct_reject": 120,
+      "coverage": 0.4140625,
+      "answered_error": 0.2169811320754717,
+      "em": 79.296875,
+      "cost": 0.20703125
+    }
+  },
+  {
+    "false_answer_cost": 2,
+    "selection": {
+      "n": 128,
+      "false_reject": 14,
+      "false_answer": 10,
+      "wrong_extraction": 10,
+      "correct_answer": 40,
+      "correct_reject": 54,
+      "coverage": 0.46875,
+      "answered_error": 0.3333333333333333,
+      "em": 73.4375,
+      "threshold": -7.2716217041015625,
+      "cost": 0.34375
+    },
+    "development": {
+      "n": 256,
+      "false_reject": 30,
+      "false_answer": 8,
+      "wrong_extraction": 15,
+      "correct_answer": 83,
+      "correct_reject": 120,
+      "coverage": 0.4140625,
+      "answered_error": 0.2169811320754717,
+      "em": 79.296875,
+      "cost": 0.23828125
+    }
+  },
+  {
+    "false_answer_cost": 4,
+    "selection": {
+      "n": 128,
+      "false_reject": 48,
+      "false_answer": 1,
+      "wrong_extraction": 0,
+      "correct_answer": 16,
+      "correct_reject": 63,
+      "coverage": 0.1328125,
+      "answered_error": 0.058823529411764705,
+      "em": 61.71875,
+      "threshold": -15.523522138595581,
+      "cost": 0.40625
+    },
+    "development": {
+      "n": 256,
+      "false_reject": 101,
+      "false_answer": 1,
+      "wrong_extraction": 3,
+      "correct_answer": 24,
+      "correct_reject": 127,
+      "coverage": 0.109375,
+      "answered_error": 0.14285714285714285,
+      "em": 58.984375,
+      "cost": 0.421875
+    }
+  }
+]

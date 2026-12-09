@@ -1,0 +1,62 @@
+[
+  {
+    "command": [
+      "RUNTIME/bin/python",
+      "threshold.py"
+    ],
+    "exit_code": 0,
+    "stdout": "{\n  \"selection_fit\": {\n    \"threshold\": -7.2716217041015625,\n    \"n\": 128,\n    \"em\": 73.4375,\n    \"f1\": 78.92167111052086,\n    \"false_reject\": 14,\n    \"false_answer\": 10\n  },\n  \"development_fit_diagnostic\": {\n    \"threshold\": -5.672625303268433,\n    \"n\": 256,\n    \"em\": 83.59375,\n    \"f1\": 86.91144830965602,\n    \"false_reject\": 18,\n    \"false_answer\": 9\n  },\n  \"selection_threshold_on_development\": {\n    \"n\": 256,\n    \"em\": 79.296875,\n    \"f1\": 82.61457330965604,\n    \"false_reject\": 30,\n    \"false_answer\": 8\n  },\n  \"zero_on_selection\": {\n    \"n\": 128,\n    \"em\": 68.75,\n    \"f1\": 75.57886808021784,\n    \"false_reject\": 3,\n    \"false_answer\": 20\n  },\n  \"zero_on_development\": {\n    \"n\": 256,\n    \"em\": 78.515625,\n    \"f1\": 81.83332330965602,\n    \"false_reject\": 10,\n    \"false_answer\": 27\n  },\n  \"development_threshold_on_selection\": {\n    \"n\": 128,\n    \"em\": 71.875,\n    \"f1\": 77.82792111052086,\n    \"false_reject\": 12,\n    \"false_answer\": 13\n  },\n  \"selection_articles\": 7,\n  \"development_articles\": 21,\n  \"confirmation_used\": false\n}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "RUNTIME/bin/python",
+      "audit_threshold.py"
+    ],
+    "exit_code": 0,
+    "stdout": "{'status': 'passed', 'checks': 770, 'input_sha256': {'pools.json': '15aefccf2a356821d60793a3eddeb0b283328e7a1ede11ade4d8e2900aa9baf9', 'selected.json': 'c1ba0136c32574be6e4a6a1d873f62b36040bc2a564c0cf64fb469a8ccd25f2c', 'protocol149.json': '2d585b5a3177e905a0d4335c2bd6b9f13aad05a8cbe0432490a832f00cc5cb1c', 'formal.json': '083dac0778e4a938313b52ec0dcbd3364f0e0a9b6ae64ade91c47d2baf06fc96', 'development_answerable.json': '88c423a8ab6003ea20bb424dc453f1182c7f8ec948e49bbb45a1d8c9bee26a65', 'development_unanswerable.json': 'aaff1cc19a7236de5ded48a1b181a4976191989a447f6812fa046c288d5c587d', 'threshold_results.json': '8727c8aefdbdfcd2d50bdbf47138f08e5bff2004dea9039191ddf4b4455b8a68'}, 'semantic_review': False}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "RUNTIME/bin/python",
+      "tradeoff.py"
+    ],
+    "exit_code": 0,
+    "stdout": "[\n  {\n    \"false_answer_cost\": 1,\n    \"selection\": {\n      \"n\": 128,\n      \"false_reject\": 14,\n      \"false_answer\": 10,\n      \"wrong_extraction\": 10,\n      \"correct_answer\": 40,\n      \"correct_reject\": 54,\n      \"coverage\": 0.46875,\n      \"answered_error\": 0.3333333333333333,\n      \"em\": 73.4375,\n      \"threshold\": -7.2716217041015625,\n      \"cost\": 0.265625\n    },\n    \"development\": {\n      \"n\": 256,\n      \"false_reject\": 30,\n      \"false_answer\": 8,\n      \"wrong_extraction\": 15,\n      \"correct_answer\": 83,\n      \"correct_reject\": 120,\n      \"coverage\": 0.4140625,\n      \"answered_error\": 0.2169811320754717,\n      \"em\": 79.296875,\n      \"cost\": 0.20703125\n    }\n  },\n  {\n    \"false_answer_cost\": 2,\n    \"selection\": {\n      \"n\": 128,\n      \"false_reject\": 14,\n      \"false_answer\": 10,\n      \"wrong_extraction\": 10,\n      \"correct_answer\": 40,\n      \"correct_reject\": 54,\n      \"coverage\": 0.46875,\n      \"answered_error\": 0.3333333333333333,\n      \"em\": 73.4375,\n      \"threshold\": -7.2716217041015625,\n      \"cost\": 0.34375\n    },\n    \"development\": {\n      \"n\": 256,\n      \"false_reject\": 30,\n      \"false_answer\": 8,\n      \"wrong_extraction\": 15,\n      \"correct_answer\": 83,\n      \"correct_reject\": 120,\n      \"coverage\": 0.4140625,\n      \"answered_error\": 0.2169811320754717,\n      \"em\": 79.296875,\n      \"cost\": 0.23828125\n    }\n  },\n  {\n    \"false_answer_cost\": 4,\n    \"selection\": {\n      \"n\": 128,\n      \"false_reject\": 48,\n      \"false_answer\": 1,\n      \"wrong_extraction\": 0,\n      \"correct_answer\": 16,\n      \"correct_reject\": 63,\n      \"coverage\": 0.1328125,\n      \"answered_error\": 0.058823529411764705,\n      \"em\": 61.71875,\n      \"threshold\": -15.523522138595581,\n      \"cost\": 0.40625\n    },\n    \"development\": {\n      \"n\": 256,\n      \"false_reject\": 101,\n      \"false_answer\": 1,\n      \"wrong_extraction\": 3,\n      \"correct_answer\": 24,\n      \"correct_reject\": 127,\n      \"coverage\": 0.109375,\n      \"answered_error\": 0.14285714285714285,\n      \"em\": 58.984375,\n      \"cost\": 0.421875\n    }\n  }\n]\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "RUNTIME/bin/python",
+      "audit_tradeoff.py"
+    ],
+    "exit_code": 0,
+    "stdout": "{'status': 'passed', 'checks': 447, 'inputs': {'protocol150.json': '323ee79ad0d0e8e7125dd186430a60f61e6aec9c175238cb1cc77dabe31b647d', 'threshold_rows.json': '42f3311d19ac58ebb22baf4c8e775e4745a749864058a8ea3c46d79c3aa9a9e8', 'tradeoff_results.json': '2958ee86bf4ff17da701b0c67215aa2f9e325f16176fcfd4d7b3911992109bb1', 'tradeoff_curves.json': '405e465eccecd1c0062a81a5741e59d01ecc2ff336033c7c9d27ef96de21af03'}, 'semantic_review': False}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "RUNTIME/bin/python",
+      "audit_data149.py",
+      "WORKSPACE/data/research_cycle8/dev-v2.0.json"
+    ],
+    "exit_code": 0,
+    "stdout": "{'status': 'passed', 'rows': 384, 'data_sha256': '80a5225e94905956a6446d296ca1093975c4d3b3260f1d6c8f68bc2ab77182d8', 'pool_disjoint': True, 'confirmation_predictions_read': False}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "RUNTIME/bin/python",
+      "run.py",
+      "smoke",
+      "--cache",
+      "WORKSPACE/data/research_cycle8",
+      "--data",
+      "WORKSPACE/data/research_cycle8/dev-v2.0.json"
+    ],
+    "exit_code": 0,
+    "stdout": "smoke 8 seconds 0.1647891253232956\n",
+    "stderr": "Some weights of the model checkpoint at WORKSPACE/data/research_cycle8/934656cdda79824eabf503ed56e15c01ddbdbe3f were not used when initializing BertForQuestionAnswering: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight']\n- This IS expected if you are initializing BertForQuestionAnswering from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).\n- This IS NOT expected if you are initializing BertForQuestionAnswering from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).\nhuggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...\nTo disable this warning, you can either:\n\t- Avoid using `tokenizers` before the fork if possible\n\t- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)\nhuggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...\nTo disable this warning, you can either:\n\t- Avoid using `tokenizers` before the fork if possible\n\t- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)\n"
+  }
+]
