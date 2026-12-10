@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "checks": 45,
+  "method": "independent per-row Fraction weighting",
+  "inputs": {
+    "protocol151.json": "24a92e8af568d25c8c6397c8058748ecbae0a3d469694df317992895f377f8e4",
+    "threshold_rows.json": "42f3311d19ac58ebb22baf4c8e775e4745a749864058a8ea3c46d79c3aa9a9e8",
+    "prevalence_results.json": "a0447f6ac230d1d72b536d7db48a6041816ee077a2ae192ef3a3fff37da22737"
+  },
+  "semantic_review": false
+}

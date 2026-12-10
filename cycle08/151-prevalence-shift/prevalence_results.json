@@ -1,0 +1,83 @@
+{
+  "rates": {
+    "True": {
+      "n": 128,
+      "answered": 0.765625,
+      "correct": 0.6484375,
+      "wrong": 0.1171875
+    },
+    "False": {
+      "n": 128,
+      "answered": 0.0625,
+      "correct": 0.9375,
+      "wrong": 0.0625
+    }
+  },
+  "scenarios": [
+    {
+      "prevalence": 0,
+      "em": 64.84375,
+      "coverage": 0.765625,
+      "answered_error": 0.15306122448979592,
+      "false_answer_rate": 0.0625,
+      "false_reject_rate": 0.234375,
+      "false_answer_mass": 0.0
+    },
+    {
+      "prevalence": 0.1,
+      "em": 67.734375,
+      "coverage": 0.6953125,
+      "answered_error": 0.16067415730337078,
+      "false_answer_rate": 0.0625,
+      "false_reject_rate": 0.234375,
+      "false_answer_mass": 0.00625
+    },
+    {
+      "prevalence": 0.25,
+      "em": 72.0703125,
+      "coverage": 0.58984375,
+      "answered_error": 0.17549668874172186,
+      "false_answer_rate": 0.0625,
+      "false_reject_rate": 0.234375,
+      "false_answer_mass": 0.015625
+    },
+    {
+      "prevalence": 0.5,
+      "em": 79.296875,
+      "coverage": 0.4140625,
+      "answered_error": 0.2169811320754717,
+      "false_answer_rate": 0.0625,
+      "false_reject_rate": 0.234375,
+      "false_answer_mass": 0.03125
+    },
+    {
+      "prevalence": 0.75,
+      "em": 86.5234375,
+      "coverage": 0.23828125,
+      "answered_error": 0.319672131147541,
+      "false_answer_rate": 0.0625,
+      "false_reject_rate": 0.234375,
+      "false_answer_mass": 0.046875
+    },
+    {
+      "prevalence": 0.9,
+      "em": 90.859375,
+      "coverage": 0.13281249999999997,
+      "answered_error": 0.511764705882353,
+      "false_answer_rate": 0.0625,
+      "false_reject_rate": 0.234375,
+      "false_answer_mass": 0.05625
+    },
+    {
+      "prevalence": 1,
+      "em": 93.75,
+      "coverage": 0.0625,
+      "answered_error": 1.0,
+      "false_answer_rate": 0.0625,
+      "false_reject_rate": 0.234375,
+      "false_answer_mass": 0.0625
+    }
+  ],
+  "input_sha256": "42f3311d19ac58ebb22baf4c8e775e4745a749864058a8ea3c46d79c3aa9a9e8",
+  "confirmation_used": false
+}

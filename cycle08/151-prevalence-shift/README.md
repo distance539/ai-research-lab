@@ -1,0 +1,13 @@
+# No-answer prevalence shift on 256 frozen real QA outputs
+Install Python3.12 and `python -m pip install -r requirements.txt`.
+Minimal entry: `python prevalence.py` then `python audit_prevalence.py`.
+Outputs: prevalence_results.json (7 scenarios), prevalence_audit.json (45 checks). No random resampling, no threshold fitting. Only class prevalence changes: 0/.1/.25/.5/.75/.9/1. Frozen149 threshold -7.2716217041015625. Main256 development rows,128/class;128selection outputs retained for provenance. New151 evidence: deterministic reweighting and independent Fraction per-row audit; real8smoke. execution151.json records six executed commands. smoke_env.json is current151 measurement; formal_env.json and earlier execution records are inherited evidence, not new inference. Protocol151 frozen before new analysis. Confirmation never inferred.
+
+At prevalence .5 EM79.296875%, coverage41.40625%, answered error21.698113%; at .9 EM90.859375%, coverage13.28125%, answered error51.176471%. Class false-answer6.25% and false-reject23.4375% fixed. No confidence intervals or production-shift claim.
+
+## Real inference and data audit
+`python run.py fetch` downloads hash-pinned public data and model; `python run.py smoke` runs8real selection questions. Optional `python run.py formal` regenerates128selection outputs. `python threshold.py` reconstructs384scored rows from formal.json and inherited development outputs; `python audit_threshold.py` independently checks770items; `python audit_data149.py dev-v2.0.json` verifies384rows against source data.
+Use run.py --cache PATH --data PATH to reuse verified resources. Approximately140MBdownload,1GBdisk,2GBRAM; budget1800seconds/6GB. No credentials. Full dev dataset/weights not bundled. resources.json pins model/tokenizer revision and each file SHA. Frozen development predictions inherited142/147 and selection149; public predecessor24a4f928003a31fe7e848c93f226eb1cde710cc5/cycle08/149-threshold-selection.
+
+## Reproducibility and licenses
+CPUfloat32/eager,batch8,threads4,seed142,max_length384,question64,span30. Current environment151.lock.txt records dependencies. No training. All needed modules included. Model upstream dev exposure possible. Pure label-proportion sensitivity, not new target-domain evidence. No semantic relabeling. Earlier analysis modules and logs retained to audit threshold provenance. run.py includes protocol151 in cache identity. Self-authored codeMIT, scorerMIT, dataset excerptsCCBY-SA4.0,modelCCBY4.0. No weights, full dataset, private configs or credentials bundled. WORKSPACE/RUNTIME in logs are redacted local prefixes. SOURCE_MAP records exact upstream links, licenses and implementation differences.

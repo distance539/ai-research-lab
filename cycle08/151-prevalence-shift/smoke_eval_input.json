@@ -1,0 +1,148 @@
+{
+  "data": [
+    {
+      "paragraphs": [
+        {
+          "qas": [
+            {
+              "id": "570d418dfed7b91900d45dbe",
+              "answers": [
+                {
+                  "text": "12",
+                  "answer_start": 82
+                },
+                {
+                  "text": "12",
+                  "answer_start": 82
+                },
+                {
+                  "text": "12",
+                  "answer_start": 82
+                }
+              ]
+            },
+            {
+              "id": "57283adcff5b5019007d9f94",
+              "answers": [
+                {
+                  "text": "the extinction of the dinosaurs and the wetter climate",
+                  "answer_start": 53
+                },
+                {
+                  "text": "extinction of the dinosaurs and the wetter climate",
+                  "answer_start": 57
+                },
+                {
+                  "text": "extinction of the dinosaurs",
+                  "answer_start": 57
+                }
+              ]
+            },
+            {
+              "id": "57115e532419e314009555b3",
+              "answers": [
+                {
+                  "text": "road engines",
+                  "answer_start": 65
+                },
+                {
+                  "text": "road engines",
+                  "answer_start": 65
+                },
+                {
+                  "text": "road engines",
+                  "answer_start": 65
+                }
+              ]
+            },
+            {
+              "id": "570d50a5fed7b91900d45e7e",
+              "answers": [
+                {
+                  "text": "17%",
+                  "answer_start": 82
+                },
+                {
+                  "text": "17%",
+                  "answer_start": 82
+                },
+                {
+                  "text": "17%",
+                  "answer_start": 82
+                }
+              ]
+            },
+            {
+              "id": "571127a5a58dae1900cd6cc6",
+              "answers": [
+                {
+                  "text": "Abercynon",
+                  "answer_start": 309
+                },
+                {
+                  "text": "Abercynon in south Wales",
+                  "answer_start": 309
+                },
+                {
+                  "text": "Abercynon",
+                  "answer_start": 309
+                }
+              ]
+            },
+            {
+              "id": "57274046dd62a815002e9a14",
+              "answers": [
+                {
+                  "text": "the owner of the property",
+                  "answer_start": 234
+                },
+                {
+                  "text": "the owner",
+                  "answer_start": 234
+                },
+                {
+                  "text": "owner of the property",
+                  "answer_start": 238
+                }
+              ]
+            },
+            {
+              "id": "5726ea985951b619008f8265",
+              "answers": [
+                {
+                  "text": "employ consultant pharmacists and/or provide consulting services",
+                  "answer_start": 767
+                },
+                {
+                  "text": "employ consultant pharmacists",
+                  "answer_start": 767
+                },
+                {
+                  "text": "employ consultant pharmacists and/or provide consulting services",
+                  "answer_start": 767
+                }
+              ]
+            },
+            {
+              "id": "5726dcbddd62a815002e9321",
+              "answers": [
+                {
+                  "text": "the Taihō Code (701) and re-stated in the Yōrō Code (718)",
+                  "answer_start": 239
+                },
+                {
+                  "text": "Taihō Code (701) and re-stated in the Yōrō Code",
+                  "answer_start": 243
+                },
+                {
+                  "text": "Taihō Code (701) and re-stated in the Yōrō Code",
+                  "answer_start": 243
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

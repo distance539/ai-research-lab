@@ -1,0 +1,24 @@
+{
+  "created_at": "2026-12-10T08:59:39.907817+08:00",
+  "prevalence": [
+    0,
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    0.9,
+    1
+  ],
+  "threshold": -7.2716217041015625,
+  "scope": "256 frozen development outputs; class-conditional distributions fixed; deterministic reweighting only",
+  "primary": [
+    "EM",
+    "coverage",
+    "answered_error",
+    "false_answer_rate",
+    "false_reject_rate"
+  ],
+  "threshold_refit": false,
+  "confirmation_used": false,
+  "seed": 142
+}

@@ -1,0 +1,13 @@
+{
+  "accessed_at": "2026-12-10T09:04:11.471958+08:00",
+  "url": "https://raw.githubusercontent.com/huggingface/transformers/a22a4378d97d06b7a1d9abad6e0086d30fdea199/examples/pytorch/question-answering/utils_qa.py",
+  "sha256": "f0a88f86c264d2a7a3b89276cbfcaf170248f06ec29081f233cf494d7c92e689",
+  "lines_read": [
+    "116-130",
+    "207-220"
+  ],
+  "status": "passed",
+  "initial_web": "inaccessible",
+  "initial_curl_exit": 7,
+  "retry_curl_exit": 0
+}

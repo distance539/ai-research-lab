@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "checks": 447,
+  "inputs": {
+    "protocol150.json": "323ee79ad0d0e8e7125dd186430a60f61e6aec9c175238cb1cc77dabe31b647d",
+    "threshold_rows.json": "42f3311d19ac58ebb22baf4c8e775e4745a749864058a8ea3c46d79c3aa9a9e8",
+    "tradeoff_results.json": "2958ee86bf4ff17da701b0c67215aa2f9e325f16176fcfd4d7b3911992109bb1",
+    "tradeoff_curves.json": "405e465eccecd1c0062a81a5741e59d01ecc2ff336033c7c9d27ef96de21af03"
+  },
+  "semantic_review": false
+}

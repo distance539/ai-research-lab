@@ -1,0 +1,17 @@
+{
+  "created_at": "2026-12-09T09:00:14.261471+08:00",
+  "topic": 150,
+  "changed": "decision cost only; frozen 384 real outputs",
+  "costs": [
+    1,
+    2,
+    4
+  ],
+  "false_reject_cost": 1,
+  "wrong_answerable_extraction_cost": 1,
+  "objective": "(FR + lambda*FA + WE)/N",
+  "selection": "128 selection rows only; unique margins plus min-1; smallest threshold tie",
+  "development": "256 rows report only; no scenario chosen after results",
+  "confirmation_used": false,
+  "seed": 142
+}

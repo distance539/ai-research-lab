@@ -1,0 +1,16 @@
+{
+  "created_at": "2026-12-06T09:01:39.317942+08:00",
+  "topic": 147,
+  "selection": "First128 official unanswerable development IDs in frozen cycle8:q hash order; before inference",
+  "variable": "official answerability stratum only; not paired causal intervention",
+  "frozen": "revision tokenizer decoder first384 question64 span30 cpu float32 eager batch8 threads4 seed142; forced nonempty",
+  "metrics": [
+    "raw nonempty rate on128 unanswerable",
+    "official EM/F1 by stratum and balanced256"
+  ],
+  "comparison": "reuse142 answerable128; no abstention threshold selected",
+  "confirmation": "sealed until171",
+  "budget_seconds": 1800,
+  "budget_rss_bytes": 6000000000,
+  "selected_sha256": "fa43979997167a646c07280d3d6fc982507fa55c578941e7a282e0f3915b5bd4"
+}
