@@ -1,0 +1,9 @@
+# 152 QA input visibility audit
+
+Frozen real 128-question development baseline, no new semantic labels. Run `python visibility.py` then `python check_visibility.py` (stdlib only). Expected 422 visible references, 420 exact token-boundary legal references, 128 questions with a legal gold span, 107 EM hits; 1108 independent checks. Outputs visibility_rows.json, visibility_summary.json, visibility_check.json.
+
+Install Python 3.12 and `python -m pip install -r requirements.txt`. For real-model replay: `python run.py fetch`, `python run.py smoke`. Optional `--cache PATH --data PATH` reuses resources only after hash verification. Approximately 140MB download, 2GB RAM, 1GB disk. `python audit.py` rechecks archived 128 predictions and `python audit_data.py dev-v2.0.json` verifies original data. `python plot.py` produces ../images/visibility_results.png.
+
+Formal 128 predictions and original environment/execution files are inherited from topic142; new execution152.json and smoke_env.json identify this run. No new formal model inference or training. Fixed model revision934656cdda79824eabf503ed56e15c01ddbdbe3f, CPU float32 eager, 4 threads, seed142, batch8, max384, question64, answer30, first window only, no abstention. config.json and run.py constants frozen. Pool IDs/selected.json unchanged; confirmation sealed until171. Public SQuAD dev may have influenced upstream training decisions; not contamination-free.
+
+SOURCE_MAP.md records upstream commits and licenses. Dataset CC BY-SA4.0; model CC BY4.0; official scorer MIT; own code MIT. Weights/full dataset/private paths excluded. Short published answers and derived offsets/logits retained with attribution. Hashes resources.json. Main audit does not alter model-input cache identity; protocol152.json, script hashes and formal.json hash identify derived results. Independent verifier imports neither producer nor official scorer.

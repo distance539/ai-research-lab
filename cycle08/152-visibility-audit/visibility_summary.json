@@ -1,0 +1,31 @@
+{
+  "n": 128,
+  "references": 422,
+  "visible_references": 422,
+  "exact_span_references": 420,
+  "question_truncated": 0,
+  "context_tokens_min": 60,
+  "context_tokens_max": 368,
+  "strata": {
+    "visible": {
+      "n": 128,
+      "hits": 107,
+      "em": 83.59375
+    },
+    "invisible": {
+      "n": 0,
+      "hits": 0,
+      "em": null
+    },
+    "exact_span": {
+      "n": 128,
+      "hits": 107,
+      "em": 83.59375
+    },
+    "visible_no_exact_span": {
+      "n": 0,
+      "hits": 0,
+      "em": null
+    }
+  }
+}

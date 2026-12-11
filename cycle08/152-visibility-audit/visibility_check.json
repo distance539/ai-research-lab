@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "checks": 1108,
+  "human_review": false,
+  "sha256": {
+    "formal.json": "88c423a8ab6003ea20bb424dc453f1182c7f8ec948e49bbb45a1d8c9bee26a65",
+    "visibility_rows.json": "179788eae2dca23fe4ed492367c8a5f3df002b5b44c8ffe17009a2aad656c7bd",
+    "visibility_summary.json": "d8b2ea0c39515c21b32c4ba11b2f32d030e6bb9a35e5e1c89eaba43da3c1abb8",
+    "check_visibility.py": "d6da8ffaf99229dd6761a467c62498cef1ca093a7c7dadd682c5070f40bfda63"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "registered_at": "2026-12-11T08:56:15.089098+08:00",
+  "ids": "unchanged selected.json 128 development answerable",
+  "new_variable": "audit only: character containment and token realizability; no changed inputs or predictions",
+  "primary": "count gold fully visible; count exact token boundary spans within 30 tokens; EM strata",
+  "confirmation": "sealed",
+  "semantic_labels": "none; official answers only"
+}
