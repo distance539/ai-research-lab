@@ -1,0 +1,22 @@
+{
+  "n": 128,
+  "first_features": 128,
+  "all_features": 130,
+  "multiwindow_questions": 2,
+  "visible": {
+    "first": 128,
+    "all": 128,
+    "gain": 0,
+    "reference_first": 422,
+    "reference_all": 422
+  },
+  "legal": {
+    "first": 128,
+    "all": 128,
+    "gain": 0,
+    "reference_first": 420,
+    "reference_all": 420
+  },
+  "first_tokens": 23308,
+  "all_tokens": 23802
+}

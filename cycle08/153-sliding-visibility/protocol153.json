@@ -1,0 +1,14 @@
+{
+  "created_at": "2026-12-12T08:59:36.892323+08:00",
+  "sample": "same frozen128 development answerable IDs",
+  "variable": "first versus all overflow windows",
+  "max_length": 384,
+  "stride_overlap": 128,
+  "question_cap": 64,
+  "span_limit": 30,
+  "primary": "questions with any complete visible gold; gain",
+  "secondary": "reference containment, exact legal spans, feature and nonpadding token counts",
+  "no_refit": true,
+  "confirmation": "sealed",
+  "scope": "tokenizer coverage for128; fresh first-window real model smoke8; no all-window answer-quality claim"
+}
