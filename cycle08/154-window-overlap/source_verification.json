@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-01",
+  "bert_installed_equals_fixed_upstream": true,
+  "bert_sha256": "92c8a613e537f160080eee95500ec6eb4c46379527c0f6eb14b6cc1605214385",
+  "transformers_license_sha256": "77fd4710def9ec3c0f6225800e0235f15a425abd4a8b03559127fcd782612049",
+  "scorer_exact": true
+}
