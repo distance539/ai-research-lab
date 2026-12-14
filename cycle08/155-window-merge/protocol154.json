@@ -1,0 +1,40 @@
+{
+  "created_at": "2026-12-13T08:57:23.385142+08:00",
+  "overlaps": [
+    0,
+    64,
+    128,
+    256
+  ],
+  "max_length": 384,
+  "question_max": 64,
+  "batch": 8,
+  "threads": 4,
+  "seed": 142,
+  "repeat_orders": [
+    [
+      0,
+      64,
+      128,
+      256
+    ],
+    [
+      256,
+      128,
+      64,
+      0
+    ],
+    [
+      64,
+      0,
+      256,
+      128
+    ]
+  ],
+  "primary": "nonpadding and padded token counts; gold coverage",
+  "secondary": "three measured CPU forward times per overlap; descriptive only",
+  "decode": "none; save all logits, no merged answer claim",
+  "split": "frozen128 development answerable; confirmation sealed",
+  "budget_seconds": 1800,
+  "budget_ram_gb": 6
+}

@@ -1,0 +1,29 @@
+{
+  "first": {
+    "correct": 107,
+    "EM": 83.59375,
+    "F1": 91.01039661931206,
+    "changed": 0,
+    "later": 0,
+    "gains": 0,
+    "losses": 0
+  },
+  "max_raw": {
+    "correct": 107,
+    "EM": 83.59375,
+    "F1": 91.01039661931206,
+    "changed": 0,
+    "later": 2,
+    "gains": 0,
+    "losses": 0
+  },
+  "max_minus_cls": {
+    "correct": 107,
+    "EM": 83.59375,
+    "F1": 91.01039661931206,
+    "changed": 0,
+    "later": 2,
+    "gains": 0,
+    "losses": 0
+  }
+}

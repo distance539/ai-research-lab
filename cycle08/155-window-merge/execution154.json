@@ -1,0 +1,54 @@
+[
+  {
+    "command": [
+      "python",
+      "run.py",
+      "smoke",
+      "--cache",
+      "$WORKSPACE/data/research_cycle8",
+      "--data",
+      "$WORKSPACE/data/research_cycle8/dev-v2.0.json"
+    ],
+    "exit_code": 0,
+    "stdout": "smoke 8 seconds 0.25208416674286127\n",
+    "stderr": "Some weights of the model checkpoint at $WORKSPACE/data/research_cycle8/934656cdda79824eabf503ed56e15c01ddbdbe3f were not used when initializing BertForQuestionAnswering: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight']\n- This IS expected if you are initializing BertForQuestionAnswering from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).\n- This IS NOT expected if you are initializing BertForQuestionAnswering from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).\n"
+  },
+  {
+    "command": [
+      "python",
+      "overlap.py",
+      "--cache",
+      "$WORKSPACE/data/research_cycle8",
+      "--data",
+      "$WORKSPACE/data/research_cycle8/dev-v2.0.json"
+    ],
+    "exit_code": 0,
+    "stdout": "{0: {'features': 130, 'input_tokens': 23546, 'padded_tokens': 35930, 'visible_questions': 128, 'visible_references': 422, 'forward_seconds': [3.676121335476637, 3.430303292348981, 3.4644267512485385], 'shapes': [[8, 270], [8, 224], [8, 296], [8, 384], [8, 236], [8, 255], [8, 279], [8, 311], [8, 384], [8, 189], [8, 325], [8, 282], [8, 266], [8, 241], [8, 175], [8, 322], [2, 209]], 'median_seconds': 3.4644267512485385}, 64: {'features': 130, 'input_tokens': 23674, 'padded_tokens': 35930, 'visible_questions': 128, 'visible_references': 422, 'forward_seconds': [3.427451335825026, 3.756227375008166, 3.8184171253815293], 'shapes': [[8, 270], [8, 224], [8, 296], [8, 384], [8, 236], [8, 255], [8, 279], [8, 311], [8, 384], [8, 189], [8, 325], [8, 282], [8, 266], [8, 241], [8, 175], [8, 322], [2, 209]], 'median_seconds': 3.756227375008166}, 128: {'features': 130, 'input_tokens': 23802, 'padded_tokens': 35930, 'visible_questions': 128, 'visible_references': 422, 'forward_seconds': [3.6591393314301968, 3.694203711114824, 3.882021917961538], 'shapes': [[8, 270], [8, 224], [8, 296], [8, 384], [8, 236], [8, 255], [8, 279], [8, 311], [8, 384], [8, 189], [8, 325], [8, 282], [8, 266], [8, 241], [8, 175], [8, 322], [2, 209]], 'median_seconds': 3.694203711114824}, 256: {'features': 130, 'input_tokens': 24058, 'padded_tokens': 35930, 'visible_questions': 128, 'visible_references': 422, 'forward_seconds': [3.630831917747855, 3.393479458987713, 3.4064889987930655], 'shapes': [[8, 270], [8, 224], [8, 296], [8, 384], [8, 236], [8, 255], [8, 279], [8, 311], [8, 384], [8, 189], [8, 325], [8, 282], [8, 266], [8, 241], [8, 175], [8, 322], [2, 209]], 'median_seconds': 3.4064889987930655}}\n",
+    "stderr": "Some weights of the model checkpoint at $WORKSPACE/data/research_cycle8/934656cdda79824eabf503ed56e15c01ddbdbe3f were not used when initializing BertForQuestionAnswering: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight']\n- This IS expected if you are initializing BertForQuestionAnswering from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).\n- This IS NOT expected if you are initializing BertForQuestionAnswering from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).\nYou're using a BertTokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.\n"
+  },
+  {
+    "command": [
+      "check_overlap.py"
+    ],
+    "exit_code": 0,
+    "stdout": "{'status': 'passed', 'checks': 2628, 'human_review': False, 'sha256': {'overlap_features.json': '2a3420e38f71eb01cefb5dd1cd6ac8f90fa7388c7543904eb49dcf2de57b4918', 'overlap_logits.json': '664cc581e99a21ba91c3591b2ab96702437edb17e6215c6248687e426cd3b373', 'overlap_summary.json': '2c23bf2a78e078ec46e464c82592466b522fa977c125f562356161e47614d5da', 'selected.json': '8e353974af594f7f8d9fb7d8ca0373fd6417a7eee978a2737625e2dfc0314427', 'formal.json': '88c423a8ab6003ea20bb424dc453f1182c7f8ec948e49bbb45a1d8c9bee26a65', 'check_overlap.py': '08cdb86371954fef7ebdc53af8c68c89ff9dfe80403f1c59f1799a2fc691698c'}}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "audit.py"
+    ],
+    "exit_code": 0,
+    "stdout": "{\n  \"n\": 128,\n  \"exact_hits\": 107,\n  \"f1_mean\": 0.9101039661931206,\n  \"gold_visible\": 128,\n  \"visible_errors\": 21,\n  \"invisible_errors\": 0,\n  \"partial\": 14,\n  \"zero_overlap\": 7,\n  \"status\": \"passed\",\n  \"input_sha256\": \"88c423a8ab6003ea20bb424dc453f1182c7f8ec948e49bbb45a1d8c9bee26a65\",\n  \"script_sha256\": \"19c9a826625788c688cf28467b69525a3fb587c54d234c5426981f3b976cc95d\",\n  \"human_review\": false\n}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "audit_data.py",
+      "$WORKSPACE/data/research_cycle8/dev-v2.0.json"
+    ],
+    "exit_code": 0,
+    "stdout": "{\"status\": \"passed\", \"n\": 128, \"dataset_sha256\": \"80a5225e94905956a6446d296ca1093975c4d3b3260f1d6c8f68bc2ab77182d8\", \"prediction_slice_exact\": true, \"labels_exact\": true, \"visibility_exact\": true, \"human_review\": false}\n",
+    "stderr": ""
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "inputs": {
+    "protocol155.json": "4e6883b8042fcaecfae85c4ad29b2c083761aeeb10afa14de52c13d07405079c",
+    "protocol154.json": "3ee219f44b772df17816a16a0df26ca0687a4c458e884da6acf27191369db8ed",
+    "config.json": "092646b00a403fb9b2fff4243ed519b6d350cbcc7e906a943d450d5ed7659ad0",
+    "resources.json": "e4f9715ddf89cd47893ea66a11acaaac5fb4ee390738c932ec9c5e4fab2dc033",
+    "selected.json": "8e353974af594f7f8d9fb7d8ca0373fd6417a7eee978a2737625e2dfc0314427",
+    "overlap_features.json": "2a3420e38f71eb01cefb5dd1cd6ac8f90fa7388c7543904eb49dcf2de57b4918",
+    "overlap_logits.json": "664cc581e99a21ba91c3591b2ab96702437edb17e6215c6248687e426cd3b373",
+    "official_evaluate.py": "710840ce2c2c61716334c056777032f24660b83eb9869a451036e6a24d8103c4",
+    "formal_eval_input.json": "b95861b821dc7b3261ec747461b5a805cfe1f9c1cee2bfe674e49e8363ca62d4",
+    "run.py": "3d6dcd6a4ef0618a922efa141bd8c16ed7de470c80116bd1bd33845bd41ab684",
+    "overlap.py": "6e50872cebb9d3027a33b1b5770162973af91cdd65a2ce052cbc5d344fbcd479",
+    "merge.py": "044675218f617ef6b3bd343e872307ec00eb2ead73a68069e45a0ae1acc2f385",
+    "verify_merge.py": "1c4c53a74f289f03269bd261d98a05e3ceb5c54c318cd2780eb0ec225ee57b3c"
+  },
+  "data_sha256": "80a5225e94905956a6446d296ca1093975c4d3b3260f1d6c8f68bc2ab77182d8",
+  "outputs": {
+    "merged.json": "8d7788fffae7f7a16d2339709da7b064ce2e776ec70e28cc4fd1e6400a691109",
+    "summary155.json": "91c657f0d9b416fc6747e4453e7add74d2f9049f1e1bc1a3384331b024908ce3"
+  },
+  "cache_key": "fbb5d9643c1375f39856752aecaf5df46f9f2986b66c711f64c4f159e809aeb5",
+  "windows": 130,
+  "policy_answers": 384,
+  "summary_fields": 21,
+  "multi": {
+    "57269bb8708984140094cb98": 1,
+    "5727e6cbff5b5019007d97f0": 1
+  }
+}

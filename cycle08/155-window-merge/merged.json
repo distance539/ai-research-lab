@@ -1,0 +1,5024 @@
+{
+  "57094a79efce8f15003a7dc6": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          91,
+          91
+        ],
+        "chars": [
+          370,
+          373
+        ],
+        "text": "Sky",
+        "raw": 11.95184850692749,
+        "cls": 3.8601776361465454,
+        "margin": 8.091670870780945
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "Sky",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "Sky",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "Sky",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "5730ab63396df91900096261": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          36,
+          40
+        ],
+        "chars": [
+          137,
+          173
+        ],
+        "text": "middle period of classical antiquity",
+        "raw": 14.151276588439941,
+        "cls": 3.3239582777023315,
+        "margin": 10.82731831073761
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "middle period of classical antiquity",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "middle period of classical antiquity",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "middle period of classical antiquity",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "5730ac782461fd1900a9cf77": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          82,
+          82
+        ],
+        "chars": [
+          356,
+          364
+        ],
+        "text": "Napoleon",
+        "raw": 12.842997550964355,
+        "cls": -2.5326220989227295,
+        "margin": 15.375619649887085
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "Napoleon",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "Napoleon",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "Napoleon",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "56e202e9e3433e1400423243": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          68,
+          71
+        ],
+        "chars": [
+          265,
+          290
+        ],
+        "text": "time and space complexity",
+        "raw": 13.843106269836426,
+        "cls": 0.4853588044643402,
+        "margin": 13.357747465372086
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "time and space complexity",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "time and space complexity",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "time and space complexity",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "5727ec062ca10214002d99b6": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          37,
+          38
+        ],
+        "chars": [
+          131,
+          144
+        ],
+        "text": "workers wages",
+        "raw": 0.3341972231864929,
+        "cls": 11.205245971679688,
+        "margin": -10.871048748493195
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "workers wages",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "workers wages",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "workers wages",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "56e20a3ae3433e140042324e": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          134,
+          134
+        ],
+        "chars": [
+          502,
+          504
+        ],
+        "text": "21",
+        "raw": 12.887639045715332,
+        "cls": 1.2274241745471954,
+        "margin": 11.660214871168137
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "21",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "21",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "21",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "5729f39a6aef05140015514c": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          16,
+          23
+        ],
+        "chars": [
+          0,
+          30
+        ],
+        "text": "Killer T cells are a sub-group",
+        "raw": 12.013385772705078,
+        "cls": 1.6797849535942078,
+        "margin": 10.33360081911087
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "Killer T cells are a sub-group",
+        "em": 0,
+        "f1": 0.7499999999999999
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "Killer T cells are a sub-group",
+        "em": 0,
+        "f1": 0.7499999999999999
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "Killer T cells are a sub-group",
+        "em": 0,
+        "f1": 0.7499999999999999
+      }
+    }
+  },
+  "57300761947a6a140053cf9d": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          20,
+          22
+        ],
+        "chars": [
+          27,
+          36
+        ],
+        "text": "Herodotus",
+        "raw": 10.738261699676514,
+        "cls": 6.335724115371704,
+        "margin": 4.40253758430481
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "Herodotus",
+        "em": 0,
+        "f1": 0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "Herodotus",
+        "em": 0,
+        "f1": 0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "Herodotus",
+        "em": 0,
+        "f1": 0
+      }
+    }
+  },
+  "572fc78d04bcaa1900d76d0b": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          74,
+          74
+        ],
+        "chars": [
+          379,
+          385
+        ],
+        "text": "fourth",
+        "raw": 10.675176620483398,
+        "cls": 7.602322578430176,
+        "margin": 3.0728540420532227
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "fourth",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "fourth",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "fourth",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "57274eca5951b619008f87ff": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          21,
+          21
+        ],
+        "chars": [
+          28,
+          30
+        ],
+        "text": "88",
+        "raw": 12.327857971191406,
+        "cls": -4.168701410293579,
+        "margin": 16.496559381484985
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "88",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "88",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "88",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "573361404776f4190066093d": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          43,
+          44
+        ],
+        "chars": [
+          168,
+          180
+        ],
+        "text": "14th century",
+        "raw": 14.597191333770752,
+        "cls": -3.8829325437545776,
+        "margin": 18.48012387752533
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "14th century",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "14th century",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "14th century",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "572f65e9b2c2fd14005680cb": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          10,
+          11
+        ],
+        "chars": [
+          0,
+          9
+        ],
+        "text": "The Rhine",
+        "raw": 13.45228624343872,
+        "cls": -1.9771587252616882,
+        "margin": 15.429444968700409
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "The Rhine",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "The Rhine",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "The Rhine",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "573020f7b2c2fd14005688fa": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          70,
+          70
+        ],
+        "chars": [
+          269,
+          273
+        ],
+        "text": "2007",
+        "raw": 12.741909980773926,
+        "cls": -5.744305372238159,
+        "margin": 18.486215353012085
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "2007",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "2007",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "2007",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "57378862c3c5551400e51f21": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          19,
+          21
+        ],
+        "chars": [
+          18,
+          40
+        ],
+        "text": "a dimensional constant",
+        "raw": 14.153718948364258,
+        "cls": 4.944646835327148,
+        "margin": 9.20907211303711
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "a dimensional constant",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "a dimensional constant",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "a dimensional constant",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "5705f7c875f01819005e77e0": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          147,
+          149
+        ],
+        "chars": [
+          680,
+          713
+        ],
+        "text": "international metropolitan region",
+        "raw": 12.962481498718262,
+        "cls": 3.593175172805786,
+        "margin": 9.369306325912476
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "international metropolitan region",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "international metropolitan region",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "international metropolitan region",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "57060f3e75f01819005e7922": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          12,
+          14
+        ],
+        "chars": [
+          0,
+          18
+        ],
+        "text": "Downtown San Diego",
+        "raw": 13.547215461730957,
+        "cls": -2.5685386657714844,
+        "margin": 16.11575412750244
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "Downtown San Diego",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "Downtown San Diego",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "Downtown San Diego",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "57060f3e75f01819005e7924": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          73,
+          74
+        ],
+        "chars": [
+          306,
+          318
+        ],
+        "text": "North County",
+        "raw": 13.57503080368042,
+        "cls": 2.9100195169448853,
+        "margin": 10.665011286735535
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "North County",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "North County",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "North County",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "57269aa65951b619008f77ab": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          29,
+          30
+        ],
+        "chars": [
+          77,
+          95
+        ],
+        "text": "administrative law",
+        "raw": 13.744713306427002,
+        "cls": 1.6849875450134277,
+        "margin": 12.059725761413574
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "administrative law",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "administrative law",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "administrative law",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "5727d6154b864d1900163e34": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          23,
+          26
+        ],
+        "chars": [
+          47,
+          54
+        ],
+        "text": "$38,000",
+        "raw": 14.308791160583496,
+        "cls": -2.6172322034835815,
+        "margin": 16.926023364067078
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "$38,000",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "$38,000",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "$38,000",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "573314e3d058e614000b56f2": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          87,
+          90
+        ],
+        "chars": [
+          367,
+          393
+        ],
+        "text": "UNESCO World Heritage Site",
+        "raw": 13.614418029785156,
+        "cls": -5.6921703815460205,
+        "margin": 19.306588411331177
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "UNESCO World Heritage Site",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "UNESCO World Heritage Site",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "UNESCO World Heritage Site",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "572883a33acd2414000dfa7a": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          35,
+          40
+        ],
+        "chars": [
+          119,
+          142
+        ],
+        "text": "Han Chinese and Khitans",
+        "raw": 13.920223236083984,
+        "cls": 4.3157830238342285,
+        "margin": 9.604440212249756
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "Han Chinese and Khitans",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "Han Chinese and Khitans",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "Han Chinese and Khitans",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "5705fc3a52bb89140068976d": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          88,
+          89
+        ],
+        "chars": [
+          353,
+          362
+        ],
+        "text": "very rare",
+        "raw": 13.06880521774292,
+        "cls": 6.317168235778809,
+        "margin": 6.751636981964111
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "very rare",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "very rare",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "very rare",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "571cd88ddd7acb1400e4c18f": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          136,
+          139
+        ],
+        "chars": [
+          595,
+          605
+        ],
+        "text": "exothermic",
+        "raw": 11.747920513153076,
+        "cls": 5.790079355239868,
+        "margin": 5.957841157913208
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "exothermic",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "exothermic",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "exothermic",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "5726926a5951b619008f770d": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          175,
+          175
+        ],
+        "chars": [
+          836,
+          840
+        ],
+        "text": "2012",
+        "raw": 12.592545509338379,
+        "cls": -1.933357834815979,
+        "margin": 14.525903344154358
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "2012",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "2012",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "2012",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "5727dc473acd2414000dee45": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          121,
+          121
+        ],
+        "chars": [
+          511,
+          516
+        ],
+        "text": "three",
+        "raw": 11.577600479125977,
+        "cls": -1.2874910533428192,
+        "margin": 12.865091532468796
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "three",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "three",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "three",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "57302a3aa23a5019007fced2": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          97,
+          98
+        ],
+        "chars": [
+          476,
+          482
+        ],
+        "text": "Sharia",
+        "raw": 13.130290508270264,
+        "cls": 3.4732916355133057,
+        "margin": 9.656998872756958
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "Sharia",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "Sharia",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "Sharia",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "5728661e2ca10214002da2ec": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          309,
+          310
+        ],
+        "chars": [
+          1141,
+          1153
+        ],
+        "text": "Song dynasty",
+        "raw": 10.64395809173584,
+        "cls": 10.860621929168701,
+        "margin": -0.21666383743286133
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "Song dynasty",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "Song dynasty",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "Song dynasty",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "5733dc95d058e614000b644d": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          128,
+          130
+        ],
+        "chars": [
+          518,
+          537
+        ],
+        "text": "ignored the warning",
+        "raw": 13.178661823272705,
+        "cls": -3.0730615854263306,
+        "margin": 16.251723408699036
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "ignored the warning",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "ignored the warning",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "ignored the warning",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "57269bb8708984140094cb98": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          296,
+          297
+        ],
+        "chars": [
+          1332,
+          1349
+        ],
+        "text": "Treaty provisions",
+        "raw": 12.982782363891602,
+        "cls": 2.132490634918213,
+        "margin": 10.850291728973389
+      },
+      {
+        "window": 1,
+        "tokens": [
+          56,
+          57
+        ],
+        "chars": [
+          1332,
+          1349
+        ],
+        "text": "Treaty provisions",
+        "raw": 13.722456932067871,
+        "cls": 0.08568382449448109,
+        "margin": 13.63677310757339
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "Treaty provisions",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 1,
+        "text": "Treaty provisions",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 1,
+        "text": "Treaty provisions",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "57376828c3c5551400e51ebc": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          136,
+          136
+        ],
+        "chars": [
+          598,
+          607
+        ],
+        "text": "ambiguous",
+        "raw": 12.750704765319824,
+        "cls": -0.7133318781852722,
+        "margin": 13.464036643505096
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "ambiguous",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "ambiguous",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "ambiguous",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "572faec7b2c2fd1400568334": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          46,
+          49
+        ],
+        "chars": [
+          214,
+          228
+        ],
+        "text": "Enric Miralles",
+        "raw": 13.519660949707031,
+        "cls": -5.143551349639893,
+        "margin": 18.663212299346924
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "Enric Miralles",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "Enric Miralles",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "Enric Miralles",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "572f5875947a6a140053c89b": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          35,
+          37
+        ],
+        "chars": [
+          99,
+          105
+        ],
+        "text": "Fußach",
+        "raw": 11.338757038116455,
+        "cls": 5.54981541633606,
+        "margin": 5.7889416217803955
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "Fußach",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "Fußach",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "Fußach",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "57287b4a4b864d1900164a2a": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          78,
+          81
+        ],
+        "chars": [
+          297,
+          307
+        ],
+        "text": "Il milione",
+        "raw": 12.33521318435669,
+        "cls": -4.441693067550659,
+        "margin": 16.77690625190735
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "Il milione",
+        "em": 0,
+        "f1": 0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "Il milione",
+        "em": 0,
+        "f1": 0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "Il milione",
+        "em": 0,
+        "f1": 0
+      }
+    }
+  },
+  "57339ad74776f41900660e89": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          65,
+          65
+        ],
+        "chars": [
+          271,
+          277
+        ],
+        "text": "Warsaw",
+        "raw": 11.308971881866455,
+        "cls": -4.511804580688477,
+        "margin": 15.820776462554932
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "Warsaw",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "Warsaw",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "Warsaw",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "570961aa200fba1400367f19": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          196,
+          199
+        ],
+        "chars": [
+          876,
+          887
+        ],
+        "text": "3.5 million",
+        "raw": 13.52538776397705,
+        "cls": 2.6466751098632812,
+        "margin": 10.87871265411377
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "3.5 million",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "3.5 million",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "3.5 million",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "572a13841d0469140077973e": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          44,
+          44
+        ],
+        "chars": [
+          200,
+          209
+        ],
+        "text": "Economist",
+        "raw": 12.31734848022461,
+        "cls": 1.428703486919403,
+        "margin": 10.888644993305206
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "Economist",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "Economist",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "Economist",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "572fbea404bcaa1900d76c5f": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          133,
+          134
+        ],
+        "chars": [
+          597,
+          608
+        ],
+        "text": "cannot vote",
+        "raw": 9.359322547912598,
+        "cls": 10.453450679779053,
+        "margin": -1.094128131866455
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "cannot vote",
+        "em": 0,
+        "f1": 0.6666666666666666
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "cannot vote",
+        "em": 0,
+        "f1": 0.6666666666666666
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "cannot vote",
+        "em": 0,
+        "f1": 0.6666666666666666
+      }
+    }
+  },
+  "572f59b4a23a5019007fc587": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          81,
+          85
+        ],
+        "chars": [
+          290,
+          319
+        ],
+        "text": "greater density of cold water",
+        "raw": 13.81965160369873,
+        "cls": 0.8749688565731049,
+        "margin": 12.944682747125626
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "greater density of cold water",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "greater density of cold water",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "greater density of cold water",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "56e17644e3433e1400422f41": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          49,
+          51
+        ],
+        "chars": [
+          161,
+          192
+        ],
+        "text": "computational complexity theory",
+        "raw": 12.396756172180176,
+        "cls": 7.82927680015564,
+        "margin": 4.567479372024536
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "computational complexity theory",
+        "em": 0,
+        "f1": 0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "computational complexity theory",
+        "em": 0,
+        "f1": 0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "computational complexity theory",
+        "em": 0,
+        "f1": 0
+      }
+    }
+  },
+  "57274e145951b619008f87e7": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          45,
+          47
+        ],
+        "chars": [
+          189,
+          203
+        ],
+        "text": "aided' schools",
+        "raw": 13.50817346572876,
+        "cls": -4.107043504714966,
+        "margin": 17.615216970443726
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "aided' schools",
+        "em": 0,
+        "f1": 0.6666666666666666
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "aided' schools",
+        "em": 0,
+        "f1": 0.6666666666666666
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "aided' schools",
+        "em": 0,
+        "f1": 0.6666666666666666
+      }
+    }
+  },
+  "5730b7ce069b5314008322c7": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          199,
+          200
+        ],
+        "chars": [
+          982,
+          988
+        ],
+        "text": "racket",
+        "raw": 12.876993179321289,
+        "cls": 4.103285789489746,
+        "margin": 8.773707389831543
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "racket",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "racket",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "racket",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "5727e8424b864d1900163fc2": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          70,
+          71
+        ],
+        "chars": [
+          253,
+          269
+        ],
+        "text": "Inherited wealth",
+        "raw": 13.991479396820068,
+        "cls": -2.950873851776123,
+        "margin": 16.94235324859619
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "Inherited wealth",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "Inherited wealth",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "Inherited wealth",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "57338007d058e614000b5bda": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          28,
+          30
+        ],
+        "chars": [
+          44,
+          58
+        ],
+        "text": "multi-cultural",
+        "raw": 13.80868911743164,
+        "cls": 0.98470538854599,
+        "margin": 12.82398372888565
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "multi-cultural",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "multi-cultural",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "multi-cultural",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "571cb27fdd7acb1400e4c136": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          105,
+          107
+        ],
+        "chars": [
+          433,
+          458
+        ],
+        "text": "lower global temperatures",
+        "raw": 11.64496660232544,
+        "cls": 5.129528760910034,
+        "margin": 6.515437841415405
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "lower global temperatures",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "lower global temperatures",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "lower global temperatures",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "5730876a396df9190009617c": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          121,
+          121
+        ],
+        "chars": [
+          526,
+          537
+        ],
+        "text": "imperialism",
+        "raw": 12.975637912750244,
+        "cls": -2.5218247175216675,
+        "margin": 15.497462630271912
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "imperialism",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "imperialism",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "imperialism",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "5705f7c875f01819005e77de": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          96,
+          96
+        ],
+        "chars": [
+          378,
+          386
+        ],
+        "text": "suburban",
+        "raw": 12.26933479309082,
+        "cls": -6.649816036224365,
+        "margin": 18.919150829315186
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "suburban",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "suburban",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "suburban",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "5725e748ec44d21400f3d736": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          32,
+          32
+        ],
+        "chars": [
+          105,
+          112
+        ],
+        "text": "decades",
+        "raw": 11.609241485595703,
+        "cls": -1.3960749506950378,
+        "margin": 13.005316436290741
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "decades",
+        "em": 0,
+        "f1": 0.6666666666666666
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "decades",
+        "em": 0,
+        "f1": 0.6666666666666666
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "decades",
+        "em": 0,
+        "f1": 0.6666666666666666
+      }
+    }
+  },
+  "57332f81d058e614000b577a": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          138,
+          143
+        ],
+        "chars": [
+          612,
+          640
+        ],
+        "text": "UNESCO's World Heritage list",
+        "raw": 13.744745254516602,
+        "cls": -3.8422207832336426,
+        "margin": 17.586966037750244
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "UNESCO's World Heritage list",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "UNESCO's World Heritage list",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "UNESCO's World Heritage list",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "57339902d058e614000b5e74": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          99,
+          104
+        ],
+        "chars": [
+          411,
+          430
+        ],
+        "text": "more than 10,000 m2",
+        "raw": 12.316574573516846,
+        "cls": 1.4887531995773315,
+        "margin": 10.827821373939514
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "more than 10,000 m2",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "more than 10,000 m2",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "more than 10,000 m2",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "56e1ec83cd28a01900c67c0a": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          14,
+          17
+        ],
+        "chars": [
+          4,
+          33
+        ],
+        "text": "integer factorization problem",
+        "raw": 12.249133110046387,
+        "cls": 3.13689923286438,
+        "margin": 9.112233877182007
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "integer factorization problem",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "integer factorization problem",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "integer factorization problem",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "5727478cf1498d1400e8f59d": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          98,
+          100
+        ],
+        "chars": [
+          405,
+          418
+        ],
+        "text": "peer tuitions",
+        "raw": 14.006250381469727,
+        "cls": -0.9990300238132477,
+        "margin": 15.005280405282974
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "peer tuitions",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "peer tuitions",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "peer tuitions",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "5725c28a271a42140099d14e": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          35,
+          39
+        ],
+        "chars": [
+          105,
+          137
+        ],
+        "text": "direct effect or indirect effect",
+        "raw": 12.594903945922852,
+        "cls": 1.6761776804924011,
+        "margin": 10.91872626543045
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "direct effect or indirect effect",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "direct effect or indirect effect",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "direct effect or indirect effect",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "57268c01dd62a815002e8915": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          212,
+          232
+        ],
+        "chars": [
+          932,
+          1018
+        ],
+        "text": "accidental introduction of the Mnemiopsis-eating North American ctenophore Beroe ovata",
+        "raw": 13.412583827972412,
+        "cls": -0.8445065021514893,
+        "margin": 14.257090330123901
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "accidental introduction of the Mnemiopsis-eating North American ctenophore Beroe ovata",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "accidental introduction of the Mnemiopsis-eating North American ctenophore Beroe ovata",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "accidental introduction of the Mnemiopsis-eating North American ctenophore Beroe ovata",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "57337ddc4776f41900660bbe": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          148,
+          154
+        ],
+        "chars": [
+          590,
+          627
+        ],
+        "text": "to clean them of plants and sediments",
+        "raw": 14.067681312561035,
+        "cls": -5.57986855506897,
+        "margin": 19.647549867630005
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "to clean them of plants and sediments",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "to clean them of plants and sediments",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "to clean them of plants and sediments",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "57060cc352bb891400689811": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          43,
+          44
+        ],
+        "chars": [
+          148,
+          159
+        ],
+        "text": "Los Angeles",
+        "raw": 11.394824028015137,
+        "cls": -2.5562124252319336,
+        "margin": 13.95103645324707
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "Los Angeles",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "Los Angeles",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "Los Angeles",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "5728855d3acd2414000dfa8f": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          87,
+          89
+        ],
+        "chars": [
+          302,
+          317
+        ],
+        "text": "the Korean King",
+        "raw": 10.451255798339844,
+        "cls": 9.434436321258545,
+        "margin": 1.0168194770812988
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "the Korean King",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "the Korean King",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "the Korean King",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "5733a560d058e614000b5f77": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          29,
+          29
+        ],
+        "chars": [
+          70,
+          76
+        ],
+        "text": "legend",
+        "raw": 2.3900221288204193,
+        "cls": 10.562924861907959,
+        "margin": -8.17290273308754
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "legend",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "legend",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "legend",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "57332b66d058e614000b5759": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          42,
+          45
+        ],
+        "chars": [
+          148,
+          174
+        ],
+        "text": "areas controlled by Russia",
+        "raw": 13.410550594329834,
+        "cls": -1.4875463843345642,
+        "margin": 14.898096978664398
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "areas controlled by Russia",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "areas controlled by Russia",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "areas controlled by Russia",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "5725ec8289a1e219009ac0b0": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          230,
+          230
+        ],
+        "chars": [
+          1014,
+          1018
+        ],
+        "text": "1914",
+        "raw": 12.68767499923706,
+        "cls": -5.3296685218811035,
+        "margin": 18.017343521118164
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "1914",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "1914",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "1914",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "573382d24776f41900660c3b": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          203,
+          209
+        ],
+        "chars": [
+          892,
+          911
+        ],
+        "text": "191.766 billion PLN",
+        "raw": 13.928568363189697,
+        "cls": -5.733509540557861,
+        "margin": 19.66207790374756
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "191.766 billion PLN",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "191.766 billion PLN",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "191.766 billion PLN",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "57286c8cff5b5019007da21b": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          76,
+          79
+        ],
+        "chars": [
+          243,
+          255
+        ],
+        "text": "Kong Duancao",
+        "raw": 12.686766147613525,
+        "cls": 6.457010984420776,
+        "margin": 6.229755163192749
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "Kong Duancao",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "Kong Duancao",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "Kong Duancao",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "57309564069b5314008321a5": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          17,
+          17
+        ],
+        "chars": [
+          52,
+          56
+        ],
+        "text": "1919",
+        "raw": 12.664621829986572,
+        "cls": 3.41130793094635,
+        "margin": 9.253313899040222
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "1919",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "1919",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "1919",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "57097c8fed30961900e841f2": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          135,
+          137
+        ],
+        "chars": [
+          558,
+          575
+        ],
+        "text": "Welfare Cash Card",
+        "raw": 13.116390705108643,
+        "cls": -0.819001778960228,
+        "margin": 13.93539248406887
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "Welfare Cash Card",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "Welfare Cash Card",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "Welfare Cash Card",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "572ff56304bcaa1900d76f31": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          104,
+          110
+        ],
+        "chars": [
+          339,
+          357
+        ],
+        "text": "Wijk bij Duurstede",
+        "raw": 14.403900623321533,
+        "cls": 0.3873684033751488,
+        "margin": 14.016532219946384
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "Wijk bij Duurstede",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "Wijk bij Duurstede",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "Wijk bij Duurstede",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "572fe393947a6a140053cdbd": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          50,
+          53
+        ],
+        "chars": [
+          178,
+          194
+        ],
+        "text": "Hoek van Holland",
+        "raw": 8.5904860496521,
+        "cls": 9.698310852050781,
+        "margin": -1.1078248023986816
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "Hoek van Holland",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "Hoek van Holland",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "Hoek van Holland",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "5727e6cbff5b5019007d97f0": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          317,
+          321
+        ],
+        "chars": [
+          1371,
+          1379
+        ],
+        "text": "$759,900",
+        "raw": 13.185106754302979,
+        "cls": 6.5169384479522705,
+        "margin": 6.668168306350708
+      },
+      {
+        "window": 1,
+        "tokens": [
+          88,
+          92
+        ],
+        "chars": [
+          1371,
+          1379
+        ],
+        "text": "$759,900",
+        "raw": 13.821982383728027,
+        "cls": 4.566599130630493,
+        "margin": 9.255383253097534
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "$759,900",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 1,
+        "text": "$759,900",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 1,
+        "text": "$759,900",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "57302a3aa23a5019007fcecf": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          11,
+          12
+        ],
+        "chars": [
+          0,
+          11
+        ],
+        "text": "The Taliban",
+        "raw": 12.303764820098877,
+        "cls": 5.161142110824585,
+        "margin": 7.142622709274292
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "The Taliban",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "The Taliban",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "The Taliban",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "57265c10f1498d1400e8dd38": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          172,
+          172
+        ],
+        "chars": [
+          679,
+          685
+        ],
+        "text": "nerves",
+        "raw": 11.880770206451416,
+        "cls": 1.2420525550842285,
+        "margin": 10.638717651367188
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "nerves",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "nerves",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "nerves",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "571a484210f8ca1400304fc1": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          185,
+          185
+        ],
+        "chars": [
+          795,
+          799
+        ],
+        "text": "half",
+        "raw": 12.852839469909668,
+        "cls": -2.2483354806900024,
+        "margin": 15.10117495059967
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "half",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "half",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "half",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "573009a004bcaa1900d77051": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          75,
+          76
+        ],
+        "chars": [
+          248,
+          262
+        ],
+        "text": "Lower Lorraine",
+        "raw": 14.791953563690186,
+        "cls": -2.0551941990852356,
+        "margin": 16.84714776277542
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "Lower Lorraine",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "Lower Lorraine",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "Lower Lorraine",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "572f57c704bcaa1900d7686e": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          41,
+          43
+        ],
+        "chars": [
+          108,
+          119
+        ],
+        "text": "Alter Rhein",
+        "raw": 13.065101623535156,
+        "cls": 3.8545058965682983,
+        "margin": 9.210595726966858
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "Alter Rhein",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "Alter Rhein",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "Alter Rhein",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "570960cf200fba1400367f03": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          136,
+          137
+        ],
+        "chars": [
+          555,
+          563
+        ],
+        "text": "OneDrive",
+        "raw": 12.538156986236572,
+        "cls": 3.040790319442749,
+        "margin": 9.497366666793823
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "OneDrive",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "OneDrive",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "OneDrive",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "572a05eb3f37b31900478657": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          148,
+          148
+        ],
+        "chars": [
+          737,
+          745
+        ],
+        "text": "economic",
+        "raw": 11.254785060882568,
+        "cls": 1.1720211505889893,
+        "margin": 10.082763910293579
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "economic",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "economic",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "economic",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "5705edcd52bb8914006896cd": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          169,
+          173
+        ],
+        "chars": [
+          740,
+          759
+        ],
+        "text": "Tehachapi Mountains",
+        "raw": 14.207327365875244,
+        "cls": -0.6131685376167297,
+        "margin": 14.820495903491974
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "Tehachapi Mountains",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "Tehachapi Mountains",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "Tehachapi Mountains",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "5727d0f73acd2414000ded15": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          116,
+          118
+        ],
+        "chars": [
+          503,
+          515
+        ],
+        "text": "$230 million",
+        "raw": 13.76915168762207,
+        "cls": 0.30559447407722473,
+        "margin": 13.463557213544846
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "$230 million",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "$230 million",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "$230 million",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "5725f00938643c19005aced7": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          25,
+          29
+        ],
+        "chars": [
+          105,
+          120
+        ],
+        "text": "M. Theo Kearney",
+        "raw": 13.789305686950684,
+        "cls": -6.109318733215332,
+        "margin": 19.898624420166016
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "M. Theo Kearney",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "M. Theo Kearney",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "M. Theo Kearney",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "5729fb003f37b3190047862a": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          116,
+          121
+        ],
+        "chars": [
+          556,
+          571
+        ],
+        "text": "cholecalciferol",
+        "raw": 14.00752305984497,
+        "cls": -3.4930132627487183,
+        "margin": 17.50053632259369
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "cholecalciferol",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "cholecalciferol",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "cholecalciferol",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "572fce13a23a5019007fca13": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          101,
+          111
+        ],
+        "chars": [
+          458,
+          529
+        ],
+        "text": "whether the bill is within the legislative competence of the Parliament",
+        "raw": 9.246608257293701,
+        "cls": 11.22728157043457,
+        "margin": -1.9806733131408691
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "whether the bill is within the legislative competence of the Parliament",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "whether the bill is within the legislative competence of the Parliament",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "whether the bill is within the legislative competence of the Parliament",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "57264e455951b619008f6f65": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          66,
+          68
+        ],
+        "chars": [
+          259,
+          276
+        ],
+        "text": "Santer Commission",
+        "raw": 13.943072319030762,
+        "cls": 2.843803286552429,
+        "margin": 11.099269032478333
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "Santer Commission",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "Santer Commission",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "Santer Commission",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "5727ea45ff5b5019007d986f": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          119,
+          122
+        ],
+        "chars": [
+          585,
+          599
+        ],
+        "text": "stagnant wages",
+        "raw": 11.755715370178223,
+        "cls": 8.419629573822021,
+        "margin": 3.336085796356201
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "stagnant wages",
+        "em": 0,
+        "f1": 0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "stagnant wages",
+        "em": 0,
+        "f1": 0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "stagnant wages",
+        "em": 0,
+        "f1": 0
+      }
+    }
+  },
+  "5728f3724b864d1900165119": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          57,
+          58
+        ],
+        "chars": [
+          247,
+          253
+        ],
+        "text": "430 BC",
+        "raw": 14.042885303497314,
+        "cls": 0.19905786961317062,
+        "margin": 13.843827433884144
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "430 BC",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "430 BC",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "430 BC",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "572a12386aef051400155236": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          264,
+          268
+        ],
+        "chars": [
+          1102,
+          1109
+        ],
+        "text": "Th1/Th2",
+        "raw": 14.296426773071289,
+        "cls": -1.0894449353218079,
+        "margin": 15.385871708393097
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "Th1/Th2",
+        "em": 0,
+        "f1": 0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "Th1/Th2",
+        "em": 0,
+        "f1": 0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "Th1/Th2",
+        "em": 0,
+        "f1": 0
+      }
+    }
+  },
+  "5726bcde708984140094cfc1": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          93,
+          95
+        ],
+        "chars": [
+          380,
+          400
+        ],
+        "text": "Commission v Austria",
+        "raw": 14.431731700897217,
+        "cls": 3.632121443748474,
+        "margin": 10.799610257148743
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "Commission v Austria",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "Commission v Austria",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "Commission v Austria",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "57300200b2c2fd140056872b": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          58,
+          60
+        ],
+        "chars": [
+          214,
+          226
+        ],
+        "text": "unity of God",
+        "raw": 15.04892349243164,
+        "cls": -2.8226412534713745,
+        "margin": 17.871564745903015
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "unity of God",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "unity of God",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "unity of God",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "571a4ead10f8ca1400304fdf": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          33,
+          35
+        ],
+        "chars": [
+          103,
+          118
+        ],
+        "text": "2nd century BCE",
+        "raw": 13.715587139129639,
+        "cls": -0.2932906374335289,
+        "margin": 14.008877776563168
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "2nd century BCE",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "2nd century BCE",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "2nd century BCE",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "5730035e04bcaa1900d77001": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          31,
+          31
+        ],
+        "chars": [
+          104,
+          108
+        ],
+        "text": "1928",
+        "raw": 12.660662174224854,
+        "cls": -4.757831335067749,
+        "margin": 17.418493509292603
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "1928",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "1928",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "1928",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "57109275b654c5140001f9a0": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          65,
+          66
+        ],
+        "chars": [
+          227,
+          237
+        ],
+        "text": "New France",
+        "raw": 10.917763710021973,
+        "cls": 10.139641284942627,
+        "margin": 0.7781224250793457
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "New France",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "New France",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "New France",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "57107e6ca58dae1900cd69f5": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          113,
+          120
+        ],
+        "chars": [
+          491,
+          526
+        ],
+        "text": "the Huguenots had their own militia",
+        "raw": 13.384011268615723,
+        "cls": 1.1929277777671814,
+        "margin": 12.191083490848541
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "the Huguenots had their own militia",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "the Huguenots had their own militia",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "the Huguenots had their own militia",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "571c8eb9dd7acb1400e4c0f8": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          32,
+          36
+        ],
+        "chars": [
+          53,
+          82
+        ],
+        "text": "no overall increase in weight",
+        "raw": 1.208766609430313,
+        "cls": 11.660964965820312,
+        "margin": -10.45219835639
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "no overall increase in weight",
+        "em": 0,
+        "f1": 0.33333333333333337
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "no overall increase in weight",
+        "em": 0,
+        "f1": 0.33333333333333337
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "no overall increase in weight",
+        "em": 0,
+        "f1": 0.33333333333333337
+      }
+    }
+  },
+  "57288428ff5b5019007da292": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          192,
+          197
+        ],
+        "chars": [
+          919,
+          944
+        ],
+        "text": "Muslims in the semu class",
+        "raw": 12.298076152801514,
+        "cls": -0.43543147295713425,
+        "margin": 12.733507625758648
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "Muslims in the semu class",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "Muslims in the semu class",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "Muslims in the semu class",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "5733f5264776f419006615a5": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          86,
+          97
+        ],
+        "chars": [
+          401,
+          473
+        ],
+        "text": "never ratified by the colonial legislatures nor approved of by the crown",
+        "raw": 10.896388053894043,
+        "cls": -3.481994867324829,
+        "margin": 14.378382921218872
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "never ratified by the colonial legislatures nor approved of by the crown",
+        "em": 0,
+        "f1": 0.7692307692307693
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "never ratified by the colonial legislatures nor approved of by the crown",
+        "em": 0,
+        "f1": 0.7692307692307693
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "never ratified by the colonial legislatures nor approved of by the crown",
+        "em": 0,
+        "f1": 0.7692307692307693
+      }
+    }
+  },
+  "572883a33acd2414000dfa7d": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          254,
+          259
+        ],
+        "chars": [
+          1138,
+          1149
+        ],
+        "text": "Qara-Khitay",
+        "raw": 12.639698505401611,
+        "cls": -0.8079180717468262,
+        "margin": 13.447616577148438
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "Qara-Khitay",
+        "em": 0,
+        "f1": 0.6666666666666666
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "Qara-Khitay",
+        "em": 0,
+        "f1": 0.6666666666666666
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "Qara-Khitay",
+        "em": 0,
+        "f1": 0.6666666666666666
+      }
+    }
+  },
+  "573786b51c4567190057448f": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          77,
+          82
+        ],
+        "chars": [
+          391,
+          422
+        ],
+        "text": "the mass of the attracting body",
+        "raw": 13.893370628356934,
+        "cls": 1.9186972379684448,
+        "margin": 11.974673390388489
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "the mass of the attracting body",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "the mass of the attracting body",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "the mass of the attracting body",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "5727d88b4b864d1900163e5f": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          80,
+          88
+        ],
+        "chars": [
+          348,
+          395
+        ],
+        "text": "Western art from the Middle Ages to the present",
+        "raw": 14.036299228668213,
+        "cls": -1.2754389643669128,
+        "margin": 15.311738193035126
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "Western art from the Middle Ages to the present",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "Western art from the Middle Ages to the present",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "Western art from the Middle Ages to the present",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "5705e33f52bb89140068964c": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          34,
+          38
+        ],
+        "chars": [
+          54,
+          92
+        ],
+        "text": "greater Southern California Megaregion",
+        "raw": 13.930911540985107,
+        "cls": 1.5486843585968018,
+        "margin": 12.382227182388306
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "greater Southern California Megaregion",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "greater Southern California Megaregion",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "greater Southern California Megaregion",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "572757bef1498d1400e8f690": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          32,
+          40
+        ],
+        "chars": [
+          87,
+          124
+        ],
+        "text": "Brown v. Board of Education of Topeka",
+        "raw": 14.338600158691406,
+        "cls": 0.2809825986623764,
+        "margin": 14.05761756002903
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "Brown v. Board of Education of Topeka",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "Brown v. Board of Education of Topeka",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "Brown v. Board of Education of Topeka",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "57263677ec44d21400f3dc4a": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          83,
+          99
+        ],
+        "chars": [
+          356,
+          454
+        ],
+        "text": "described a general architecture for a large-scale, distributed, survivable communications network",
+        "raw": 11.641421794891357,
+        "cls": 1.5981608927249908,
+        "margin": 10.043260902166367
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "described a general architecture for a large-scale, distributed, survivable communications network",
+        "em": 0,
+        "f1": 0.9411764705882353
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "described a general architecture for a large-scale, distributed, survivable communications network",
+        "em": 0,
+        "f1": 0.9411764705882353
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "described a general architecture for a large-scale, distributed, survivable communications network",
+        "em": 0,
+        "f1": 0.9411764705882353
+      }
+    }
+  },
+  "572648d1708984140094c15d": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          10,
+          16
+        ],
+        "chars": [
+          4,
+          44
+        ],
+        "text": "Very high-speed Backbone Network Service",
+        "raw": 13.573964595794678,
+        "cls": -1.4774382710456848,
+        "margin": 15.051402866840363
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "Very high-speed Backbone Network Service",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "Very high-speed Backbone Network Service",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "Very high-speed Backbone Network Service",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "5705e3f252bb89140068966e": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          203,
+          207
+        ],
+        "chars": [
+          1015,
+          1032
+        ],
+        "text": "over 17.5 million",
+        "raw": 11.908708572387695,
+        "cls": 6.22109055519104,
+        "margin": 5.687618017196655
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "over 17.5 million",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "over 17.5 million",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "over 17.5 million",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "57268e2bf1498d1400e8e3b0": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          26,
+          36
+        ],
+        "chars": [
+          63,
+          118
+        ],
+        "text": "common rules for coal and steel, and then atomic energy",
+        "raw": 12.453514575958252,
+        "cls": 5.7630767822265625,
+        "margin": 6.6904377937316895
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "common rules for coal and steel, and then atomic energy",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "common rules for coal and steel, and then atomic energy",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "common rules for coal and steel, and then atomic energy",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "573766251c45671900574471": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          26,
+          27
+        ],
+        "chars": [
+          67,
+          90
+        ],
+        "text": "intuitive understanding",
+        "raw": 13.62988805770874,
+        "cls": -1.6654123067855835,
+        "margin": 15.295300364494324
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "intuitive understanding",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "intuitive understanding",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "intuitive understanding",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "5730035e04bcaa1900d77004": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          65,
+          68
+        ],
+        "chars": [
+          252,
+          262
+        ],
+        "text": "the Qur'an",
+        "raw": 13.764379978179932,
+        "cls": -2.8490030765533447,
+        "margin": 16.613383054733276
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "the Qur'an",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "the Qur'an",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "the Qur'an",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "56e1a564cd28a01900c67a4b": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          62,
+          71
+        ],
+        "chars": [
+          205,
+          253
+        ],
+        "text": "the maximum time taken over all inputs of size n",
+        "raw": 6.1325578689575195,
+        "cls": 10.52109146118164,
+        "margin": -4.388533592224121
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "the maximum time taken over all inputs of size n",
+        "em": 0,
+        "f1": 0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "the maximum time taken over all inputs of size n",
+        "em": 0,
+        "f1": 0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "the maximum time taken over all inputs of size n",
+        "em": 0,
+        "f1": 0
+      }
+    }
+  },
+  "5726449f1125e71900ae1928": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          66,
+          70
+        ],
+        "chars": [
+          226,
+          247
+        ],
+        "text": "515 million years ago",
+        "raw": 13.017735004425049,
+        "cls": 0.4401656240224838,
+        "margin": 12.577569380402565
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "515 million years ago",
+        "em": 0,
+        "f1": 0.8571428571428571
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "515 million years ago",
+        "em": 0,
+        "f1": 0.8571428571428571
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "515 million years ago",
+        "em": 0,
+        "f1": 0.8571428571428571
+      }
+    }
+  },
+  "56e1aff7cd28a01900c67a6c": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          86,
+          88
+        ],
+        "chars": [
+          375,
+          396
+        ],
+        "text": "randomized algorithms",
+        "raw": 14.591233730316162,
+        "cls": -1.15410515666008,
+        "margin": 15.745338886976242
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "randomized algorithms",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "randomized algorithms",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "randomized algorithms",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "571c7d55dd7acb1400e4c0c4": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          29,
+          31
+        ],
+        "chars": [
+          72,
+          81
+        ],
+        "text": "monatomic",
+        "raw": 12.189022064208984,
+        "cls": 8.783365249633789,
+        "margin": 3.4056568145751953
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "monatomic",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "monatomic",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "monatomic",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "57332c1e4776f4190066073c": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          76,
+          77
+        ],
+        "chars": [
+          372,
+          375
+        ],
+        "text": "30%",
+        "raw": 13.695251941680908,
+        "cls": -2.911520838737488,
+        "margin": 16.606772780418396
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "30%",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "30%",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "30%",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "56e1e9dfe3433e14004231fe": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          96,
+          98
+        ],
+        "chars": [
+          381,
+          406
+        ],
+        "text": "polynomial time hierarchy",
+        "raw": 1.1293358206748962,
+        "cls": 11.982844352722168,
+        "margin": -10.853508532047272
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "polynomial time hierarchy",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "polynomial time hierarchy",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "polynomial time hierarchy",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "5729de24af94a219006aa689": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          16,
+          18
+        ],
+        "chars": [
+          19,
+          45
+        ],
+        "text": "higher economic inequality",
+        "raw": 14.705300331115723,
+        "cls": 0.4722086638212204,
+        "margin": 14.233091667294502
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "higher economic inequality",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "higher economic inequality",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "higher economic inequality",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "572a0e4b6aef051400155214": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          81,
+          83
+        ],
+        "chars": [
+          263,
+          282
+        ],
+        "text": "antigenic variation",
+        "raw": 13.902551651000977,
+        "cls": 5.152928352355957,
+        "margin": 8.74962329864502
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "antigenic variation",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "antigenic variation",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "antigenic variation",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "5725db98ec44d21400f3d6c5": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          23,
+          25
+        ],
+        "chars": [
+          45,
+          63
+        ],
+        "text": "far southeast side",
+        "raw": 10.875909328460693,
+        "cls": -3.9256114959716797,
+        "margin": 14.801520824432373
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "far southeast side",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "far southeast side",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "far southeast side",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "5730126ba23a5019007fcd09": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          23,
+          26
+        ],
+        "chars": [
+          68,
+          103
+        ],
+        "text": "Egyptian Islamic Jihad organization",
+        "raw": 13.845951080322266,
+        "cls": 1.269468605518341,
+        "margin": 12.576482474803925
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "Egyptian Islamic Jihad organization",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "Egyptian Islamic Jihad organization",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "Egyptian Islamic Jihad organization",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "57107e6ca58dae1900cd69f2": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          11,
+          15
+        ],
+        "chars": [
+          0,
+          29
+        ],
+        "text": "The Catholic Church in France",
+        "raw": 13.683663368225098,
+        "cls": 0.9784633219242096,
+        "margin": 12.705200046300888
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "The Catholic Church in France",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "The Catholic Church in France",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "The Catholic Church in France",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "572ffbaa947a6a140053cee7": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          49,
+          50
+        ],
+        "chars": [
+          170,
+          187
+        ],
+        "text": "dangerous enemies",
+        "raw": 14.811453342437744,
+        "cls": -3.433189868927002,
+        "margin": 18.244643211364746
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "dangerous enemies",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "dangerous enemies",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "dangerous enemies",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "57274712708984140094dbb0": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          61,
+          62
+        ],
+        "chars": [
+          278,
+          291
+        ],
+        "text": "North America",
+        "raw": 8.43211054801941,
+        "cls": 10.745236873626709,
+        "margin": -2.3131263256073
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "North America",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "North America",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "North America",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "573786b51c45671900574490": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          114,
+          114
+        ],
+        "chars": [
+          495,
+          501
+        ],
+        "text": "radius",
+        "raw": 11.906811237335205,
+        "cls": 5.793985843658447,
+        "margin": 6.112825393676758
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "radius",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "radius",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "radius",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "5729f4273f37b319004785fb": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          33,
+          42
+        ],
+        "chars": [
+          136,
+          196
+        ],
+        "text": "in the possession of already-wealthy individuals or entities",
+        "raw": 13.862701892852783,
+        "cls": 1.1109822392463684,
+        "margin": 12.751719653606415
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "in the possession of already-wealthy individuals or entities",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "in the possession of already-wealthy individuals or entities",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "in the possession of already-wealthy individuals or entities",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "572f7b33947a6a140053c9a4": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          123,
+          124
+        ],
+        "chars": [
+          406,
+          409
+        ],
+        "text": "Lek",
+        "raw": 13.855915546417236,
+        "cls": 0.1309470720589161,
+        "margin": 13.72496847435832
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "Lek",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "Lek",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "Lek",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "572754dd708984140094dc3f": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          54,
+          58
+        ],
+        "chars": [
+          235,
+          266
+        ],
+        "text": "innovative school voucher model",
+        "raw": 12.72873830795288,
+        "cls": -3.381090998649597,
+        "margin": 16.109829306602478
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "innovative school voucher model",
+        "em": 0,
+        "f1": 0.4
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "innovative school voucher model",
+        "em": 0,
+        "f1": 0.4
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "innovative school voucher model",
+        "em": 0,
+        "f1": 0.4
+      }
+    }
+  },
+  "572879574b864d1900164a16": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          75,
+          76
+        ],
+        "chars": [
+          349,
+          355
+        ],
+        "text": "Taoism",
+        "raw": 12.822910785675049,
+        "cls": 7.150285482406616,
+        "margin": 5.672625303268433
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "Taoism",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "Taoism",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "Taoism",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "57300580b2c2fd140056874d": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          149,
+          150
+        ],
+        "chars": [
+          663,
+          674
+        ],
+        "text": "Roman times",
+        "raw": 13.0410475730896,
+        "cls": 0.9483371078968048,
+        "margin": 12.092710465192795
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "Roman times",
+        "em": 0,
+        "f1": 0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "Roman times",
+        "em": 0,
+        "f1": 0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "Roman times",
+        "em": 0,
+        "f1": 0
+      }
+    }
+  },
+  "57268da7f1498d1400e8e39e": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          128,
+          131
+        ],
+        "chars": [
+          560,
+          579
+        ],
+        "text": "mid-Cambrian period",
+        "raw": 13.842006206512451,
+        "cls": 3.678532123565674,
+        "margin": 10.163474082946777
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "mid-Cambrian period",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "mid-Cambrian period",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "mid-Cambrian period",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "5710e8c8a58dae1900cd6b27": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          99,
+          102
+        ],
+        "chars": [
+          407,
+          422
+        ],
+        "text": "Cévennes region",
+        "raw": 13.091552734375,
+        "cls": -0.1469568945467472,
+        "margin": 13.238509628921747
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "Cévennes region",
+        "em": 0,
+        "f1": 0.6666666666666666
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "Cévennes region",
+        "em": 0,
+        "f1": 0.6666666666666666
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "Cévennes region",
+        "em": 0,
+        "f1": 0.6666666666666666
+      }
+    }
+  },
+  "573088da069b53140083216e": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          86,
+          92
+        ],
+        "chars": [
+          415,
+          447
+        ],
+        "text": "necessary for a state’s survival",
+        "raw": 10.759614944458008,
+        "cls": 4.688852071762085,
+        "margin": 6.070762872695923
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "necessary for a state’s survival",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "necessary for a state’s survival",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "necessary for a state’s survival",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "5726545f708984140094c2a7": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          212,
+          217
+        ],
+        "chars": [
+          980,
+          1010
+        ],
+        "text": "inversely to member state size",
+        "raw": 14.236724376678467,
+        "cls": 0.9083360433578491,
+        "margin": 13.328388333320618
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "inversely to member state size",
+        "em": 0,
+        "f1": 0.9090909090909091
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "inversely to member state size",
+        "em": 0,
+        "f1": 0.9090909090909091
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "inversely to member state size",
+        "em": 0,
+        "f1": 0.9090909090909091
+      }
+    }
+  },
+  "5726385e271a42140099d798": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          18,
+          22
+        ],
+        "chars": [
+          77,
+          112
+        ],
+        "text": "The packets are routed individually",
+        "raw": 13.116999626159668,
+        "cls": -1.5015188455581665,
+        "margin": 14.618518471717834
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "The packets are routed individually",
+        "em": 0,
+        "f1": 0.4
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "The packets are routed individually",
+        "em": 0,
+        "f1": 0.4
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "The packets are routed individually",
+        "em": 0,
+        "f1": 0.4
+      }
+    }
+  },
+  "57274d1cdd62a815002e9ab2": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          171,
+          176
+        ],
+        "chars": [
+          794,
+          810
+        ],
+        "text": "€25,000 per year",
+        "raw": 12.592175960540771,
+        "cls": 8.6691312789917,
+        "margin": 3.9230446815490723
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "€25,000 per year",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "€25,000 per year",
+        "em": 1,
+        "f1": 1.0
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "€25,000 per year",
+        "em": 1,
+        "f1": 1.0
+      }
+    }
+  },
+  "57060cc352bb89140068980e": {
+    "local": [
+      {
+        "window": 0,
+        "tokens": [
+          23,
+          24
+        ],
+        "chars": [
+          42,
+          60
+        ],
+        "text": "business districts",
+        "raw": 10.999289512634277,
+        "cls": -1.4667937755584717,
+        "margin": 12.466083288192749
+      }
+    ],
+    "answers": {
+      "first": {
+        "window": 0,
+        "text": "business districts",
+        "em": 0,
+        "f1": 0.8
+      },
+      "max_raw": {
+        "window": 0,
+        "text": "business districts",
+        "em": 0,
+        "f1": 0.8
+      },
+      "max_minus_cls": {
+        "window": 0,
+        "text": "business districts",
+        "em": 0,
+        "f1": 0.8
+      }
+    }
+  }
+}
