@@ -1,0 +1,21 @@
+{
+  "long": {
+    "correct": 106,
+    "F1": 90.22914661931206,
+    "visible": 127,
+    "tokens": 23185,
+    "mac": 7901614080
+  },
+  "split": {
+    "correct": 103,
+    "F1": 87.8202924526454,
+    "visible": 127,
+    "tokens": 25228,
+    "mac": 7901614080
+  },
+  "long_only": 3,
+  "split_only": 0,
+  "changed": 8,
+  "cut": 2,
+  "second": 69
+}

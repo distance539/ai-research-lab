@@ -1,0 +1,24 @@
+{
+  "audit": {
+    "slots": 384,
+    "winners": 325,
+    "answers": 256,
+    "changed_to_second": 8,
+    "selected_second": 24,
+    "lost_first_correct": 2,
+    "prefix_tokens": 21142
+  },
+  "sha256": {
+    "budget.py": "cfb572524fa2bf79d3799bb24a353f2b13098cba64e3467a549e19b6404a2ac2",
+    "run.py": "3d6dcd6a4ef0618a922efa141bd8c16ed7de470c80116bd1bd33845bd41ab684",
+    "check.py": "0edfc3e11d8b3a5cf011053562d8f40dc83f5e1c830563d23d5860e7e638620c",
+    "rows.json": "434dadd4ded534ec4ed8317889a2b08f10e4ca61af0b5c391bcdf3f917cd5ed9",
+    "summary.json": "69fb8a0d7085b02c5a6eeb12305ca4de227375607417d379bdf45888a1284721",
+    "protocol.json": "12da848fd97182a7f9d417dc8017a4e8dbdfb2e28e3d67c38585af5c5b4882bb",
+    "resources.json": "e4f9715ddf89cd47893ea66a11acaaac5fb4ee390738c932ec9c5e4fab2dc033",
+    "selected.json": "8e353974af594f7f8d9fb7d8ca0373fd6417a7eee978a2737625e2dfc0314427",
+    "pools.json": "15aefccf2a356821d60793a3eddeb0b283328e7a1ede11ade4d8e2900aa9baf9",
+    "official_evaluate.py": "710840ce2c2c61716334c056777032f24660b83eb9869a451036e6a24d8103c4",
+    "dev-v2.0.json": "80a5225e94905956a6446d296ca1093975c4d3b3260f1d6c8f68bc2ab77182d8"
+  }
+}

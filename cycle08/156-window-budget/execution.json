@@ -1,0 +1,23 @@
+[
+  {
+    "command": "python run.py smoke --cache CACHE --data CACHE/dev-v2.0.json",
+    "seconds": 2.98617925029248,
+    "exit": 0,
+    "stdout": "smoke 8 seconds 0.24174837581813335\n",
+    "stderr": "Some weights of the model checkpoint at CACHE/934656cdda79824eabf503ed56e15c01ddbdbe3f were not used when initializing BertForQuestionAnswering: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight']\n- This IS expected if you are initializing BertForQuestionAnswering from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).\n- This IS NOT expected if you are initializing BertForQuestionAnswering from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).\nhuggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...\nTo disable this warning, you can either:\n\t- Avoid using `tokenizers` before the fork if possible\n\t- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)\nhuggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...\nTo disable this warning, you can either:\n\t- Avoid using `tokenizers` before the fork if possible\n\t- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)\n"
+  },
+  {
+    "command": "python budget.py --cache CACHE --data CACHE/dev-v2.0.json",
+    "seconds": 10.233894458040595,
+    "exit": 0,
+    "stdout": "{'long': {'correct': 106, 'F1': 90.22914661931206, 'visible': 127, 'tokens': 23185, 'mac': 7901614080}, 'split': {'correct': 103, 'F1': 87.8202924526454, 'visible': 127, 'tokens': 25228, 'mac': 7901614080}, 'long_only': 3, 'split_only': 0, 'changed': 8, 'cut': 2, 'second': 69} {'long': 4.281296331435442, 'split': 3.697085415944457}\n",
+    "stderr": "Some weights of the model checkpoint at CACHE/934656cdda79824eabf503ed56e15c01ddbdbe3f were not used when initializing BertForQuestionAnswering: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight']\n- This IS expected if you are initializing BertForQuestionAnswering from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).\n- This IS NOT expected if you are initializing BertForQuestionAnswering from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).\nYou're using a BertTokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.\nhuggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...\nTo disable this warning, you can either:\n\t- Avoid using `tokenizers` before the fork if possible\n\t- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)\nhuggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...\nTo disable this warning, you can either:\n\t- Avoid using `tokenizers` before the fork if possible\n\t- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)\n"
+  },
+  {
+    "command": "python check.py --data CACHE/dev-v2.0.json",
+    "exit": 0,
+    "stdout": "Counter({'prefix_tokens': 21142, 'slots': 384, 'winners': 325, 'answers': 256, 'selected_second': 24, 'changed_to_second': 8, 'lost_first_correct': 2})\n",
+    "stderr": "",
+    "seconds": 0.23151133302599192
+  }
+]
