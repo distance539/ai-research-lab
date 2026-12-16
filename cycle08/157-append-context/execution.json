@@ -1,0 +1,28 @@
+[
+  {
+    "command": "python run.py smoke --cache CACHE --data CACHE/dev-v2.0.json",
+    "seconds": 5.74779574945569,
+    "exit": 0,
+    "stdout": "smoke 8 seconds 0.2508964166045189\n",
+    "stderr": "Some weights of the model checkpoint at CACHE/934656cdda79824eabf503ed56e15c01ddbdbe3f were not used when initializing BertForQuestionAnswering: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight']\n- This IS expected if you are initializing BertForQuestionAnswering from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).\n- This IS NOT expected if you are initializing BertForQuestionAnswering from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).\nhuggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...\nTo disable this warning, you can either:\n\t- Avoid using `tokenizers` before the fork if possible\n\t- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)\nhuggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...\nTo disable this warning, you can either:\n\t- Avoid using `tokenizers` before the fork if possible\n\t- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)\n"
+  },
+  {
+    "command": "python append.py --cache CACHE --data CACHE/dev-v2.0.json",
+    "seconds": 16.532482124865055,
+    "exit": 0,
+    "stdout": "{'changed': 11, 'restricted': 11, 'donor': 0}\n",
+    "stderr": "Some weights of the model checkpoint at CACHE/934656cdda79824eabf503ed56e15c01ddbdbe3f were not used when initializing BertForQuestionAnswering: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight']\n- This IS expected if you are initializing BertForQuestionAnswering from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).\n- This IS NOT expected if you are initializing BertForQuestionAnswering from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).\nYou're using a BertTokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.\nhuggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...\nTo disable this warning, you can either:\n\t- Avoid using `tokenizers` before the fork if possible\n\t- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)\nhuggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...\nTo disable this warning, you can either:\n\t- Avoid using `tokenizers` before the fork if possible\n\t- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)\n"
+  },
+  {
+    "command": "python run.py register --data CACHE/dev-v2.0.json",
+    "exit": 0,
+    "stdout": "pools {'development': 7973, 'selection': 1865, 'confirmation': 2035} selected 128\n",
+    "stderr": ""
+  },
+  {
+    "command": "python check.py --data CACHE/dev-v2.0.json",
+    "exit": 0,
+    "stdout": "{'spans': 384, 'changed': 11, 'restricted': 11, 'donor': 0, 'overlap': 9, 'clipped': 12, 'added': 12162, 'inputs': {'rows.json': '5d682f487b1cb47ea7d56d4230753db4ce048cb5e42635ae89d129931ea5dc43', 'pools.json': '15aefccf2a356821d60793a3eddeb0b283328e7a1ede11ade4d8e2900aa9baf9', 'selected.json': '8e353974af594f7f8d9fb7d8ca0373fd6417a7eee978a2737625e2dfc0314427', 'summary.json': '48c8d4c2bdfd3799198faf9cc54c06aa8fa5a8f18fbf6ab13da5fbf0e555e450', 'check.py': 'c64098b48e29d2229ff434b5c4a5408cc44d8549c774ad3a9aab739079153c01'}, 'data': '80a5225e94905956a6446d296ca1093975c4d3b3260f1d6c8f68bc2ab77182d8'}\n",
+    "stderr": ""
+  }
+]
