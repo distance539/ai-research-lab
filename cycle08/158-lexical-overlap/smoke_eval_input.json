@@ -1,0 +1,160 @@
+{
+  "data": [
+    {
+      "paragraphs": [
+        {
+          "qas": [
+            {
+              "id": "57094a79efce8f15003a7dc6",
+              "answers": [
+                {
+                  "text": "Sky",
+                  "answer_start": 370
+                },
+                {
+                  "text": "Sky",
+                  "answer_start": 370
+                },
+                {
+                  "text": "Sky",
+                  "answer_start": 370
+                }
+              ]
+            },
+            {
+              "id": "5730ab63396df91900096261",
+              "answers": [
+                {
+                  "text": "middle period of classical antiquity",
+                  "answer_start": 137
+                },
+                {
+                  "text": "the middle period of classical antiquity",
+                  "answer_start": 133
+                },
+                {
+                  "text": "the middle period of classical antiquity",
+                  "answer_start": 133
+                },
+                {
+                  "text": "the middle period of classical antiquity",
+                  "answer_start": 133
+                },
+                {
+                  "text": "middle period of classical antiquity",
+                  "answer_start": 137
+                }
+              ]
+            },
+            {
+              "id": "5730ac782461fd1900a9cf77",
+              "answers": [
+                {
+                  "text": "Napoleon",
+                  "answer_start": 356
+                },
+                {
+                  "text": "Napoleon",
+                  "answer_start": 356
+                },
+                {
+                  "text": "the defeat of Napoleon",
+                  "answer_start": 342
+                },
+                {
+                  "text": "Napoleon",
+                  "answer_start": 356
+                },
+                {
+                  "text": "defeat of Napoleon",
+                  "answer_start": 346
+                }
+              ]
+            },
+            {
+              "id": "56e202e9e3433e1400423243",
+              "answers": [
+                {
+                  "text": "time and space",
+                  "answer_start": 265
+                },
+                {
+                  "text": "definitions of time and space complexity",
+                  "answer_start": 250
+                },
+                {
+                  "text": "time and space complexity",
+                  "answer_start": 265
+                }
+              ]
+            },
+            {
+              "id": "5727ec062ca10214002d99b6",
+              "answers": [
+                {
+                  "text": "workers wages",
+                  "answer_start": 131
+                },
+                {
+                  "text": "workers wages",
+                  "answer_start": 131
+                },
+                {
+                  "text": "wages",
+                  "answer_start": 301
+                }
+              ]
+            },
+            {
+              "id": "56e20a3ae3433e140042324e",
+              "answers": [
+                {
+                  "text": "21",
+                  "answer_start": 502
+                },
+                {
+                  "text": "21",
+                  "answer_start": 502
+                },
+                {
+                  "text": "21",
+                  "answer_start": 502
+                }
+              ]
+            },
+            {
+              "id": "5729f39a6aef05140015514c",
+              "answers": [
+                {
+                  "text": "Killer T cells",
+                  "answer_start": 0
+                },
+                {
+                  "text": "Killer T",
+                  "answer_start": 0
+                },
+                {
+                  "text": "Killer T cells",
+                  "answer_start": 0
+                }
+              ]
+            },
+            {
+              "id": "57300761947a6a140053cf9d",
+              "answers": [
+                {
+                  "text": "Maurus Servius Honoratus",
+                  "answer_start": 584
+                },
+                {
+                  "text": "Maurus Servius Honoratus",
+                  "answer_start": 584
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

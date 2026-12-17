@@ -1,0 +1,12 @@
+{
+  "low": {
+    "flips": 7,
+    "donor": 0
+  },
+  "high": {
+    "flips": 13,
+    "donor": 0
+  },
+  "both": 6,
+  "delta": 0.046875
+}

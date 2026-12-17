@@ -1,0 +1,25 @@
+{
+  "counts": {
+    "low": {
+      "flips": 7,
+      "donor": 0
+    },
+    "high": {
+      "flips": 13,
+      "donor": 0
+    },
+    "both": 6,
+    "delta": 0.046875
+  },
+  "spans": 640,
+  "data": "80a5225e94905956a6446d296ca1093975c4d3b3260f1d6c8f68bc2ab77182d8",
+  "inputs": {
+    "check.py": "fdf3f5a63e5d7a8f09969fce9bbd5978f5eb88f595357c39ee03abbd8b27f068",
+    "rows.json": "b72f6fec7d57a3a48c89950e56f6ca1329f7b1d1797189e227d9cbd4b007cc50",
+    "summary.json": "127f2898da9a801ca5d41199308f5608f34541dbdacb38da4b9cf9efa872ed3c",
+    "pools.json": "15aefccf2a356821d60793a3eddeb0b283328e7a1ede11ade4d8e2900aa9baf9",
+    "selected.json": "8e353974af594f7f8d9fb7d8ca0373fd6417a7eee978a2737625e2dfc0314427",
+    "protocol.json": "0fd19eb3878280e2cb0c72205330a7bc59c84ab6547270863157d1487e776972",
+    "append.py": "eae57395046f19b57a461c13edc07a20db1f6a94785029f726089b3bb300c37f"
+  }
+}
