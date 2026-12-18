@@ -1,0 +1,19 @@
+{
+  "counts": {
+    "ab": 0,
+    "ba": 1,
+    "locations": 19,
+    "flips": 19
+  },
+  "spans": 512,
+  "data": "80a5225e94905956a6446d296ca1093975c4d3b3260f1d6c8f68bc2ab77182d8",
+  "inputs": {
+    "check.py": "8b9bd14e17c4ec7e83fd51286d3898b66c23543c117233fe78e91c88a346b580",
+    "rows.json": "9773dfcf2fc6c86f00efb4e4c8fafefd97a082bf251942f99c8bc315d381964e",
+    "summary.json": "6ebdf8099e88e44c0bf9f498d42fba76a86ecc2df26e98bcd4d9e1398e578bc1",
+    "pools.json": "15aefccf2a356821d60793a3eddeb0b283328e7a1ede11ade4d8e2900aa9baf9",
+    "selected.json": "8e353974af594f7f8d9fb7d8ca0373fd6417a7eee978a2737625e2dfc0314427",
+    "protocol.json": "981896ebdca7be076b96b434c5efcbd9a9e23182cd92fe8fe1f42c0c6b56689f",
+    "append.py": "7fcab240329907a86e095b347c6b0d75df71f35efc5a311f9e622e5bed033bc6"
+  }
+}

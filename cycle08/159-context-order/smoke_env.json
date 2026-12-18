@@ -1,0 +1,16 @@
+{
+  "forward_seconds": 0.2483807085081935,
+  "peak_rss_bytes": 741064704,
+  "shapes": [
+    [
+      8,
+      270
+    ]
+  ],
+  "python": "3.12.12 (main, Feb 12 2026, 00:42:34) [Clang 21.1.4 ]",
+  "torch": "2.6.0",
+  "transformers": "4.49.0",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "device": "cpu",
+  "cache_key": "4be93d05358bc3ab931bda3461f015cf66eaaf900103666841c9f1adfd98d8ca"
+}

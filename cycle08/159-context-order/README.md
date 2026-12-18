@@ -1,0 +1,12 @@
+# Segment order sensitivity
+Python 3.12.12 macOS arm64, CPU 4 threads, budget 6 GB RAM, 1 GB disk and 30 min. Use an expendable copy without -O. Minimal stdlib replay with official SQuAD2 dev file: python check.py --data dev-v2.0.json . Full run (curl installed):
+
+    python -m pip install -r environment.lock.txt
+    python run.py fetch
+    python run.py register
+    python run.py smoke
+    python append.py
+    python check.py
+
+Use --cache DIR --data PATH for smoke and append with a verified model revision directory under DIR, --data PATH for register/check. CACHE in execution.json is an alias. resources.json pins downloads. config.json controls 8-item smoke. protocol.json selects the formal design. Same 128 development IDs in all conditions, 64 question cap, original first 256 max, extra exactly 96 in both orders, no prompt or internal separator. Seed 142, CPU eager FP32 batch 8 width 384. No training, abstention or confirmation inference. Distinct token ID intersection includes punctuation and function words. Tie by selected order. Decode spans within segments up to 30 tokens. Repeated donors permitted.
+rows.json saves inputs, offsets, scores, logits and predictions. summary.json expects 19 literal changes and 19 source-local location changes. ab and ba count added-block wins (0 and 1). checks.json verifies 512 maxima and pairing. env.json gives forward seconds and peak process RSS. No semantic claims. See SOURCE_MAP.md and DATA_LICENSE.md for MIT code, CC BY-SA 4.0 data excerpts and excluded CC BY 4.0 weights. config.json primary is legacy baseline only.
