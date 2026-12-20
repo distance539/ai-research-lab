@@ -1,0 +1,25 @@
+{
+  "counts": {
+    "ab": 0,
+    "ba": 1,
+    "bc": 5,
+    "order": 19,
+    "cut": 41,
+    "both_steps": 5,
+    "total": 53,
+    "shortened": 119,
+    "lost": 36,
+    "retained_change": 5
+  },
+  "spans": 768,
+  "data": "80a5225e94905956a6446d296ca1093975c4d3b3260f1d6c8f68bc2ab77182d8",
+  "inputs": {
+    "check.py": "78b57b12f92231db44e79c82a4652fc20f033d0d20abe4aa9becaf327d2df8da",
+    "rows.json": "3b0c5d69c5defff0c3e7c3a72c2ead002ca20ad3e844624bdf96f77cb1a3449d",
+    "summary.json": "59a87b6a58ec58b7a00c5dd1cafc22d3816b220d38d02a6b086f90223d48fcce",
+    "pools.json": "15aefccf2a356821d60793a3eddeb0b283328e7a1ede11ade4d8e2900aa9baf9",
+    "selected.json": "8e353974af594f7f8d9fb7d8ca0373fd6417a7eee978a2737625e2dfc0314427",
+    "protocol.json": "24191c5c97197a6b6ef22706e5d5673e48a07105768b35dc9bc44751385194d6",
+    "append.py": "c80167fe2b203f72f1dd1a401489ee7e6bd25579092b515c6758f6b00d73b61d"
+  }
+}
