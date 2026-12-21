@@ -1,0 +1,29 @@
+{
+  "inputs": {
+    "formal.json": "4b6b4c8bbd71b58bc1f3fbcc954de9f7f84da85d7999cf616bc0fcb4fd48f931",
+    "smoke.json": "e2a0c7328660236bc1a4c27f362ddbda4c4e1766951134f8de487af9805cab70",
+    "selected.json": "8e353974af594f7f8d9fb7d8ca0373fd6417a7eee978a2737625e2dfc0314427",
+    "check.py": "e2a11cef3aa9ebbca05d7ea2def3a144750f7248422ba9a55d080b7d3126ca05",
+    "run.py": "b96f1ca6bf6d2be5e887636cd9178f8eb1510eaeacd9a3a7adae2b574618aaae",
+    "config.json": "0c01494ed6e096e58ae8b77841fd49306cadc42535e1d3a8a4e508f95c2826d6"
+  },
+  "data": "80a5225e94905956a6446d296ca1093975c4d3b3260f1d6c8f68bc2ab77182d8",
+  "argmax": 256,
+  "counts": {
+    "original_tokens": 21265,
+    "original_candidates": 582270,
+    "deleted_tokens": 20770,
+    "deleted_candidates": 567420,
+    "first": 23,
+    "first_change": 14,
+    "change": 114,
+    "any_ref": 36,
+    "old_prediction_absent": 99,
+    "new_exact_old_ref": 6,
+    "first_in_window": 128,
+    "none": 92,
+    "none_change": 90,
+    "other": 13,
+    "other_change": 10
+  }
+}

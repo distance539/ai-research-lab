@@ -1,0 +1,37 @@
+[
+  {
+    "command": "python -B run.py fetch --cache DATA_DIR --data DATA_DIR/dev-v2.0.json",
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "seconds": 0.11378579214215279
+  },
+  {
+    "command": "python -B run.py register --cache DATA_DIR --data DATA_DIR/dev-v2.0.json",
+    "exit": 0,
+    "stdout": "pools {'development': 7973, 'selection': 1865, 'confirmation': 2035} selected 128\n",
+    "stderr": "",
+    "seconds": 0.16448537539690733
+  },
+  {
+    "command": "python -B run.py smoke --cache DATA_DIR --data DATA_DIR/dev-v2.0.json",
+    "exit": 0,
+    "stdout": "smoke 16 0.7016362082213163\n",
+    "stderr": "Some weights of the model checkpoint at DATA_DIR/934656cdda79824eabf503ed56e15c01ddbdbe3f were not used when initializing BertForQuestionAnswering: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight']\n- This IS expected if you are initializing BertForQuestionAnswering from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).\n- This IS NOT expected if you are initializing BertForQuestionAnswering from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).\n",
+    "seconds": 5.5349804582074285
+  },
+  {
+    "command": "python -B run.py formal --cache DATA_DIR --data DATA_DIR/dev-v2.0.json",
+    "exit": 0,
+    "stdout": "formal 256 11.087913375347853\n",
+    "stderr": "Some weights of the model checkpoint at DATA_DIR/934656cdda79824eabf503ed56e15c01ddbdbe3f were not used when initializing BertForQuestionAnswering: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight']\n- This IS expected if you are initializing BertForQuestionAnswering from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).\n- This IS NOT expected if you are initializing BertForQuestionAnswering from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).\n",
+    "seconds": 14.89281287509948
+  },
+  {
+    "command": "python -B check.py DATA_DIR/dev-v2.0.json",
+    "exit": 0,
+    "stdout": "{'original_tokens': 21265, 'original_candidates': 582270, 'deleted_tokens': 20770, 'deleted_candidates': 567420, 'first': 23, 'first_change': 14, 'change': 114, 'any_ref': 36, 'old_prediction_absent': 99, 'new_exact_old_ref': 6, 'first_in_window': 128, 'none': 92, 'none_change': 90, 'other': 13, 'other_change': 10}\n",
+    "stderr": "",
+    "seconds": 0.2729179998859763
+  }
+]
