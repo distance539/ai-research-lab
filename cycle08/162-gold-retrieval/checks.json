@@ -1,0 +1,21 @@
+{
+  "data": "80a5225e94905956a6446d296ca1093975c4d3b3260f1d6c8f68bc2ab77182d8",
+  "formal": "9a737a3ce9908cd92f6958abb7d645c31f9687a74099e9700c0dd0dd5c151aa7",
+  "argmax": 256,
+  "docs": 814,
+  "counts": {
+    "hits": 78,
+    "ties": 44,
+    "hit11": 69,
+    "original_em": 107,
+    "original_f1": 116.49330767271945,
+    "original_tokens": 21265,
+    "retrieved_em": 70,
+    "retrieved_f1": 75.46584711584713,
+    "retrieved_tokens": 25186,
+    "miss10": 37,
+    "hit00": 9,
+    "miss00": 12,
+    "miss11": 1
+  }
+}
