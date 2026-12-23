@@ -1,0 +1,74 @@
+{
+  "model_revision": "934656cdda79824eabf503ed56e15c01ddbdbe3f",
+  "squad_commit": "eee5fdbf62f8613a7812b03419e6b29617b74fd1",
+  "files": [
+    {
+      "name": "config.json",
+      "url": "https://huggingface.co/deepset/minilm-uncased-squad2/resolve/934656cdda79824eabf503ed56e15c01ddbdbe3f/config.json",
+      "sha256": "688d980e03e028843d378fb3bf9919dc4b677b24e2a6ef37c97815d5c056151b",
+      "bytes": 477,
+      "seconds": 0.00017870799999999964
+    },
+    {
+      "name": "tokenizer_config.json",
+      "url": "https://huggingface.co/deepset/minilm-uncased-squad2/resolve/934656cdda79824eabf503ed56e15c01ddbdbe3f/tokenizer_config.json",
+      "sha256": "c95bd2738add69376f7b8dea64d917128f949f174daa48910c5d8bf87bad36e2",
+      "bytes": 107,
+      "seconds": 1.075543667
+    },
+    {
+      "name": "special_tokens_map.json",
+      "url": "https://huggingface.co/deepset/minilm-uncased-squad2/resolve/934656cdda79824eabf503ed56e15c01ddbdbe3f/special_tokens_map.json",
+      "sha256": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+      "bytes": 112,
+      "seconds": 1.158724334
+    },
+    {
+      "name": "vocab.txt",
+      "url": "https://huggingface.co/deepset/minilm-uncased-squad2/resolve/934656cdda79824eabf503ed56e15c01ddbdbe3f/vocab.txt",
+      "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+      "bytes": 231508,
+      "seconds": 1.5883483749999998
+    },
+    {
+      "name": "model.safetensors",
+      "url": "https://huggingface.co/deepset/minilm-uncased-squad2/resolve/934656cdda79824eabf503ed56e15c01ddbdbe3f/model.safetensors",
+      "sha256": "240478c7251d5e55be35feb47177054b960259b9328af662ea3cee87ce9755a6",
+      "bytes": 133466376,
+      "seconds": 8.46344725
+    },
+    {
+      "name": "README.md",
+      "url": "https://huggingface.co/deepset/minilm-uncased-squad2/resolve/934656cdda79824eabf503ed56e15c01ddbdbe3f/README.md",
+      "sha256": "4be17750ace7cfef930939987619382f61f77252bdb4b57422c369e9d6b589eb",
+      "bytes": 6138,
+      "seconds": 1.0748913340000001
+    },
+    {
+      "name": "dev-v2.0.json",
+      "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+      "sha256": "80a5225e94905956a6446d296ca1093975c4d3b3260f1d6c8f68bc2ab77182d8",
+      "bytes": 4370528,
+      "seconds": 2.456245124999999
+    },
+    {
+      "name": "squad_repo.json",
+      "url": "https://api.github.com/repos/rajpurkar/SQuAD-explorer/commits/master",
+      "sha256": "ba7308d2ae109888c764e6e4ddeaa049f9d2daea5bac83ea439487ce9b96217c",
+      "bytes": 5897,
+      "seconds": 1.0184032080000005
+    },
+    {
+      "name": "evaluate-v2.0.py",
+      "url": "https://raw.githubusercontent.com/rajpurkar/SQuAD-explorer/eee5fdbf62f8613a7812b03419e6b29617b74fd1/evaluate-v2.0.py",
+      "sha256": "710840ce2c2c61716334c056777032f24660b83eb9869a451036e6a24d8103c4",
+      "bytes": 10547
+    },
+    {
+      "name": "LICENSE",
+      "url": "https://raw.githubusercontent.com/rajpurkar/SQuAD-explorer/eee5fdbf62f8613a7812b03419e6b29617b74fd1/LICENSE",
+      "sha256": "9c92e90621a47dc8508ddd78f0ee41a7b6a8fd5d37fd00709ff1c6eb1a7d7019",
+      "bytes": 1073
+    }
+  ]
+}
