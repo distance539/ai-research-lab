@@ -1,0 +1,17 @@
+{
+  "seed": 142,
+  "threads": 4,
+  "batch": 8,
+  "max_length": 384,
+  "max_question_tokens": 64,
+  "max_answer_tokens": 30,
+  "window": "first only",
+  "dtype": "float32",
+  "attention": "eager",
+  "decode": "maximum start+end; context only; start<=end; ties earliest start,end",
+  "sample": "128 development answerable by frozen hash order",
+  "abstention": false,
+  "pool_usage": "confirmation sealed until171",
+  "retrieval": "development unique raw paragraphs, distinct lowercase [a-z0-9]+ intersection count with full question, SHA256 ascending ties, top3, no prompt",
+  "primary": "EM change 3 vs 1 by max raw span score, ties lower rank. Report 1/2/3 hits, F1, gains/losses, new hits vs other gains, padded budget. No calibration or new labels."
+}
