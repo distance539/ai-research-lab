@@ -1,0 +1,17 @@
+{
+  "seed": 142,
+  "threads": 4,
+  "batch": 8,
+  "max_length": 384,
+  "max_question_tokens": 64,
+  "max_answer_tokens": 30,
+  "window": "first only",
+  "dtype": "float32",
+  "attention": "eager",
+  "decode": "maximum start+end; context only; start<=end; ties earliest start,end",
+  "sample": "128 development answerable by frozen hash order",
+  "abstention": false,
+  "pool_usage": "confirmation sealed until171",
+  "retrieval": "development unique raw paragraphs, distinct lowercase [a-z0-9]+ intersection count with full question, SHA256 ascending ties, top3, no prompt",
+  "primary": "Paired EM delta on 128. Same lexical top3. Choose original first vs maximum distinct adjacent ordered alphanumeric word-pair overlap with question, ties keep order. Compare original paragraph top1 hits, truncated reciprocal rank (zero outside three), F1 and paired gains/losses. No fitting."
+}

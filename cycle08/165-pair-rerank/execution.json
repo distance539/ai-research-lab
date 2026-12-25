@@ -1,0 +1,44 @@
+[
+  {
+    "command": "python -B run.py fetch --cache DATA_DIR --data DATA_DIR/dev-v2.0.json",
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "seconds": 0.4407547917217016
+  },
+  {
+    "command": "python -B run.py register --cache DATA_DIR --data DATA_DIR/dev-v2.0.json",
+    "exit": 0,
+    "stdout": "pools {'development': 7973, 'selection': 1865, 'confirmation': 2035} selected 128\n",
+    "stderr": "",
+    "seconds": 0.27726287487894297
+  },
+  {
+    "command": "python -B run.py smoke --cache DATA_DIR --data DATA_DIR/dev-v2.0.json",
+    "exit": 0,
+    "stdout": "pools {'development': 7973, 'selection': 1865, 'confirmation': 2035} selected 128\nsmoke 24 1.0986797492951155\n",
+    "stderr": "Some weights of the model checkpoint at DATA_DIR/934656cdda79824eabf503ed56e15c01ddbdbe3f were not used when initializing BertForQuestionAnswering: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight']\n- This IS expected if you are initializing BertForQuestionAnswering from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).\n- This IS NOT expected if you are initializing BertForQuestionAnswering from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).\nhuggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...\nTo disable this warning, you can either:\n\t- Avoid using `tokenizers` before the fork if possible\n\t- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)\nhuggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...\nTo disable this warning, you can either:\n\t- Avoid using `tokenizers` before the fork if possible\n\t- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)\n",
+    "seconds": 5.491680707782507
+  },
+  {
+    "command": "python -B run.py formal --cache DATA_DIR --data DATA_DIR/dev-v2.0.json",
+    "exit": 0,
+    "stdout": "pools {'development': 7973, 'selection': 1865, 'confirmation': 2035} selected 128\nformal 384 18.548283083364367\n",
+    "stderr": "Some weights of the model checkpoint at DATA_DIR/934656cdda79824eabf503ed56e15c01ddbdbe3f were not used when initializing BertForQuestionAnswering: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight']\n- This IS expected if you are initializing BertForQuestionAnswering from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).\n- This IS NOT expected if you are initializing BertForQuestionAnswering from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).\nhuggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...\nTo disable this warning, you can either:\n\t- Avoid using `tokenizers` before the fork if possible\n\t- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)\nhuggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...\nTo disable this warning, you can either:\n\t- Avoid using `tokenizers` before the fork if possible\n\t- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)\n",
+    "seconds": 22.482094666920602
+  },
+  {
+    "command": "python -B ranks.py DATA_DIR/dev-v2.0.json",
+    "exit": 0,
+    "stdout": "pools {'development': 7973, 'selection': 1865, 'confirmation': 2035} selected 128\n0 78 70 75.46584711584711\n1 87 78 84.2588754382872\n",
+    "stderr": "",
+    "seconds": 0.8005469581112266
+  },
+  {
+    "command": "python -B check.py DATA_DIR/dev-v2.0.json",
+    "exit": 0,
+    "stdout": "{'data': '80a5225e94905956a6446d296ca1093975c4d3b3260f1d6c8f68bc2ab77182d8', 'formal': '980d68f41d652bc215e5955a287ea04091cfee09220b9180e3c11a52bd59dc03', 'ranks': '89caff25c029982fe99468e447a13189b3595504925491e653d1ad5c17a42ecd', 'argmax': 384, 'docs': 814, 'counts': Counter({'tokens0': 25186, 'tokens1': 23907, 'pool': 99, 'rr1': 92.66666666666667, 'hit1': 87, 'rr0': 86.66666666666664, 'f11': 84.25887543828722, 'hit0': 78, 'em1': 78, 'f10': 75.46584711584713, 'em0': 70, 'hit11_em11': 67, 'hit00_em00': 37, 'tie': 29, 'changed': 23, 'up': 14, 'hit01_em01': 10, 'hit11_em00': 8, 'down': 3, 'hit10_em10': 2, 'hit01_em00': 2, 'hit10_em01': 1, 'hit00_em10': 1})}\n",
+    "stderr": "",
+    "seconds": 0.6860652090981603
+  }
+]
